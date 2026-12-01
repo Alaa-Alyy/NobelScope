@@ -1,207 +1,535 @@
-<div align="center">
+# 🏆 NobelScope
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:d4af37&height=210&section=header&text=NobelScope&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Project%204%20%E2%80%A2%20Nobel%20Prizes%20%26%20Laureates%20Data%20Wrangling%20Pipeline&descAlignY=62&descSize=17" width="100%" alt="NobelScope Animated Header" />
+\<div align="center">
 
-<!-- Animated Typing Subtitle -->
-<a href="https://github.com/Alaa-Alyy/NobelScope">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=D4AF37&center=true&vCenter=true&width=780&lines=Project+4+%E2%80%94+Nobel+Prizes+%26+Laureates+Dataset;1%2C028+Laureates+%E2%86%92+1%2C036+Laureate-Prize+Records;Nobel+API+v2.1+%2B+World+Bank+SP.POP.TOTL+%2B+Wikipedia;End-to-End+Reproducible+Data+Wrangling+Pipeline" alt="Typing SVG" />
-</a>
+\<!-- Animated Gradient Header -->
 
-<br/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:0F172A,45:1D4ED8,75\:D4AF37,100:020617&height=240&section=header&text=NobelScope&fontSize=72&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=Nobel%20Prizes%20%7C%20Laureates%20%7C%20Data%20Wrangling&descSize=20&descAlignY=62](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,20:0F172A,45:1D4ED8,75\:D4AF37,100:020617\&height=240\&section=header\&text=NobelScope\&fontSize=72\&fontColor=FFFFFF\&fontAlignY=38\&animation=twinkling\&desc=Nobel%20Prizes%20%7C%20Laureates%20%7C%20Data%20Wrangling\&descSize=20\&descAlignY=62)" width="100%"/>
 
-<!-- Tech & Status Badges -->
-![Project](https://img.shields.io/badge/Data%20Wrangling-Project%204-D4AF37?style=for-the-badge&logo=bookstack&logoColor=0f172a)
-![Python](https://img.shields.io/badge/Python-3.10%2B-1E3A8A?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2.2.3-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Nobel API](https://img.shields.io/badge/Nobel%20API-v2.1-C9A227?style=for-the-badge)
-![Tests](https://img.shields.io/badge/Person%202%20Tests-13%2F13%20Passing-16A34A?style=for-the-badge&logo=pytest&logoColor=white)
-![Raw Integrity](https://img.shields.io/badge/SHA--256%20Manifest-17%2F17%20Verified-0EA5E9?style=for-the-badge)
+\<h3>✨ From Raw Data to Meaningful Insights ✨\</h3>
 
-</div>
+\<p>
+An end-to-end data wrangling project exploring Nobel Prize laureates,
+countries, awards, population, and historical patterns.
+\</p>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3500&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=Explore+%7C+Extract+%7C+Clean+%7C+Transform+%7C+Integrate+%7C+Analyze;Building+a+Reproducible+Data+Pipeline;Nobel+Prize+Data+%2B+World+Bank+%2B+Wikipedia](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&duration=3500\&pause=1000\&color=D4AF37\&center=true\&vCenter=true\&width=700\&lines=Explore+%7C+Extract+%7C+Clean+%7C+Transform+%7C+Integrate+%7C+Analyze;Building+a+Reproducible+Data+Pipeline;Nobel+Prize+Data+%2B+World+Bank+%2B+Wikipedia)" />
+
+\<br/>
+
+
+
+
+
+\
+
+
+\</div>
 
 ---
 
-## 1. Question
+\<div align="center">
 
-> **How do Nobel laureate awards (`1901–2026`) vary by current birth/founding country, award category, gender, age at award, and prize share?**  
-> **How do per-country laureate counts compare against national population (`SP.POP.TOTL`) and Wikipedia's country attribution table?**
+### 🌟 About The Project
+
+\</div>
+
+**NobelScope** is a collaborative Data Wrangling project that brings Nobel Prize data together with population statistics and country-level information to discover meaningful patterns and insights.
+
+The project builds a reproducible pipeline that collects, profiles, cleans, transforms, integrates, validates, and analyzes data from multiple sources.
+
+\<details>
+\<summary>🔍 \<b>Research Questions\</b>\</summary>
+
+- How have Nobel Prizes changed across decades and categories?
+- Which countries have the highest numbers of Nobel laureates?
+- How does laureate distribution relate to population size?
+- How do gender and age at award vary across Nobel categories?
+- How consistent are Nobel country statistics with Wikipedia?
+- What data quality issues appear when combining different sources?
+
+\</details>
 
 ---
 
-## 2. Pipeline Architecture
+\<div align="center">
+
+## ⚡ Pipeline Overview
+
+\<img src="[https://img.shields.io/badge/01-Discovery\_%26_Profiling-22C55E?style=for-the-badge](https://img.shields.io/badge/01-Discovery_%26_Profiling-22C55E?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/02-API\_%26_Integration-22C55E?style=for-the-badge](https://img.shields.io/badge/02-API_%26_Integration-22C55E?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/03-Scraping\_%26_Text-FACC15?style=for-the-badge](https://img.shields.io/badge/03-Scraping_%26_Text-FACC15?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/04-Cleaning-38BDF8?style=for-the-badge](https://img.shields.io/badge/04-Cleaning-38BDF8?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/05-Transformation-38BDF8?style=for-the-badge](https://img.shields.io/badge/05-Transformation-38BDF8?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/06-Validation-38BDF8?style=for-the-badge](https://img.shields.io/badge/06-Validation-38BDF8?style=for-the-badge)"/>
+
+\</div>
 
 ```mermaid
-flowchart LR
-    A["1. Discovery & Profiling<br/>(Person 1 · Yasmin)"]:::done --> B["2. Nobel API & Integration<br/>(Person 2 · Omnya)"]:::done
-    B --> C["3. Wikipedia Scraping & Text<br/>(Person 3 · Aya)"]:::next
-    C --> D["4. Cleaning & Country Mapping<br/>(Person 4 · Malak Adel)"]:::pending
-    D --> E["5. Dates, Reshaping & 6 Figures<br/>(Person 5 · Rahma)"]:::pending
-    E --> F["6. Validation & Publishing<br/>(Person 6 · Malak)"]:::pending
+flowchart TD
+    A["📦 Raw Sources"] --> B["🔎 Discovery & Profiling"]
+    B --> C["🌐 API Extraction & Integration"]
+    C --> D["🕷️ Wikipedia Scraping & Text"]
+    D --> E["🧹 Cleaning & Country Mapping"]
+    E --> F["🔄 Dates & Transformations"]
+    F --> G["📊 Visualization"]
+    G --> H["✅ Validation & Final Dataset"]
 
-    classDef done fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16;
-    classDef next fill:#fef9c3,stroke:#ca8a04,stroke-width:2px,color:#422006;
-    classDef pending fill:#e0f2fe,stroke:#0284c7,stroke-width:2px,color:#082f49;
+    style A fill:#0F172A,color:#fff
+    style B fill:#16A34A,color:#fff
+    style C fill:#16A34A,color:#fff
+    style D fill:#D4AF37,color:#111
+    style E fill:#0284C7,color:#fff
+    style F fill:#0284C7,color:#fff
+    style G fill:#7C3AED,color:#fff
+    style H fill:#0F172A,color:#fff
 ```
 
-> [!NOTE]
-> **Raw is Sacred:** All raw snapshots under `data/raw/` are immutable and verified by SHA-256 checksums in [`data/raw/MANIFEST.csv`](data/raw/MANIFEST.csv). Downstream stages read verified snapshots offline and write derived artifacts to `data/interim/`, `data/rejected/`, and `data/final/`.
+---
+
+## 🌐 Data Sources
+
+\<div align="center">
+
+|         📚 Source        |              📊 Coverage              |  ⚙️ Format  |
+| :----------------------: | :-----------------------------------: | :---------: |
+|  🏆 Nobel Prize API v2.1 | 1,028 laureates · 1,036 prize records | Nested JSON |
+| 🌍 World Bank Population |       266 economies · 1960–2025       |     CSV     |
+|       📝 Wikipedia       |            83 country rows            |  HTML Table |
+
+\</div>
+
+### 🔗 Sources
+
+- 🏆 [Nobel Prize API v2.1](https://api.nobelprize.org/2.1/laureates)
+- 🌍 [World Bank Population — SP.POP.TOTL](https://data.worldbank.org/indicator/SP.POP.TOTL)
+- 📝 [Wikipedia — Nobel Laureates by Country](https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country)
+
+### ⚠️ Data Quality Challenges
+
+| Source     | Challenges                                                                                 |
+| ---------- | ------------------------------------------------------------------------------------------ |
+| Nobel API  | Nested structures, multiple prizes, organizations, historical country names, partial dates |
+| World Bank | Metadata rows, wide-format years, aggregate regions, unnamed columns                       |
+| Wikipedia  | Footnotes, count ranges, parentheses, laureates listed under multiple countries            |
 
 ---
 
-## 3. Data Sources & Built-in Defects
+## 👩‍💻 Meet The Team
 
-| Source | Official Link | Coverage & Native Grain | Built-in Data Defects | Snapshot Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **Nobel Prize API v2.1** | [`api.nobelprize.org/2.1/laureates`](https://api.nobelprize.org/2.1/laureates) | `1,028` laureates / `1,036` prizes (`1901–2026`) | Nested JSON arrays, multi-prize laureates (`7`), organizations mixed with individuals (`28`), historical vs. current country names (`113` diffs), partial birth dates (`23` `YYYY-00-00`) | ![Verified](https://img.shields.io/badge/11%20JSON%20Pages-Verified-16A34A?style=flat-square) |
-| **World Bank Population** | [`SP.POP.TOTL`](https://data.worldbank.org/indicator/SP.POP.TOTL) | `266` economies/aggregates × `66` years (`1960–2025`) | `4` pre-header metadata lines, trailing `Unnamed: 70` column, wide year columns, `49` regional/income aggregates mixed with countries | ![Verified](https://img.shields.io/badge/4%20Archive%20Files-Verified-16A34A?style=flat-square) |
-| **Wikipedia Country Counts** | [`List of Nobel laureates by country`](https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country) | `83` summary rows | Footnote markers (`[ Note 1 ]`), numeric ranges (`1–6`), parenthetical counts, cross-listed laureates across multiple countries | ![Cached](https://img.shields.io/badge/HTML%20%2B%20robots.txt-Cached-16A34A?style=flat-square) |
+\<div align="center">
 
-See [`reports/source_evaluation.md`](reports/source_evaluation.md) and [`reports/data_quality_report.md`](reports/data_quality_report.md) for full baseline diagnostics.
+### 🚀 Six Members · Six Stages · One Pipeline
+
+\</div>
+
+\<table>
+\<tr>
+\<td align="center" width="50%">
+
+### 🟢 01 · Yasmin
+
+**Source Discovery & Data Profiling**
+
+🔹 Source evaluation
+🔹 Raw data collection & snapshots
+🔹 SHA-256 manifest
+🔹 File readers
+🔹 Initial data profiling
+🔹 Data quality report
+
+\<kbd>STATUS: COMPLETED\</kbd>
+
+\</td>
+
+\<td align="center" width="50%">
+
+### 🟢 02 · Omnya
+
+**Nobel API & Data Integration**
+
+🔹 API extraction & pagination
+🔹 JSON transformation
+🔹 Laureate–Prize dataset
+🔹 World Bank integration
+🔹 Wikipedia comparison
+🔹 Unit & integration testing
+
+\<kbd>STATUS: COMPLETED\</kbd>
+
+\</td>
+\</tr>
+
+\<tr>
+\<td align="center" width="50%">
+
+### 🟡 03 · Aya
+
+**Web Scraping & Text Processing**
+
+🔹 Wikipedia scraping
+🔹 `robots.txt` compliance
+🔹 HTML caching
+🔹 Motivation text processing
+🔹 Regex feature extraction
+
+\<kbd>STATUS: NEXT\</kbd>
+
+\</td>
+
+\<td align="center" width="50%">
+
+### 🔵 04 · Malak Adel
+
+**Data Cleaning & Country Mapping**
+
+🔹 Missing-value handling
+🔹 Deduplication
+🔹 Fuzzy matching
+🔹 Historical country mapping
+🔹 Rejected records
+🔹 Change log
+
+\<kbd>STATUS: PENDING\</kbd>
+
+\</td> \</tr>
+
+\<tr> \<td align="center" width="50%">
+
+### 🔵 05 · Rahma
+
+**Transformation & Visualization**
+
+🔹 Date parsing
+🔹 Partial birth-date handling
+🔹 Age-at-award calculations
+🔹 Population reshaping
+🔹 Aggregation
+🔹 Six visualizations
+
+\<kbd>STATUS: PENDING\</kbd>
+
+\</td>
+
+\<td align="center" width="50%">
+
+### 🔵 06 · Malak
+
+**Validation & Final Publishing**
+
+🔹 Data validation
+🔹 Centralized logging
+🔹 Pipeline orchestration
+🔹 Configuration
+🔹 Final dataset
+🔹 Data dictionary & reports
+
+\<kbd>STATUS: PENDING\</kbd>
+
+\</td> \</tr> \</table>
 
 ---
 
-## 4. How to Run
+## 💎 Person 2 Spotlight — Omnya
 
-Run all commands from the repository root using **Python 3.10+**:
+\<div align="center">
 
-### Installation
+\<img src="[https://img.shields.io/badge/OWNER-OMNYA-D4AF37?style=for-the-badge](https://img.shields.io/badge/OWNER-OMNYA-D4AF37?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/ROLE-API\_%26_INTEGRATION-1D4ED8?style=for-the-badge](https://img.shields.io/badge/ROLE-API_%26_INTEGRATION-1D4ED8?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/STATUS-COMPLETE-16A34A?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETE-16A34A?style=for-the-badge)"/>
+
+\</div>
+
+### ⚙️ Main Responsibilities
+
+- Built Nobel API v2.1 extraction workflow.
+- Implemented pagination, retries, offline and live modes.
+- Transformed nested API records into a laureate-prize dataset.
+- Integrated Nobel records with World Bank population data.
+- Compared Nobel country counts with Wikipedia.
+- Preserved unmatched records for transparent review.
+- Created unit and integration tests.
+
+### 📂 Deliverables
+
+| File                                        | Description                                             |
+| ------------------------------------------- | ------------------------------------------------------- |
+| `src/api_fetch.py`                          | API extraction, pagination, retries, offline/live modes |
+| `src/nobel_api_transform.py`                | Nested JSON transformation                              |
+| `src/integration.py`                        | Population integration and country comparison           |
+| `tests/test_person2_api_and_integration.py` | Person 2 test suite                                     |
+| `nobel_api_extracted.csv`                   | Laureate-prize extracted dataset                        |
+| `integrated_dataset.csv`                    | Integrated Nobel dataset                                |
+| `country_comparison.csv`                    | Country comparison                                      |
+| `merge_unmatched_records.csv`               | Unmatched records and reasons                           |
+| `api_extraction_report.md`                  | API documentation                                       |
+| `integration_report.md`                     | Integration report                                      |
+
+\<div align="center">
+
+### 🧪 Test Results
+
+\<img src="[https://img.shields.io/badge/PYTEST-13%20PASSED-16A34A?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/PYTEST-13%20PASSED-16A34A?style=for-the-badge\&logo=pytest\&logoColor=white)"/>
+
+\</div>
+
+---
+
+## 📈 Dataset Results
+
+| Dataset            | Grain               |   Rows |
+| ------------------ | ------------------- | -----: |
+| Nobel Raw API      | Laureate            |  1,028 |
+| Nobel Extracted    | Laureate–Prize      |  1,036 |
+| World Bank Raw     | Economy / Aggregate |    266 |
+| World Bank Long    | Economy–Year        | 14,322 |
+| Wikipedia Raw      | Country             |     83 |
+| Integrated Dataset | Laureate–Prize      |  1,036 |
+| Unmatched Log      | Nobel Record        |    655 |
+| Country Comparison | Country             |     97 |
+
+### 🔄 Integration Reconciliation
+
+\<div align="center">
+
+
+\
+
+
+\</div>
+
+| Result                      | Count |
+| --------------------------- | ----: |
+| Exact country-count matches |    42 |
+| Country-count mismatches    |    30 |
+| Nobel-only countries        |    14 |
+| Wikipedia-only countries    |    11 |
+
+> **Important:** Unmatched records are retained in the integrated dataset. No silent record dropping is performed.
+
+---
+
+## 🧠 Key Data Wrangling Decisions
+
+\<details>
+\<summary>📌 1 — Raw Data Integrity\</summary>
+
+Raw snapshots are immutable and verified using SHA-256 hashes.
+
+`src/raw_snapshots.py`
+
+**17 / 17 raw files verified.**
+
+\</details>
+
+\<details>
+\<summary>📌 2 — World Bank CSV Handling\</summary>
+
+Four metadata rows are skipped before reading the CSV header.
+
+```python
+pd.read_csv(file_path, skiprows=4)
+```
+
+\</details>
+
+\<details> \<summary>📌 3 — Laureate-Prize Transformation\</summary>
+
+Nested `nobelPrizes[]` records are unpacked into separate rows.
+
+```text
+1,028 Laureates → 1,036 Prize Records
+```
+
+Each prize row receives a traceable composite ID:
+
+```text
+laureate_prize_id = laureate_id + "_" + prize_id
+```
+
+\</details>
+
+\<details>
+\<summary>📌 4 — Individuals & Organizations\</summary>
+
+Laureates are classified by type.
+
+- 1,000 individuals
+- 28 organizations
+- 31 organization prize records
+
+Different organization founding-country structures are handled.
+
+\</details>
+
+\<details> \<summary>📌 5 — Population Integration\</summary>
+
+Population data is merged using country and award year.
+
+```text
+(standardized_country, award_year)
+```
+
+A left join with many-to-one validation helps prevent unintended duplication.
+
+\</details>
+
+\<details> \<summary>📌 6 — No Silent Drops\</summary>
+
+All unmatched records are retained and documented with:
+
+- `population_merge_status`
+- `unmatched_reason`
+
+\</details>
+
+\<details> \<summary>📌 7 — Country Mapping\</summary>
+
+Country naming differences are documented transparently.
+
+Historical country mapping will be added after Person 4's reviewed mapping file is available.
+
+\</details>
+
+---
+
+## 📊 Planned Visualizations
+
+\<div align="center">
+
+|  #  | Visualization                     | Purpose                         |
+| :-: | --------------------------------- | ------------------------------- |
+|  01 | Laureates per Decade & Category   | Explore award trends            |
+|  02 | Age at Award by Category          | Compare age distributions       |
+|  03 | Top 15 Countries per 10M People   | Population-adjusted comparison  |
+|  04 | Missing Values Before & After     | Evaluate cleaning               |
+|  05 | Numeric Data Before & After       | Compare distributions           |
+|  06 | Matched vs. Single-Source Records | Understand integration coverage |
+
+\</div>
+
+---
+
+## ▶️ How to Run
+
+### 🛠️ Installation
+
 ```powershell
 python -m pip install -r requirements.txt
 ```
 
-### Stage 1 — Verify Raw Snapshots & Baseline Profiling (Person 1)
-```powershell
-# Verify SHA-256 hashes & byte sizes of all 17 raw files
-python -m src.role1 verify
+### 🔐 Verify Raw Files
 
-# Regenerate baseline quality report & missingness figure offline
+```powershell
+python -m src.role1 verify
+```
+
+### 📊 Baseline Profiling
+
+```powershell
 python -m src.pipeline
 ```
 
-<details>
-<summary>Optional: Re-capture raw sources from live endpoints (Person 1)</summary>
+### 🌐 Person 2 — API Extraction
 
 ```powershell
-$env:NOBEL_WIKI_CONTACT = 'your-project-contact@example.com'
-python -m src.role1 capture
-python -m src.role1 sample
+python -m src.api_fetch --offline
 ```
 
-</details>
+### 🔄 Transform Nobel API Data
 
-### Stage 2 — Nobel API Extraction, Transformation & Integration (Person 2)
 ```powershell
-# 1. Offline Nobel API extraction (reuses Person 1's verified 11 JSON pages)
-python -m src.api_fetch --offline
-
-# 2. Unpack nested JSON into one-row-per-laureate-prize CSV (1,036 rows)
 python -m src.nobel_api_transform
+```
 
-# 3. Merge with World Bank population & compare with Wikipedia country counts
+### 🌍 Integration
+
+```powershell
 python -m src.integration
+```
 
-# 4. Run Person 2 unit & integration test suite (13 tests)
+### 🧪 Run Tests
+
+```powershell
 python -m pytest -v
 ```
 
-<details>
-<summary>Optional: Live API mode, 10-record sample, and teammate input overrides (Person 2)</summary>
+### Optional — Live API Mode
 
 ```powershell
-# Live paginated API capture or 10-record sample check
 python -m src.api_fetch --live
 python -m src.api_fetch --sample
-
-# Explicit overrides once Person 3 / Person 4 / Person 5 outputs are ready
-python -m src.integration `
-  --nobel-input data/interim/nobel_cleaned.csv `
-  --mapping-input data/interim/historical_country_mapping.csv `
-  --population-input data/interim/population_long.csv `
-  --wikipedia-input data/interim/wikipedia_country_counts.csv
 ```
 
-</details>
+---
+
+## ⚠️ Limitations
+
+- Nobel and World Bank temporal coverage differ.
+- Historical country names require reviewed mapping.
+- Nobel and Wikipedia use different country attribution rules.
+- Some organizations have incomplete country information.
+- Partial birth dates limit age calculations.
+- Final team date-range configuration is pending.
 
 ---
 
-## 5. Row Counts & Reconciliation
+## 📁 Repository Structure
 
-| Dataset / Artifact | Grain | Rows | Columns | Notes |
-| :--- | :--- | ---: | ---: | :--- |
-| **Raw Nobel API** (`laureates_0001..0011.json`) | 1 row per laureate | `1,028` | `110` | `1,000` individuals + `28` organizations |
-| **Extracted Nobel** (`data/interim/nobel_api_extracted.csv`) | 1 row per **laureate-prize** | `1,036` | `45` | `7` multi-prize laureates (`+8` prize rows preserved) |
-| **Raw World Bank** (`API_SP.POP.TOTL_*.csv`) | 1 row per economy/aggregate | `266` | `71` | Wide format (`1960–2025` + `Unnamed: 70`) |
-| **World Bank Long Adapter** (inside `src/integration.py`) | 1 row per economy-year | `14,322` | `4` | `217` non-aggregate economies × `66` years (`49` aggregates removed) |
-| **Raw Wikipedia Table** (`laureates_by_country.html`) | 1 row per displayed country | `83` | `2` | Includes footnote markers & ranges |
-| **Integrated Dataset** (`data/interim/integrated_dataset.csv`) | 1 row per **laureate-prize** | `1,036` | `53` | `381` matched to population (`36.78%`), `655` unmatched **retained** |
-| **Unmatched Log** (`data/interim/merge_unmatched_records.csv`) | Non-matched Nobel rows | `655` | `54` | `416` flagged `requires_manual_review` |
-| **Country Comparison** (`data/interim/country_comparison.csv`) | 1 row per country | `97` | `11` | `42` exact, `30` mismatch, `14` Nobel-only, `11` Wiki-only |
-
-> [!IMPORTANT]
-> **Grain Guarantee:** The dataset maintains **one row per laureate-prize record** (`1,036` rows). Multi-prize laureates such as **Marie Curie** (`2` prizes), **John Bardeen** (`2`), **Linus Pauling** (`2`), **Frederick Sanger** (`2`), **K. Barry Sharpless** (`2`), **ICRC** (`3`), and **UNHCR** (`2`) are never collapsed during prize extraction, while Wikipedia comparison separately deduplicates `laureate_id` per country (`our_unique_laureates`).
-
----
-
-## 6. Key Wrangling & Integration Decisions
-
-1. **Preserve Raw Snapshots with SHA-256 Manifest (`src/raw_snapshots.py`):** Every raw file in `data/raw/` is hash-verified before offline extraction or profiling (`17/17` verified).
-2. **Skip 4 World Bank Metadata Lines (`skiprows=4`):** Prevents pandas from misinferring column headers and types on `API_SP.POP.TOTL_*.csv`.
-3. **One Row per Laureate-Prize (`src/nobel_api_transform.py`):** Unpacks `nobelPrizes[]` with composite traceability ID `laureate_prize_id = {laureate_id}_{prize_id}` (`1,028` → `1,036` rows).
-4. **Separate Individuals vs. Organizations (`laureate_type`):** Classifies `28` organizations (`31` prize rows) separately from `1,000` individuals (`1,005` prize rows) and handles both `founded.place.countryNow` and top-level `foundedCountryNow` (`id=925`).
-5. **Time-Aligned Population Join (`(standardized_country, award_year)`):** Uses left join (`validate="many_to_one"`) with pre-merge duplicate key detection (`detect_duplicate_population_keys`), never joining on country name alone.
-6. **Zero Silent Drops (`merge_unmatched_records.csv`):** All `655` unmatched records remain in `integrated_dataset.csv` with explicit `population_merge_status` and `unmatched_reason`.
-7. **No Unreviewed Country Fabrication:** Until Person 4 supplies `historical_country_mapping.csv`, `integration.py` relies strictly on Nobel API `countryNow` and documents all `20` naming mismatches (`USA` vs. `United States`, `Egypt` vs. `Egypt, Arab Rep.`, etc.) transparently in [`reports/integration_report.md`](reports/integration_report.md).
-
----
-
-## 7. Figures
-
-- **Baseline Missingness (Person 1):** [`reports/figures/role1_initial_missingness.png`](reports/figures/role1_initial_missingness.png) — highlights the top missing columns per source before cleaning.
-- **Planned Project 4 Figures (Person 5 — Pending):**
-  1. `01_laureates_per_decade_category.png` — Laureates per decade by category *(grouped bars)*
-  2. `02_age_at_award_by_category.png` — Age at award by category *(box plots)*
-  3. `03_top15_countries_per10m.png` — Top 15 countries by laureates per 10 million people *(horizontal bars)*
-  4. `04_missing_share_before_after.png` — Share of missing values per column before/after cleaning *(horizontal bars)*
-  5. `05_numeric_before_after_cleaning.png` — Key numeric column before/after cleaning *(histogram/box plot)*
-  6. `06_matched_vs_only_one_source.png` — Rows matched vs. single-source rows in main merge *(bar chart)*
+```text
+NobelScope/
+│
+├── data/
+│   ├── raw/
+│   │   ├── MANIFEST.csv
+│   │   ├── nobel/
+│   │   ├── world_bank/
+│   │   └── wikipedia/
+│   ├── interim/
+│   ├── rejected/
+│   └── final/
+│
+├── src/
+│   ├── api_fetch.py
+│   ├── nobel_api_transform.py
+│   ├── integration.py
+│   ├── raw_snapshots.py
+│   └── ...
+│
+├── tests/
+│
+├── reports/
+│   ├── figures/
+│   ├── source_evaluation.md
+│   ├── data_quality_report.md
+│   ├── api_extraction_report.md
+│   └── integration_report.md
+│
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-## 8. Known Limitations
+## 📑 Reports
 
-- **Temporal Coverage Gap:** Nobel prizes span `1901–2026`, whereas World Bank `SP.POP.TOTL` covers `1960–2025` (`239` matched-country rows and `93` unmatched-country rows fall outside `1960–2025`).
-- **Pending Cross-Source Country Mapping:** `20` Nobel `countryNow` labels (e.g., `USA`, `Russia`, `Egypt`, `South Korea`, `Czech Republic`, `the Netherlands`) differ from World Bank/Wikipedia naming and await Person 4's reviewed `historical_country_mapping.csv`.
-- **Attribution Rule Differences:** Nobel API assigns `countryNow` by birthplace/founding place, whereas Wikipedia cross-lists laureates by citizenship, residence, or institutional affiliation.
-- **Organizations & Partial Dates:** `3` organizations have no country in the Nobel API, and `23` laureates have partial birth dates (`YYYY-00-00`).
-- **Team Analysis Parameter:** Instructor's team-specific parameter (`team_date_range` in `config.yaml`) is currently `null` and will be applied once finalized.
-
----
-
-## 9. Team Roles & Ownership
-
-| Role | Lead | Responsibilities | Key Owned Files | Status |
-| :---: | :--- | :--- | :--- | :---: |
-| **1** | **Aya** | Source evaluation, raw snapshots, SHA-256 manifest, readers, baseline profiling | `src/file_readers.py`, `src/raw_snapshots.py`, `src/profiling.py`, `src/role1.py`, `data/raw/MANIFEST.csv`, `reports/source_evaluation.md`, `reports/data_quality_report.md` | ![Complete](https://img.shields.io/badge/COMPLETE-16A34A?style=flat-square) |
-| **2** | **Omnya** | Nobel API v2.1 client, pagination/retries, laureate-prize transformation, WB & Wikipedia integration, tests | `src/api_fetch.py`, `src/nobel_api_transform.py`, `src/integration.py`, `tests/test_person2_api_and_integration.py`, `data/interim/nobel_api_extracted.csv`, `integrated_dataset.csv`, `country_comparison.csv`, `merge_unmatched_records.csv`, `reports/api_extraction_report.md`, `reports/integration_report.md` | ![Complete](https://img.shields.io/badge/COMPLETE-16A34A?style=flat-square) |
-| **3** | **Yasmin** | Ethical Wikipedia scraping (`robots.txt` + cache), motivation keywords, regex features | `wikipedia_scraper.py`, `text_processing.py`, `regex_features.py`, `wikipedia_country_counts.csv`, `reports/scraping_text_report.md` | ![Next](https://img.shields.io/badge/NEXT-EAB308?style=flat-square) |
-| **4** | **Malak Adel** | Missing-value policy, deduplication, fuzzy matching, reviewed historical mapping, change log | `cleaning.py`, `deduplication.py`, `fuzzy_matching.py`, `historical_country_mapping.csv`, `nobel_cleaned.csv`, `change_log.csv`, `rejected_rows.csv` | ![Pending](https://img.shields.io/badge/PENDING-0284C7?style=flat-square) |
-| **5** | **Rahma** | Date parsing & partial birth dates, age at award, WB wide-to-long reshaping, 6 figures | `dates.py`, `transformations.py`, `aggregation.py`, `population_long.csv`, `nobel_transformed.csv`, `reports/figures/01..06_*.png` | ![Pending](https://img.shields.io/badge/PENDING-0284C7?style=flat-square) |
-| **6** | **Malak** | Validation checks, centralized logging/config, one-command pipeline, schedule, final dataset | `validation.py`, `logging_config.py`, `src/pipeline.py`, `data/final/nobel_final.csv`, `data_dictionary.csv`, `reports/validation_report.md` | ![Pending](https://img.shields.io/badge/PENDING-0284C7?style=flat-square) |
-
-<details>
-<summary>Handoff Notes for Person 3 (Aya — Scraping & Text Lead)</summary>
-
-- **Cached Wikipedia HTML & `robots.txt`:** `data/raw/wikipedia/20261130T084512443764Z/laureates_by_country.html` (also readable via `src.file_readers.read_wikipedia_summary`).
-- **Nobel Motivation & Country Fields:** `data/interim/nobel_api_extracted.csv` (`prize_motivation`, `prize_top_motivation`, `country_historical`, `country_current`).
-- **Expected Output for Person 2:** Save cleaned table to `data/interim/wikipedia_country_counts.csv`; re-running `python -m src.integration` will consume it automatically.
-
-</details>
+- 📋 `reports/source_evaluation.md`
+- 🔎 `reports/data_quality_report.md`
+- 🌐 `reports/api_extraction_report.md`
+- 🔄 `reports/integration_report.md`
+- 📊 `reports/figures/`
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="NobelScope Footer" />
+\<!-- Animated Footer -->
 
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1E3A8A,65\:D4AF37,100:020617&height=130&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,30:1E3A8A,65\:D4AF37,100:020617\&height=130\&section=footer\&animation=twinkling)" width="100%"/>
+
+### ✨ NobelScope ✨
+
+**Project 4 · Data Wrangling**
+
+\<sub>Six teammates · Multiple data sources · One reproducible pipeline\</sub>
+
+\<br/>
+
+
+\
+
+
+\</div>
