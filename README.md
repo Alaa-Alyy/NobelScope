@@ -146,7 +146,7 @@ flowchart LR
 | | Member | Focus |
 |:-:|:--|:--|
 | `01` | **Aya** | Wikipedia Scraping & Text Processing |
-| `02` | **Omnya Ayman** | Nobel API & Data Integration |
+| `02` | **Omnya** | Nobel API & Data Integration |
 | `03` | **Yasmin** | Data Discovery & Profiling |
 | `04` | **Malak Adel** | Data Cleaning & Country Mapping |
 | `05` | **Rahma** | Date Processing, Reshaping & Visualization |
