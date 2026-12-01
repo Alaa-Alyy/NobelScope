@@ -63,3 +63,59 @@ Different country-attribution rules can make Nobel and Wikipedia counts differ. 
 
 See [Role 1 handoff](reports/role1_handoff.md) for file formats and defense notes. The shared skeleton includes the folders for subsequent pipeline outputs. Team members generate those artifacts as their stages are integrated.
 
+---
+
+## Person 2 — API Extraction & Data Integration (Omnya)
+
+### Modules Implemented
+- `src/api_fetch.py`: Reusable Nobel Prize API v2.1 client (`NobelAPIClient`) built on `requests` with configurable endpoint, timeout, exponential backoff retries (`429`/`5xx`/network errors), UTC logging to `logs/pipeline.log`, complete `offset`/`limit` pagination with infinite-loop and duplicate-ID guards, offline reuse of Person 1's verified raw snapshot (`data/raw/nobel/...`), and extraction reporting (`reports/api_extraction_report.md`).
+- `src/nobel_api_transform.py`: Flattens nested Nobel API JSON (`laureates` -> `nobelPrizes`) into **one row per laureate-prize record** (`data/interim/nobel_api_extracted.csv`), preserving `laureate_id`, `prize_id`, `laureate_prize_id`, `prize_share`, historical vs current country fields, multiple-prize laureates, and separate `laureate_type` (`individual` vs `organization`) classification.
+- `src/integration.py`: Merges Nobel laureate-prize records with World Bank population on `(standardized_country, award_year)` (`how="left"`, `validate="many_to_one"`), compares unique laureate counts and prize-row counts against Wikipedia (`data/interim/country_comparison.csv`), detects duplicate population keys, retains all unmatched records (`data/interim/merge_unmatched_records.csv`), and writes `reports/integration_report.md`. Automatically consumes Person 3, Person 4, and Person 5 outputs when available, and uses verified raw adapters when pending.
+
+### How to Run Person 2
+
+1. **Install dependencies** (from the repository root):
+   ```powershell
+   python -m pip install -r requirements.txt
+   ```
+2. **Offline Nobel API extraction** (reuses Person 1's verified raw JSON pages without network calls):
+   ```powershell
+   python -m src.api_fetch --offline
+   ```
+3. **Live Nobel API extraction** (fetches all pages from `api.nobelprize.org/2.1/laureates` and updates `data/raw/MANIFEST.csv`, or `--sample` for a 10-record check):
+   ```powershell
+   python -m src.api_fetch --live
+   python -m src.api_fetch --sample
+   ```
+4. **Transform nested JSON to laureate-prize CSV** (`data/interim/nobel_api_extracted.csv`):
+   ```powershell
+   python -m src.nobel_api_transform
+   ```
+5. **Run integration & regenerate reports** (reads `nobel_cleaned.csv`, `historical_country_mapping.csv`, `population_long.csv`, and `wikipedia_country_counts.csv` automatically when supplied by teammates, or runs with verified raw adapters):
+   ```powershell
+   python -m src.integration
+   ```
+   Optional explicit teammate input overrides:
+   ```powershell
+   python -m src.integration --nobel-input data/interim/nobel_cleaned.csv --mapping-input data/interim/historical_country_mapping.csv --population-input data/interim/population_long.csv --wikipedia-input data/interim/wikipedia_country_counts.csv
+   ```
+6. **Run Person 2 test suite**:
+   ```powershell
+   python -m pytest -v
+   ```
+
+---
+
+## Current Project Status & Handoff for Person 3 (Aya — Scraping & Text Lead)
+
+- **Completed at Repository Root:**
+  - **Person 1 (Yasmin — Files & Profiling Lead):** Raw snapshots (`data/raw/`), SHA-256 `MANIFEST.csv`, source readers (`src/file_readers.py`, `src/raw_snapshots.py`), profiling (`src/profiling.py`, `reports/data_quality_report.md`, `reports/source_evaluation.md`).
+  - **Person 2 (Omnya — API & Integration Lead):** Nobel API v2.1 extraction (`src/api_fetch.py`), laureate-prize transformation (`src/nobel_api_transform.py` → `data/interim/nobel_api_extracted.csv`, 1,036 rows), World Bank + Wikipedia integration (`src/integration.py` → `data/interim/integrated_dataset.csv`, `country_comparison.csv`, `merge_unmatched_records.csv`), reports (`reports/api_extraction_report.md`, `reports/integration_report.md`), and tests (`tests/test_person2_api_and_integration.py`). Omnya's standalone deliverable copy is also preserved under `contributions/omnya_person2_api_integration/`.
+- **Ready Inputs for Person 3:**
+  - Cached Wikipedia HTML + `robots.txt`: `data/raw/wikipedia/20261130T084512443764Z/laureates_by_country.html` (also readable via `src.file_readers.read_wikipedia_summary`).
+  - Nobel motivation text & raw country fields: `data/interim/nobel_api_extracted.csv` (`prize_motivation`, `prize_top_motivation`, `country_historical`, `country_current`).
+- **Expected Person 3 Outputs:**
+  - `data/interim/wikipedia_country_counts.csv` (cleaned country names & integer counts, consumed automatically by `src/integration.py` for Person 2's final Wikipedia comparison).
+  - Text/regex features (`text_processing.py`, `regex_features.py`) and `reports/scraping_text_report.md`, handed off to Person 4/Person 5.
+
+
