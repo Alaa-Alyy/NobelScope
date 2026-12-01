@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,45:1C2541,75:1E3A8A,100:C9A227&height=260&section=header&text=NobelScope&fontSize=75&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Nobel%20Prize%20Data%20Wrangling%20%7C%20Research%20%26%20Analytics&descSize=18&descAlignY=60" width="100%"/>
