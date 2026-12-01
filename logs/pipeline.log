@@ -24,3 +24,7 @@ IndexError: index 110 is out of bounds for axis 0 with size 3
 2026-12-01T13:41:32Z INFO [person2.api_fetch] Nobel offline reuse complete: snapshot=20261130T084559389951Z pages=11 records=1028
 2026-12-01T13:41:34Z INFO [person2.transform] Nobel API transformation complete: rows=1036 individuals=1005 organizations=31 multi_prize_laureates=7 out=D:\KB\NobelScope\data\interim\nobel_api_extracted.csv
 2026-12-01T13:41:36Z INFO [person2.integration] Integration complete: nobel=1036 matched=381 unmatched=655 wiki_countries=97 validation_passed=True
+2026-12-01T17:31:36Z INFO Verified raw files=17
+2026-12-01T17:31:37Z INFO [person2.api_fetch] Nobel offline reuse complete: snapshot=20261130T084559389951Z pages=11 records=1028
+2026-12-01T17:31:39Z INFO [person2.transform] Nobel API transformation complete: rows=1036 individuals=1005 organizations=31 multi_prize_laureates=7 out=D:\KB\NobelScope\data\interim\nobel_api_extracted.csv
+2026-12-01T17:31:41Z INFO [person2.integration] Integration complete: nobel=1036 matched=381 unmatched=655 wiki_countries=97 validation_passed=True
