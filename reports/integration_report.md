@@ -1,6 +1,6 @@
 # Data Integration Report
 
-Generated (UTC): `2026-12-01T13:41:36.379313+00:00`
+Generated (UTC): `2026-12-01T17:31:41.709245+00:00`
 
 ## 1. Source Summary
 
