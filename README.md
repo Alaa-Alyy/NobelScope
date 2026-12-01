@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0F172A,65:3730A3,100:06B6D4&height=300&section=header&text=NobelScope&fontSize=88&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn&desc=DATA%20WRANGLING%20%E2%80%A2%20NOBEL%20PRIZE%20ANALYTICS&descSize=16&descAlignY=60&descColor=A5F3FC" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,35:1E1B4B,70:3730A3,100:06B6D4&height=330&section=header&text=NobelScope&fontSize=92&fontColor=F8FAFC&fontAlignY=42&animation=twinkling&stroke=67E8F9&strokeWidth=2&desc=DATA%20WRANGLING%20%E2%80%A2%20NOBEL%20PRIZE%20ANALYTICS&descSize=17&descAlignY=66&descColor=A5F3FC" width="100%"/>
 
 <br/>
 
@@ -11,9 +11,7 @@
 
 <br/><br/>
 
-### A data engineering journey through more than a century of Nobel Prize history
-
-<sub>**Collect** &nbsp;·&nbsp; **Clean** &nbsp;·&nbsp; **Integrate** &nbsp;·&nbsp; **Explore**</sub>
+<a href="#-01--overview"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=60&lines=Collect+%C2%B7+Clean+%C2%B7+Integrate+%C2%B7+Explore;125%2B+years+of+Nobel+Prize+history;1%2C036+prize-level+records+integrated;3+sources+%E2%86%92+1+reliable+dataset;Turning+historical+data+into+discovery" alt="NobelScope typing animation"/></a>
 
 <br/>
 
@@ -28,7 +26,7 @@
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `01` — Overview
 
@@ -47,7 +45,7 @@ We combine data from multiple sources, transform raw records into structured dat
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `02` — Research Focus
 
@@ -82,7 +80,7 @@ How do laureate ages and award trends change over time?
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `03` — Data Sources
 
@@ -96,7 +94,7 @@ How do laureate ages and award trends change over time?
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `04` — Pipeline Architecture
 
@@ -139,7 +137,7 @@ flowchart LR
     classDef done fill:#0891B2,stroke:#A5F3FC,color:#F8FAFC,stroke-width:2px
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `05` — The Team
 
@@ -148,7 +146,7 @@ flowchart LR
 | | Member | Focus |
 |:-:|:--|:--|
 | `01` | **Aya** | Wikipedia Scraping & Text Processing |
-| `02` | **Omnya** | Nobel API & Data Integration |
+| `02` | **Omnya Ayman** | Nobel API & Data Integration |
 | `03` | **Yasmin** | Data Discovery & Profiling |
 | `04` | **Malak Adel** | Data Cleaning & Country Mapping |
 | `05` | **Rahma** | Date Processing, Reshaping & Visualization |
@@ -156,7 +154,7 @@ flowchart LR
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `06` — Data Snapshot
 
@@ -198,7 +196,7 @@ flowchart LR
 - **42** exact matches between sources.
 - **30** country attribution mismatches.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `07` — Data Quality
 
@@ -228,7 +226,7 @@ We prioritize **transparency** and **reproducibility** throughout the pipeline.
 
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `08` — Visualization Roadmap
 
@@ -241,7 +239,7 @@ Our planned analytical outputs include:
 - 📊 Numerical distributions before and after preprocessing.
 - 🔗 Source matching and unmatched record analysis.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `09` — Project Structure
 
@@ -266,7 +264,7 @@ NobelScope/
 └── README.md
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 ## `10` — Getting Started
 
@@ -303,11 +301,11 @@ python -m src.integration
 python -m pytest -v
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:3730A3,70:0891B2,100:020617&height=3&section=header" width="100%"/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:3730A3,100:020617&height=150&section=footer&text=NobelScope&fontSize=30&fontColor=F8FAFC&fontAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:06B6D4,45:3730A3,100:020617&height=170&section=footer&text=NobelScope&fontSize=34&fontColor=F8FAFC&fontAlignY=68&animation=twinkling&stroke=67E8F9&strokeWidth=1" width="100%"/>
 
 <sub>Turning historical data into discovery.</sub>
 
