@@ -15,13 +15,6 @@
 
 <br/>
 
-<a href="#-01--overview">Overview</a> &nbsp;•&nbsp;
-<a href="#-02--research-focus">Research</a> &nbsp;•&nbsp;
-<a href="#-03--data-sources">Sources</a> &nbsp;•&nbsp;
-<a href="#-04--pipeline-architecture">Pipeline</a> &nbsp;•&nbsp;
-<a href="#-05--the-team">Team</a> &nbsp;•&nbsp;
-<a href="#-10--getting-started">Get Started</a>
-
 </div>
 
 <br/>
