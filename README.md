@@ -1,32 +1,51 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:111827,70:312E81,100:0891B2&height=280&section=header&text=NobelScope&fontSize=85&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=DATA%20WRANGLING%20%7C%20NOBEL%20PRIZE%20ANALYTICS&descSize=17&descAlignY=63" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0F172A,65:3730A3,100:06B6D4&height=300&section=header&text=NobelScope&fontSize=88&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn&desc=DATA%20WRANGLING%20%E2%80%A2%20NOBEL%20PRIZE%20ANALYTICS&descSize=16&descAlignY=60&descColor=A5F3FC" width="100%"/>
 
 <br/>
 
-<a href="#"><img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/DATA_WRANGLING-6366F1?style=flat-square"/></a>
-<a href="#"><img src="https://img.shields.io/badge/API_INTEGRATION-0891B2?style=flat-square"/></a>
-<a href="#"><img src="https://img.shields.io/badge/TEAM_PROJECT-8B5CF6?style=flat-square"/></a>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/DATA%20WRANGLING-4F46E5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API%20INTEGRATION-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM%20PROJECT-7C3AED?style=for-the-badge"/>
 
 <br/><br/>
 
-**A data engineering journey through more than a century of Nobel Prize history.**
+### A data engineering journey through more than a century of Nobel Prize history
 
-*Collect · Clean · Integrate · Explore*
+<sub>**Collect** &nbsp;·&nbsp; **Clean** &nbsp;·&nbsp; **Integrate** &nbsp;·&nbsp; **Explore**</sub>
+
+<br/>
+
+<a href="#-01--overview">Overview</a> &nbsp;•&nbsp;
+<a href="#-02--research-focus">Research</a> &nbsp;•&nbsp;
+<a href="#-03--data-sources">Sources</a> &nbsp;•&nbsp;
+<a href="#-04--pipeline-architecture">Pipeline</a> &nbsp;•&nbsp;
+<a href="#-05--the-team">Team</a> &nbsp;•&nbsp;
+<a href="#-10--getting-started">Get Started</a>
 
 </div>
+
+<br/>
 
 ---
 
 ## `01` — Overview
 
-NobelScope is a collaborative **Data Wrangling project** exploring Nobel Prize laureates and awards from **1901–2026**.
+**NobelScope** is a collaborative **Data Wrangling project** exploring Nobel Prize laureates and awards from **1901 to 2026**.
 
 We combine data from multiple sources, transform raw records into structured datasets, resolve inconsistencies, and prepare reliable data for analysis.
 
-Our focus is not simply collecting data — it's making data usable, traceable, and meaningful.
+> 💡 Our focus is not simply collecting data — it's making data **usable**, **traceable**, and **meaningful**.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PERIOD-1901%E2%80%932026-312E81?style=flat-square&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/SOURCES-3-0891B2?style=flat-square&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/INTEGRATED%20RECORDS-1,036-4F46E5?style=flat-square&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/INTEGRITY-SHA--256-7C3AED?style=flat-square&labelColor=0F172A"/>
+
+</div>
 
 ---
 
@@ -34,33 +53,29 @@ Our focus is not simply collecting data — it's making data usable, traceable, 
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🌍 Country Analysis**
-
+#### 🌍 Country Analysis
 Which countries have the greatest Nobel representation?
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**📚 Categories**
-
+#### 📚 Categories
 How are awards distributed across prize categories?
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**👩 Gender Representation**
-
+#### 👩 Gender Representation
 How has representation changed throughout history?
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🕰️ Age & Trends**
-
+#### 🕰️ Age & Trends
 How do laureate ages and award trends change over time?
 
 </td>
@@ -73,11 +88,11 @@ How do laureate ages and award trends change over time?
 
 <div align="center">
 
-| Source | Role |
-|:---|:---|
-| 🏆 Nobel Prize API | Official laureates and prize records |
-| 🌐 Wikipedia | Country-level Nobel attribution |
-| 📊 World Bank | Population indicators |
+| | Source | Role |
+|:-:|:--|:--|
+| 🏆 | **Nobel Prize API** | Official laureates and prize records |
+| 🌐 | **Wikipedia** | Country-level Nobel attribution |
+| 📊 | **World Bank** | Population indicators |
 
 </div>
 
@@ -87,33 +102,41 @@ How do laureate ages and award trends change over time?
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-Discovery-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-Extraction-312E81?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/03-Transformation-4338CA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-Discovery-0F172A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-Extraction-1E1B4B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-Transformation-3730A3?style=for-the-badge"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/04-Cleaning-4F46E5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/05-Integration-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/06-Validation-0E7490?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/05-Integration-0E7490?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/06-Validation-0891B2?style=for-the-badge"/>
 
 </div>
 
+<br/>
+
 ```mermaid
 flowchart LR
-    A[Data Discovery] --> B[Nobel API]
-    A --> C[World Bank]
-    A --> D[Wikipedia]
+    A([Data Discovery]):::start --> B[Nobel API]:::source
+    A --> C[World Bank]:::source
+    A --> D[Wikipedia]:::source
 
-    B --> E[Extraction & Transformation]
-    C --> F[Cleaning & Standardization]
+    B --> E[Extraction &<br/>Transformation]:::process
+    C --> F[Cleaning &<br/>Standardization]:::process
     D --> F
 
-    E --> G[Integration]
+    E --> G[Integration]:::core
     F --> G
 
-    G --> H[Validation]
-    H --> I[Analysis & Visualization]
+    G --> H[Validation]:::core
+    H --> I([Analysis &<br/>Visualization]):::done
+
+    classDef start fill:#0F172A,stroke:#6366F1,color:#F8FAFC,stroke-width:2px
+    classDef source fill:#312E81,stroke:#818CF8,color:#F8FAFC
+    classDef process fill:#4338CA,stroke:#A5B4FC,color:#F8FAFC
+    classDef core fill:#0E7490,stroke:#67E8F9,color:#F8FAFC
+    classDef done fill:#0891B2,stroke:#A5F3FC,color:#F8FAFC,stroke-width:2px
 ```
 
 ---
@@ -123,10 +146,10 @@ flowchart LR
 <div align="center">
 
 | | Member | Focus |
-|:--:|:--|:--|
-| `01` | **Yasmin** | Data Discovery & Profiling |
-| `02` | **Omnya Ayman** | Nobel API & Data Integration |
-| `03` | **Aya** | Wikipedia Scraping & Text Processing |
+|:-:|:--|:--|
+| `01` | **Aya** | Wikipedia Scraping & Text Processing |
+| `02` | **Omnya** | Nobel API & Data Integration |
+| `03` | **Yasmin** | Data Discovery & Profiling |
 | `04` | **Malak Adel** | Data Cleaning & Country Mapping |
 | `05` | **Rahma** | Date Processing, Reshaping & Visualization |
 | `06` | **Malak** | Validation & Publishing |
@@ -150,7 +173,23 @@ flowchart LR
 
 </div>
 
-### Integration Highlights
+### ✨ Integration Highlights
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/36.78%25-Population%20Match%20Rate-0891B2?style=for-the-badge&labelColor=0F172A"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/381-Matched-4F46E5?style=flat-square&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/655-Unmatched%20(Retained)-7C3AED?style=flat-square&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/97-Countries%20Compared-0E7490?style=flat-square&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/42-Exact%20Matches-312E81?style=flat-square&labelColor=0F172A"/>
+<img src="https://img.shields.io/badge/30-Mismatches-3730A3?style=flat-square&labelColor=0F172A"/>
+
+</div>
+
+<br/>
 
 - **381** records matched with population data.
 - **655** unmatched records retained.
@@ -163,7 +202,7 @@ flowchart LR
 
 ## `07` — Data Quality
 
-We prioritize transparency and reproducibility throughout the pipeline.
+We prioritize **transparency** and **reproducibility** throughout the pipeline.
 
 | Challenge | Approach |
 |:--|:--|
@@ -195,12 +234,12 @@ We prioritize transparency and reproducibility throughout the pipeline.
 
 Our planned analytical outputs include:
 
-- Nobel awards by decade and category.
-- Age at award across different categories.
-- Top countries relative to population.
-- Missingness before and after cleaning.
-- Numerical distributions before and after preprocessing.
-- Source matching and unmatched record analysis.
+- 📈 Nobel awards by decade and category.
+- 🎂 Age at award across different categories.
+- 🌍 Top countries relative to population.
+- 🧹 Missingness before and after cleaning.
+- 📊 Numerical distributions before and after preprocessing.
+- 🔗 Source matching and unmatched record analysis.
 
 ---
 
@@ -210,9 +249,9 @@ Our planned analytical outputs include:
 NobelScope/
 │
 ├── data/
-│   ├── raw/
-│   ├── interim/
-│   └── processed/
+│   ├── raw/            # Original source snapshots
+│   ├── interim/        # Intermediate transformed data
+│   └── processed/      # Final integrated datasets
 │
 ├── src/
 │   ├── api_fetch.py
@@ -231,39 +270,36 @@ NobelScope/
 
 ## `10` — Getting Started
 
+**1. Clone the repository**
+
 ```bash
 git clone <repository-url>
 cd NobelScope
 ```
 
-Install dependencies:
+**2. Install dependencies**
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Run the pipeline:
+**3. Run the pipeline**
 
 ```bash
 python -m src.pipeline
 ```
 
-Run API extraction in offline mode:
+**Optional commands**
 
 ```bash
+# API extraction in offline mode
 python -m src.api_fetch --offline
-```
 
-Run transformation and integration:
-
-```bash
+# Transformation and integration
 python -m src.nobel_api_transform
 python -m src.integration
-```
 
-Run tests:
-
-```bash
+# Run tests
 python -m pytest -v
 ```
 
@@ -271,11 +307,8 @@ python -m pytest -v
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:080B16&height=140&section=footer" width="100%"/>
-
-**NobelScope**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:3730A3,100:020617&height=150&section=footer&text=NobelScope&fontSize=30&fontColor=F8FAFC&fontAlignY=70" width="100%"/>
 
 <sub>Turning historical data into discovery.</sub>
 
 </div>
-```
