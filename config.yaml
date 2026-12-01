@@ -1,0 +1,24 @@
+{
+  "paths": {
+    "raw": "data/raw",
+    "reports": "reports",
+    "figures": "reports/figures",
+    "log": "logs/pipeline.log"
+  },
+  "sources": {
+    "nobel": "https://api.nobelprize.org/2.1/laureates",
+    "world_bank": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country"
+  },
+  "network": {
+    "timeout_seconds": 25,
+    "attempts": 3,
+    "wikipedia_delay_seconds": 1,
+    "nobel_page_size": 100
+  },
+  "world_bank_metadata_lines": 4,
+  "team_date_range": {
+    "start": null,
+    "end": null
+  }
+}
