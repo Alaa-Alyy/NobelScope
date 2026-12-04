@@ -1,0 +1,83 @@
+country_code,country,unique_laureates,prize_rows,population_2025,laureates_per_10m,eligible_for_ranking,wikipedia_laureate_count,wikipedia_comparison_status,rank
+SWE,Sweden,30,30,10596620.0,28.311,True,34,count_mismatch,1
+CHE,Switzerland,24,27,9092436.0,26.396,True,27,count_mismatch,2
+NOR,Norway,13,13,5610870.0,23.169,True,14,count_mismatch,3
+AUT,Austria,20,20,9208163.0,21.72,True,25,count_mismatch,4
+DNK,Denmark,12,12,6009169.0,19.969,True,14,count_mismatch,5
+GBR,United Kingdom,112,113,69487000.0,16.118,True,143,count_mismatch,6
+TLS,Timor-Leste,2,2,1418517.0,14.099,True,2,exact_match,7
+HUN,Hungary,12,12,9514251.0,12.613,True,16,count_mismatch,8
+NLD,Netherlands,20,20,18087633.0,11.057,True,22,count_mismatch,9
+LTU,Lithuania,3,3,2888774.0,10.385,True,3,exact_match,10
+DEU,Germany,86,86,83491249.0,10.3,True,116,count_mismatch,11
+FRA,France,67,67,68720337.0,9.75,True,78,count_mismatch,12
+BEL,Belgium,11,11,11941781.0,9.211,True,12,count_mismatch,13
+IRL,Ireland,5,5,5484367.0,9.117,True,11,count_mismatch,14
+USA,United States,306,309,341784857.0,8.953,True,426,count_mismatch,15
+FIN,Finland,5,5,5646436.0,8.855,True,5,exact_match,16
+POL,Poland,28,29,36435861.0,7.685,True,19,count_mismatch,17
+TTO,Trinidad and Tobago,1,1,1367764.0,7.311,True,1,exact_match,18
+CYP,Cyprus,1,1,1370754.0,7.295,True,1,exact_match,19
+BIH,Bosnia and Herzegovina,2,2,3140095.0,6.369,True,,only_in_our_data,20
+ISR,Israel,6,6,10122800.0,5.927,True,14,count_mismatch,21
+CAN,Canada,24,24,41651653.0,5.762,True,30,count_mismatch,22
+NZL,New Zealand,3,3,5324700.0,5.634,True,3,exact_match,23
+CZE,Czechia,6,6,10886878.0,5.511,True,6,exact_match,24
+MKD,North Macedonia,1,1,1820909.0,5.492,True,1,exact_match,25
+LVA,Latvia,1,1,1847785.0,5.412,True,1,exact_match,26
+SVN,Slovenia,1,1,2130986.0,4.693,True,,only_in_our_data,27
+BLR,Belarus,4,4,9085991.0,4.402,True,6,count_mismatch,28
+AUS,Australia,11,11,27614411.0,3.983,True,15,count_mismatch,29
+LBR,Liberia,2,2,5731206.0,3.49,True,2,exact_match,30
+ITA,Italy,20,20,58915656.0,3.395,True,21,count_mismatch,31
+JPN,Japan,32,32,123366734.0,2.594,True,34,count_mismatch,32
+HRV,Croatia,1,1,3876200.0,2.58,True,,only_in_our_data,33
+ROU,Romania,4,4,19020271.0,2.103,True,4,exact_match,34
+RUS,Russian Federation,30,30,143513328.0,2.09,True,30,exact_match,35
+CRI,Costa Rica,1,1,5152950.0,1.941,True,1,exact_match,36
+PRT,Portugal,2,2,10804871.0,1.851,True,2,exact_match,37
+SVK,Slovak Republic,1,1,5413813.0,1.847,True,,only_in_our_data,38
+LBN,Lebanon,1,1,5849421.0,1.71,True,1,exact_match,39
+TUN,Tunisia,2,2,12348573.0,1.62,True,2,exact_match,40
+BGR,Bulgaria,1,1,6433302.0,1.554,True,1,exact_match,41
+ZAF,South Africa,10,10,64747319.0,1.544,True,12,count_mismatch,42
+UKR,Ukraine,6,6,38980376.0,1.539,True,7,count_mismatch,43
+ESP,Spain,7,7,49355143.0,1.418,True,8,count_mismatch,44
+GTM,Guatemala,2,2,18687881.0,1.07,True,2,exact_match,45
+CHL,Chile,2,2,19859921.0,1.007,True,2,exact_match,46
+AZE,Azerbaijan,1,1,10246996.0,0.976,True,1,exact_match,47
+GRC,Greece,1,1,10413962.0,0.96,True,2,count_mismatch,48
+ARG,Argentina,4,4,45851378.0,0.872,True,5,count_mismatch,49
+JOR,Jordan,1,1,11520684.0,0.868,True,1,exact_match,50
+VEN,"Venezuela, RB",2,2,28516896.0,0.701,True,2,exact_match,51
+ZWE,Zimbabwe,1,1,16950795.0,0.59,True,1,exact_match,52
+KOR,"Korea, Rep.",3,3,51684564.0,0.58,True,3,exact_match,53
+EGY,"Egypt, Arab Rep.",6,6,118365995.0,0.507,True,6,exact_match,54
+TUR,Turkiye,4,4,85878556.0,0.466,True,3,count_mismatch,55
+DZA,Algeria,2,2,47435312.0,0.422,True,2,exact_match,56
+COL,Colombia,2,2,53425635.0,0.374,True,2,exact_match,57
+IRN,"Iran, Islamic Rep.",3,3,92417681.0,0.325,True,2,count_mismatch,58
+MDG,Madagascar,1,1,32740678.0,0.305,True,,only_in_our_data,59
+PER,Peru,1,1,34576665.0,0.289,True,1,exact_match,60
+GHA,Ghana,1,1,35064272.0,0.285,True,1,exact_match,61
+MAR,Morocco,1,1,38430770.0,0.26,True,1,exact_match,62
+YEM,"Yemen, Rep.",1,1,41773878.0,0.239,True,1,exact_match,63
+MEX,Mexico,3,3,131946900.0,0.227,True,3,exact_match,64
+IRQ,Iraq,1,1,47020774.0,0.213,True,1,exact_match,65
+MMR,Myanmar,1,1,54850648.0,0.182,True,1,exact_match,66
+KEN,Kenya,1,1,57532493.0,0.174,True,1,exact_match,67
+PAK,Pakistan,3,3,255219554.0,0.118,True,2,count_mismatch,68
+BGD,Bangladesh,2,2,175686899.0,0.114,True,1,count_mismatch,69
+VNM,Viet Nam,1,1,101598527.0,0.098,True,1,exact_match,70
+COD,"Congo, Dem. Rep.",1,1,112832473.0,0.089,True,1,exact_match,71
+PHL,Philippines,1,1,116786962.0,0.086,True,1,exact_match,72
+CHN,China,12,12,1406585000.0,0.085,True,3,count_mismatch,73
+ETH,Ethiopia,1,1,135472051.0,0.074,True,1,exact_match,74
+IND,India,9,9,1463865525.0,0.061,True,13,count_mismatch,75
+BRA,Brazil,1,1,212812405.0,0.047,True,1,exact_match,76
+NGA,Nigeria,1,1,237527782.0,0.042,True,1,exact_match,77
+IDN,Indonesia,1,1,285721236.0,0.035,True,,only_in_our_data,78
+FRO,Faroe Islands,1,1,54900.0,182.149,False,1,exact_match,
+LCA,St. Lucia,2,2,180149.0,111.019,False,2,exact_match,
+LUX,Luxembourg,2,2,686970.0,29.113,False,2,exact_match,
+ISL,Iceland,1,1,392404.0,25.484,False,3,count_mismatch,

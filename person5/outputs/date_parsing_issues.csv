@@ -1,0 +1,100 @@
+laureate_prize_id,field,raw_value,precision,issue,handling
+1004_lit_2021,birth_date,1948-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+26_phy_1921,date_awarded,1922-11-09,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+519_pea_1960,birth_date,1898-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+519_pea_1960,date_awarded,1961-10-23,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+513_pea_1952,date_awarded,1953-10-30,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1031_che_2023,birth_date,1945-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+509_pea_1947,founded_date,1917-00-00,year,month and day unknown (YYYY-00-00),kept as year
+537_pea_1977,founded_date,1961-00-00,year,month and day unknown (YYYY-00-00),kept as year
+998_med_2021,birth_date,1967-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1021_eco_2022,date_awarded,2011-10-10,year,date_awarded 2011-10-10 contradicts award_year 2022,not used; age uses award_year only (approximate)
+535_pea_1976,date_awarded,1977-10-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+588_lit_1919,date_awarded,1920-11-11,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+500_pea_1935,date_awarded,1936-11-24,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1020_pea_2022,founded_date,2007-00-00,year,month and day unknown (YYYY-00-00),kept as year
+489_pea_1925,date_awarded,1926-12-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+22_phy_1917,date_awarded,1918-11-12,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+333_med_1938,date_awarded,1939-10-26,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1039_che_2024,birth_date,1962-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1007_eco_2021,birth_date,1956-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+568_pea_1999,founded_date,1971-00-00,year,month and day unknown (YYYY-00-00),kept as year
+1022_eco_2022,date_awarded,2011-10-10,year,date_awarded 2011-10-10 contradicts award_year 2022,not used; age uses award_year only (approximate)
+336_med_1943,date_awarded,1944-10-26,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+480_pea_1912,date_awarded,1913-12-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+881_pea_2012,founded_date,1952-00-00,year,month and day unknown (YYYY-00-00),kept as year
+494_pea_1929,date_awarded,1930-12-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+179_che_1921,date_awarded,1922-11-09,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+508_pea_1947,founded_date,1647-00-00,year,month and day unknown (YYYY-00-00),kept as year
+177_che_1918,date_awarded,1919-11-13,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1036_med_2024,birth_date,1952-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+596_lit_1925,date_awarded,1926-11-11,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+201_che_1943,date_awarded,1944-11-09,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+810_pea_2006,founded_date,1976-00-00,year,month and day unknown (YYYY-00-00),kept as year
+597_lit_1926,date_awarded,1927-11-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+31_phy_1925,date_awarded,1926-11-11,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+184_che_1927,date_awarded,1928-11-13,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+600_lit_1927,date_awarded,1928-11-13,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+335_med_1943,date_awarded,1944-10-26,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+467_pea_1904,founded_date,1873-00-00,year,month and day unknown (YYYY-00-00),kept as year
+818_pea_2007,founded_date,1988-00-00,year,month and day unknown (YYYY-00-00),kept as year
+797_pea_2005,founded_date,1957-00-00,year,month and day unknown (YYYY-00-00),kept as year
+948_pea_2017,founded_date,2007-00-00,year,month and day unknown (YYYY-00-00),kept as year
+564_pea_1997,founded_date,1992-00-00,year,month and day unknown (YYYY-00-00),kept as year
+482_pea_1917,founded_date,1863-00-00,year,month and day unknown (YYYY-00-00),kept as year
+482_pea_1944,founded_date,1863-00-00,year,month and day unknown (YYYY-00-00),kept as year
+482_pea_1944,date_awarded,1945-11-12,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+482_pea_1963,founded_date,1863-00-00,year,month and day unknown (YYYY-00-00),kept as year
+527_pea_1969,founded_date,1919-00-00,year,month and day unknown (YYYY-00-00),kept as year
+547_pea_1985,founded_date,1980-00-00,year,month and day unknown (YYYY-00-00),kept as year
+1046_eco_2024,birth_date,1960-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+30_phy_1925,date_awarded,1926-11-11,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+316_med_1926,date_awarded,1927-10-27,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1050_phy_2025,birth_date,1942-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1041_che_2024,birth_date,1985-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1052_phy_2025,birth_date,1958-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+309_med_1919,date_awarded,1920-10-28,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1066_che_2026,birth_date,1950-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+523_pea_1963,founded_date,1919-00-00,year,month and day unknown (YYYY-00-00),kept as year
+217_pea_1962,date_awarded,1963-10-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1030_che_2023,birth_date,1943-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+536_pea_1976,date_awarded,1977-10-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+29_phy_1924,date_awarded,1925-11-12,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1057_pea_2025,birth_date,1967-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+23_phy_1918,date_awarded,1919-11-13,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+19_phy_1914,date_awarded,1915-11-11,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1019_pea_2022,founded_date,1987-00-00,year,month and day unknown (YYYY-00-00),kept as year
+986_med_2020,birth_date,1949-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1070_eco_2026,birth_date,1955-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1051_phy_2025,birth_date,1953-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1029_che_2023,birth_date,1961-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+503_pea_1938,founded_date,1921-00-00,year,month and day unknown (YYYY-00-00),kept as year
+515_pea_1954,date_awarded,1955-11-05,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+979_lit_2018,date_awarded,2019-10-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+893_pea_2013,founded_date,1997-00-00,year,month and day unknown (YYYY-00-00),kept as year
+202_che_1944,date_awarded,1945-11-15,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+48_phy_1943,date_awarded,1944-11-09,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+35_phy_1928,date_awarded,1929-11-12,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+969_eco_2018,birth_date,1955-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+477_pea_1910,founded_date,1891-00-00,year,month and day unknown (YYYY-00-00),kept as year
+1023_eco_2022,date_awarded,2011-10-10,year,date_awarded 2011-10-10 contradicts award_year 2022,not used; age uses award_year only (approximate)
+561_pea_1995,founded_date,1957-00-00,year,month and day unknown (YYYY-00-00),kept as year
+198_che_1938,date_awarded,1939-11-09,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+182_che_1925,date_awarded,1926-11-11,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+308_med_1914,date_awarded,1915-10-29,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+1069_eco_2026,birth_date,1943-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+584_lit_1915,date_awarded,1916-11-09,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+864_phy_2011,birth_date,1959-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+1045_eco_2024,birth_date,1963-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+488_pea_1925,date_awarded,1926-12-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+498_pea_1933,date_awarded,1934-12-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+175_che_1914,date_awarded,1915-11-11,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+748_pea_2001,founded_date,1945-00-00,year,month and day unknown (YYYY-00-00),kept as year
+525_pea_1965,founded_date,1946-00-00,year,month and day unknown (YYYY-00-00),kept as year
+550_pea_1988,founded_date,1948-00-00,year,month and day unknown (YYYY-00-00),kept as year
+841_che_2009,birth_date,1952-00-00,year,month and day unknown (YYYY-00-00),kept as year; age approximate (range of 1 year)
+178_che_1920,date_awarded,1921-11-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+38_phy_1932,date_awarded,1933-11-09,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+620_lit_1949,date_awarded,1950-11-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+483_pea_1919,date_awarded,1920-12-10,day,awarded in the year after award_year (reserved prize),used as the award date; decade still uses award_year
+994_pea_2020,founded_date,1961-00-00,year,month and day unknown (YYYY-00-00),kept as year

@@ -1,0 +1,9 @@
+side,unit,status,rows
+matched,Nobel prize rows,matched,697
+only_nobel,Nobel prize rows,all reasons,339
+only_world_bank,World Bank country-year rows,no Nobel prize that country-year,13897
+only_nobel,Nobel prize rows,unmatched_country_mismatch,1
+only_nobel,Nobel prize rows,unmatched_missing_country,3
+only_nobel,Nobel prize rows,unmatched_organization_no_country,3
+only_nobel,Nobel prize rows,unmatched_year_out_of_wb_range,332
+matched_world_bank_keys,World Bank country-year rows,used by >=1 prize,425
