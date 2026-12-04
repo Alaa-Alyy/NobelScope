@@ -321,7 +321,9 @@ def apply_country_mapping(
         return out
 
     base_series = out[source_col].where(out[source_col].notna(), None)
-    base_series = base_series.map(lambda v: re.sub(r"\s+", " ", str(v)).strip() if v is not None and str(v).strip() else None)
+    base_series = base_series.map(
+        lambda v: re.sub(r"\s+", " ", str(v)).strip() if not pd.isna(v) and str(v).strip() else None
+    )
 
     if mapping_df is None or mapping_df.empty:
         out[target_col_name] = base_series
