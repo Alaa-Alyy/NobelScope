@@ -1,0 +1,4 @@
+# Raw snapshots must keep their exact original bytes so MANIFEST.csv hashes
+# stay valid on every machine. Without this, Windows' core.autocrlf=true
+# rewrites LF to CRLF on checkout and the integrity check fails.
+data/raw/** -text
