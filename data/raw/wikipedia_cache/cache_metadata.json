@@ -1,0 +1,14 @@
+{
+  "robots.txt": {
+    "source_url": "https://en.wikipedia.org/robots.txt",
+    "retrieved_at_utc": "2026-11-30T08:45:10.699017+00:00",
+    "sha256": "48b98d80c8444d37cdf50cc9a4d2257b66039477e581066d2356062a4cbd678f",
+    "original_path": "wikipedia/20261130T084512443764Z/robots.txt"
+  },
+  "laureates_by_country.html": {
+    "source_url": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country",
+    "retrieved_at_utc": "2026-11-30T08:45:12.230924+00:00",
+    "sha256": "1e96b46718076e97e93177bbcab5d77367b90138f81517c851e7aaa525ff8416",
+    "original_path": "wikipedia/20261130T084512443764Z/laureates_by_country.html"
+  }
+}
