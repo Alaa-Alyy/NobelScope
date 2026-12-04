@@ -1,0 +1,16 @@
+country_code,country,unique_laureates,prize_rows,population_2025,laureates_per_10m,eligible_for_ranking,wikipedia_laureate_count,wikipedia_comparison_status,rank
+SWE,Sweden,30,30,10596620.0,28.311,True,34,count_mismatch,1
+CHE,Switzerland,24,27,9092436.0,26.396,True,27,count_mismatch,2
+NOR,Norway,13,13,5610870.0,23.169,True,14,count_mismatch,3
+AUT,Austria,20,20,9208163.0,21.72,True,25,count_mismatch,4
+DNK,Denmark,12,12,6009169.0,19.969,True,14,count_mismatch,5
+GBR,United Kingdom,112,113,69487000.0,16.118,True,143,count_mismatch,6
+TLS,Timor-Leste,2,2,1418517.0,14.099,True,2,exact_match,7
+HUN,Hungary,12,12,9514251.0,12.613,True,16,count_mismatch,8
+NLD,Netherlands,20,20,18087633.0,11.057,True,22,count_mismatch,9
+LTU,Lithuania,3,3,2888774.0,10.385,True,3,exact_match,10
+DEU,Germany,86,86,83491249.0,10.3,True,116,count_mismatch,11
+FRA,France,67,67,68720337.0,9.75,True,78,count_mismatch,12
+BEL,Belgium,11,11,11941781.0,9.211,True,12,count_mismatch,13
+IRL,Ireland,5,5,5484367.0,9.117,True,11,count_mismatch,14
+USA,United States,306,309,341784857.0,8.953,True,426,count_mismatch,15

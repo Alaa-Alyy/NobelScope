@@ -1,0 +1,44 @@
+{
+  "paths": {
+    "raw": "data/raw",
+    "interim": "data/interim",
+    "rejected": "data/rejected",
+    "final": "data/final",
+    "reports": "reports",
+    "figures": "reports/figures",
+    "log": "person5/logs/transformation.log"
+  },
+  "sources": {
+    "nobel": "https://api.nobelprize.org/2.1/laureates",
+    "world_bank": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country"
+  },
+  "network": {
+    "timeout_seconds": 25,
+    "attempts": 3,
+    "backoff_seconds": 1.5,
+    "request_delay_seconds": 0.25,
+    "wikipedia_delay_seconds": 1,
+    "nobel_page_size": 100
+  },
+  "world_bank_metadata_lines": 4,
+  "team_date_range": {
+    "start": null,
+    "end": null
+  },
+  "person2_outputs": {
+    "combined_raw_json": "data/interim/nobel_api_combined_raw.json",
+    "nobel_extracted_csv": "data/interim/nobel_api_extracted.csv",
+    "integrated_csv": "data/interim/integrated_dataset.csv",
+    "country_comparison_csv": "data/interim/country_comparison.csv",
+    "unmatched_csv": "data/interim/merge_unmatched_records.csv",
+    "api_report_md": "reports/api_extraction_report.md",
+    "integration_report_md": "reports/integration_report.md"
+  },
+  "teammate_inputs": {
+    "nobel_cleaned_csv": "data/interim/nobel_cleaned.csv",
+    "historical_country_mapping_csv": "data/interim/historical_country_mapping.csv",
+    "population_long_csv": "data/interim/population_long.csv",
+    "wikipedia_counts_csv": "data/interim/wikipedia_country_counts.csv"
+  }
+}
