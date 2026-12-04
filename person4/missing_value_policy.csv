@@ -1,0 +1,50 @@
+column,policy,explanation,missing_before,missing_after,missing_pct_before,missing_pct_after,missing_after_individuals,missing_after_organizations,imputed_values
+laureate_prize_id,required_reject_row_if_missing,Row key (one row per prize).,0.0,0,0.0,0.0,0,0,0
+laureate_id,required_reject_row_if_missing,Laureate key from the Nobel API.,0.0,0,0.0,0.0,0,0,0
+prize_id,required_reject_row_if_missing,Prize key (category + year).,0.0,0,0.0,0.0,0,0,0
+laureate_type,required_reject_row_if_missing,Separates people from organizations.,0.0,0,0.0,0.0,0,0,0
+laureate_name,required_reject_row_if_missing,Display name (person or organization).,0.0,0,0.0,0.0,0,0,0
+full_name,structural_null_for_organizations,People only. Null for organizations by definition.,31.0,31,2.99,2.99,0,31,0
+known_name,structural_null_for_organizations,People only.,31.0,31,2.99,2.99,0,31,0
+organization_name,structural_null_for_individuals,Organizations only.,1005.0,1005,97.01,97.01,1005,0,0
+acronym,keep_null_not_applicable,Only some organizations have an acronym.,1021.0,1021,98.55,98.55,1005,16,0
+gender,structural_null_for_organizations,People only; never guessed from the name.,31.0,31,2.99,2.99,0,31,0
+birth_date,structural_null_for_organizations,People only. Partial dates (YYYY-00-00) are kept as text for Person 5.,31.0,31,2.99,2.99,0,31,0
+birth_year,structural_null_for_organizations,People only.,31.0,31,2.99,2.99,0,31,0
+birth_city,structural_null_for_organizations,People only; if a person has none the source does not publish it.,38.0,38,3.67,3.67,7,31,0
+birth_city_current,structural_null_for_organizations,People only.,38.0,38,3.67,3.67,7,31,0
+birth_country,structural_null_for_organizations,People only.,34.0,34,3.28,3.28,3,31,0
+birth_country_historical,structural_null_for_organizations,People only.,34.0,34,3.28,3.28,3,31,0
+birth_country_current,structural_null_for_organizations,People only.,34.0,34,3.28,3.28,3,31,0
+founded_date,structural_null_for_individuals,Organizations only; several organizations have no founding data in the API.,1006.0,1006,97.1,97.1,1005,1,0
+founded_city,structural_null_for_individuals,Organizations only.,1011.0,1011,97.59,97.59,1005,6,0
+founded_country_historical,structural_null_for_individuals,Organizations only.,1008.0,1008,97.3,97.3,1005,3,0
+founded_country_current,structural_null_for_individuals,Organizations only.,1008.0,1008,97.3,97.3,1005,3,0
+country_historical,keep_null_unknown_in_source,Birth (people) or founding (organizations) country as named at the time. Not filled from other fields.,6.0,6,0.58,0.58,3,3,0
+country_current,keep_null_unknown_in_source,"Current country of birth/founding place. Missing rows stay in the dataset, get country_missing_reason, and cannot match population.",6.0,6,0.58,0.58,3,3,0
+death_date,keep_null_not_applicable,Null means the laureate is alive or is an organization; the source does not distinguish 'unknown'.,335.0,335,32.34,32.34,304,31,0
+death_city,keep_null_not_applicable,See death_date.,362.0,362,34.94,34.94,331,31,0
+death_country,keep_null_not_applicable,See death_date.,356.0,356,34.36,34.36,325,31,0
+death_country_current,keep_null_not_applicable,See death_date.,356.0,356,34.36,34.36,325,31,0
+award_year,required_reject_row_if_missing,Needed for every merge and validation.,0.0,0,0.0,0.0,0,0,0
+date_awarded,keep_null_unknown_in_source,Exact award date; parsing is Person 5's step.,0.0,0,0.0,0.0,0,0,0
+category,required_reject_row_if_missing,Every laureate must have a category (assignment validation rule).,0.0,0,0.0,0.0,0,0,0
+category_code,required_reject_row_if_missing,Derived from the prize link.,0.0,0,0.0,0.0,0,0,0
+prize_status,required_reject_row_if_missing,received / declined / restricted; kept as published.,0.0,0,0.0,0.0,0,0,0
+prize_motivation,required_reject_row_if_missing,Input of the text features (Person 3).,0.0,0,0.0,0.0,0,0,0
+prize_top_motivation,keep_null_not_applicable,Only shared prizes with a common motivation have one.,1010.0,1010,97.49,97.49,979,31,0
+prize_share,required_reject_row_if_missing,"Must be 1, 1/2, 1/3 or 1/4 (assignment validation rule).",0.0,0,0.0,0.0,0,0,0
+prize_share_numeric,required_reject_row_if_missing,Numeric form of prize_share.,0.0,0,0.0,0.0,0,0,0
+prize_amount,keep_null_unknown_in_source,Nominal prize amount in SEK.,0.0,0,0.0,0.0,0,0,0
+prize_amount_adjusted,keep_null_unknown_in_source,Inflation-adjusted amount in SEK.,0.0,0,0.0,0.0,0,0,0
+sort_order,keep_null_unknown_in_source,Order among co-laureates.,0.0,0,0.0,0.0,0,0,0
+laureate_prize_count,required_reject_row_if_missing,Number of prizes of the laureate.,0.0,0,0.0,0.0,0,0,0
+is_multiple_prize_laureate,required_reject_row_if_missing,Multi-prize flag.,0.0,0,0.0,0.0,0,0,0
+affiliation_names,keep_null_not_applicable,Peace and Literature laureates and organizations usually have no affiliation.,270.0,270,26.06,26.06,239,31,0
+affiliation_countries_current,keep_null_not_applicable,See affiliation_names.,270.0,270,26.06,26.06,239,31,0
+wikidata_id,keep_null_unknown_in_source,External identifier.,0.0,0,0.0,0.0,0,0,0
+wikipedia_slug,keep_null_unknown_in_source,External identifier.,0.0,0,0.0,0.0,0,0,0
+country_current_standardized,keep_null_unknown_in_source,Person 4: World Bank name for country_current via the reviewed mapping; null when country_current is null or has no approved mapping.,,6,,0.58,3,3,0
+country_iso3,keep_null_not_applicable,Person 4: World Bank code; null for names without a World Bank economy (e.g. Taiwan).,,7,,0.68,4,3,0
+country_mapping_status,required_reject_row_if_missing,Person 4: review status of the country mapping for this row.,,0,,0.0,0,0,0
+country_missing_reason,keep_null_not_applicable,Person 4: filled only when country_current is null.,,1030,,99.42,1002,28,0

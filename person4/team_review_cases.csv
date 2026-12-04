@@ -1,0 +1,14 @@
+area,item,status,proposal,why
+country_mapping,Palestine,needs_team_review,West Bank and Gaza,Naming decision: World Bank label for this economy is 'West Bank and Gaza'. Team should confirm the label before it is used.
+country_mapping,Taiwan,approved_no_world_bank_equivalent,,World Bank does not publish Taiwan; the name is kept so Nobel and Wikipedia rows align. No population can be attached.
+country_mapping,Tibet,needs_team_review,China,"Nobel API maps the Tibet-born laureate to countryNow 'China' (birthplace-based), while Wikipedia lists Tibet separately. Team decides whether the comparison should merge it into China. Also used as a historical birth country; those records keep the per-record Nobel API countryNow: China (1)."
+country_mapping,Yugoslavia,no_current_equivalent,,"Dissolved state (successors: Serbia, Croatia, Slovenia, Bosnia and Herzegovina...); cannot be mapped to one current country by name."
+missing_country,1004_lit_2021 (Abdulrazak Gurnah),individual_has_no_birthplace_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
+missing_country,881_pea_2012 (European Union),organization_has_no_founding_country_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
+missing_country,1046_eco_2024 (James A. Robinson),individual_has_no_birthplace_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
+missing_country,1052_phy_2025 (John M. Martinis),individual_has_no_birthplace_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
+missing_country,893_pea_2013 (Organisation for the Prohibition of Chemical Weapons),organization_has_no_founding_country_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
+missing_country,994_pea_2020 (World Food Programme),organization_has_no_founding_country_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
+prize_status,629_lit_1958 (Boris Leonidovich Pasternak),restricted,keep (official laureate),Declined/restricted prizes are still listed by the Nobel Foundation; Person 6 validation should allow them.
+prize_status,637_lit_1964 (Jean-Paul Sartre),declined,keep (official laureate),Declined/restricted prizes are still listed by the Nobel Foundation; Person 6 validation should allow them.
+prize_status,531_pea_1973 (Le Duc Tho),declined,keep (official laureate),Declined/restricted prizes are still listed by the Nobel Foundation; Person 6 validation should allow them.

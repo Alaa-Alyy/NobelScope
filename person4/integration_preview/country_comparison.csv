@@ -1,0 +1,90 @@
+country,our_country_name,wikipedia_country_name,our_unique_laureates,our_prize_rows,wikipedia_count,wikipedia_count_raw,wikipedia_is_range,wikipedia_range_min,wikipedia_range_max,difference,prize_vs_wiki_difference,match_status,notes
+United States,United States,United States,306,309,426,426 (429)[Note 1],False,,,-120,-117,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+United Kingdom,United Kingdom,United Kingdom,112,113,143,143 (144)[Note 2],False,,,-31,-30,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Germany,Germany,Germany,86,86,116,116,False,,,-30,-30,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+France,France,France,67,67,78,78 (79)[Note 3],False,,,-11,-11,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Japan,Japan,Japan,32,32,34,34,False,,,-2,-2,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Russian Federation,Russian Federation,Russia/ USSR,30,30,30,30,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Sweden,Sweden,Sweden,30,30,34,34,False,,,-4,-4,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Poland,Poland,Poland,28,29,19,19 (20)[Note 3],False,,,9,10,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Canada,Canada,Canada,24,24,30,30,False,,,-6,-6,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Switzerland,Switzerland,Switzerland,24,27,27,27,False,,,-3,0,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Austria,Austria,Austria,20,20,25,25,False,,,-5,-5,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Italy,Italy,Italy,20,20,21,21,False,,,-1,-1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Netherlands,Netherlands,Netherlands,20,20,22,22,False,,,-2,-2,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Norway,Norway,Norway,13,13,14,14,False,,,-1,-1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+China,China,China,12,12,3,3,False,,,9,9,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Denmark,Denmark,Denmark,12,12,14,14,False,,,-2,-2,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Hungary,Hungary,Hungary,12,12,16,16,False,,,-4,-4,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Australia,Australia,Australia,11,11,15,15,False,,,-4,-4,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Belgium,Belgium,Belgium,11,11,12,12,False,,,-1,-1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+South Africa,South Africa,South Africa,10,10,12,12,False,,,-2,-2,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+India,India,India,9,9,13,13,False,,,-4,-4,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Spain,Spain,Spain,7,7,8,8,False,,,-1,-1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Czechia,Czechia,Czechia,6,6,6,6,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+"Egypt, Arab Rep.","Egypt, Arab Rep.",Egypt,6,6,6,6,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Israel,Israel,Israel,6,6,14,14,False,,,-8,-8,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Ukraine,Ukraine,Ukraine,6,6,7,7,False,,,-1,-1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Finland,Finland,Finland,5,5,5,5,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Ireland,Ireland,Ireland,5,5,11,11,False,,,-6,-6,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Argentina,Argentina,Argentina,4,4,5,5,False,,,-1,-1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Belarus,Belarus,Belarus,4,4,6,6,False,,,-2,-2,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Romania,Romania,Romania,4,4,4,4,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Turkiye,Turkiye,Turkey,4,4,3,3,False,,,1,1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+"Iran, Islamic Rep.","Iran, Islamic Rep.",Iran,3,3,2,2,False,,,1,1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+"Korea, Rep.","Korea, Rep.",South Korea,3,3,3,3,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Lithuania,Lithuania,Lithuania,3,3,3,3,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Mexico,Mexico,Mexico,3,3,3,3,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+New Zealand,New Zealand,New Zealand,3,3,3,3,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Pakistan,Pakistan,Pakistan,3,3,2,2,False,,,1,1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Algeria,Algeria,Algeria,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Bangladesh,Bangladesh,Bangladesh,2,2,1,1,False,,,1,1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Bosnia and Herzegovina,Bosnia and Herzegovina,,2,2,,,False,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
+Chile,Chile,Chile,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Colombia,Colombia,Colombia,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Guatemala,Guatemala,Guatemala,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Liberia,Liberia,Liberia,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Luxembourg,Luxembourg,Luxembourg,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Portugal,Portugal,Portugal,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+St. Lucia,St. Lucia,Saint Lucia,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Timor-Leste,Timor-Leste,East Timor,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Tunisia,Tunisia,Tunisia,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+"Venezuela, RB","Venezuela, RB",Venezuela,2,2,2,2,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Azerbaijan,Azerbaijan,Azerbaijan,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Brazil,Brazil,Brazil,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Bulgaria,Bulgaria,Bulgaria,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+"Congo, Dem. Rep.","Congo, Dem. Rep.",Democratic Republic of the Congo,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Costa Rica,Costa Rica,Costa Rica,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Croatia,Croatia,,1,1,,,False,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
+Cyprus,Cyprus,Cyprus,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Ethiopia,Ethiopia,Ethiopia,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Faroe Islands,Faroe Islands,Faroe Islands,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Ghana,Ghana,Ghana,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Greece,Greece,Greece,1,1,2,2,False,,,-1,-1,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Iceland,Iceland,Iceland,1,1,3,3,False,,,-2,-2,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Indonesia,Indonesia,,1,1,,,False,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
+Iraq,Iraq,Iraq,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Jordan,Jordan,Jordan,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Kenya,Kenya,Kenya,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Latvia,Latvia,Latvia,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Lebanon,Lebanon,Lebanon,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Madagascar,Madagascar,,1,1,,,False,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
+Morocco,Morocco,Morocco,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Myanmar,Myanmar,Myanmar,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Nigeria,Nigeria,Nigeria,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+North Macedonia,North Macedonia,North Macedonia,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Peru,Peru,Peru,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Philippines,Philippines,Philippines,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Slovak Republic,Slovak Republic,,1,1,,,False,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
+Slovenia,Slovenia,,1,1,,,False,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
+Taiwan,Taiwan,Taiwan,1,1,,1–6[Note 4],True,1,6,,,wikipedia_count_ambiguous_range,"Wikipedia shows a range 1-6, not a single count; our count 1 is inside that range. No numeric difference computed."
+Trinidad and Tobago,Trinidad and Tobago,Trinidad and Tobago,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Viet Nam,Viet Nam,Vietnam,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+"Yemen, Rep.","Yemen, Rep.",Yemen,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Zimbabwe,Zimbabwe,Zimbabwe,1,1,1,1,False,,,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+"Hong Kong SAR, China",,Hong Kong,0,0,1,1,False,,,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
+Palestine,,Palestine,0,0,1,1,False,,,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
+Saudi Arabia,,Saudi Arabia,0,0,1,1,False,,,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
+Tanzania,,Tanzania,0,0,1,1,False,,,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
+Tibet,,Tibet,0,0,1,1,False,,,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
+Yugoslavia,,Yugoslavia,0,0,1,1,False,,,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
