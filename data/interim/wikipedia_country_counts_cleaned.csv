@@ -1,0 +1,84 @@
+source_row,country_as_displayed,count_as_displayed,country,laureate_count,prize_count,count_min,count_max,count_status,wikipedia_count,wikipedia_count_raw
+1,United States,426 (429) [ Note 1 ],United States,426,429,426,426,exact,426,426 (429) [ Note 1 ]
+2,United Kingdom,143 (144) [ Note 2 ],United Kingdom,143,144,143,143,exact,143,143 (144) [ Note 2 ]
+3,Germany,116,Germany,116,,116,116,exact,116,116
+4,France,78 (79) [ Note 3 ],France,78,79,78,78,exact,78,78 (79) [ Note 3 ]
+5,Japan,34,Japan,34,,34,34,exact,34,34
+6,Sweden,34,Sweden,34,,34,34,exact,34,34
+7,Russia / USSR,30,Russia / USSR,30,,30,30,exact,30,30
+8,Canada,30,Canada,30,,30,30,exact,30,30
+9,Switzerland,27,Switzerland,27,,27,27,exact,27,27
+10,Austria,25,Austria,25,,25,25,exact,25,25
+11,Netherlands,22,Netherlands,22,,22,22,exact,22,22
+12,Italy,21,Italy,21,,21,21,exact,21,21
+13,Poland,19 (20) [ Note 3 ],Poland,19,20,19,19,exact,19,19 (20) [ Note 3 ]
+14,Hungary,16,Hungary,16,,16,16,exact,16,16
+15,Australia,15,Australia,15,,15,15,exact,15,15
+16,Israel,14,Israel,14,,14,14,exact,14,14
+17,Denmark,14,Denmark,14,,14,14,exact,14,14
+18,Norway,14,Norway,14,,14,14,exact,14,14
+19,India,13,India,13,,13,13,exact,13,13
+21,Belgium,12,Belgium,12,,12,12,exact,12,12
+22,South Africa,12,South Africa,12,,12,12,exact,12,12
+23,Ireland,11,Ireland,11,,11,11,exact,11,11
+24,Spain,8,Spain,8,,8,8,exact,8,8
+25,Ukraine,7,Ukraine,7,,7,7,exact,7,7
+26,Belarus,6,Belarus,6,,6,6,exact,6,6
+27,Czechia,6,Czechia,6,,6,6,exact,6,6
+28,Egypt,6,Egypt,6,,6,6,exact,6,6
+29,Taiwan,1–6 [ Note 4 ],Taiwan,,,1,6,range,,1–6 [ Note 4 ]
+30,Argentina,5,Argentina,5,,5,5,exact,5,5
+31,Finland,5,Finland,5,,5,5,exact,5,5
+32,Romania,4,Romania,4,,4,4,exact,4,4
+33,China,3,China,3,,3,3,exact,3,3
+34,Iceland,3,Iceland,3,,3,3,exact,3,3
+35,Lithuania,3,Lithuania,3,,3,3,exact,3,3
+36,Mexico,3,Mexico,3,,3,3,exact,3,3
+37,New Zealand,3,New Zealand,3,,3,3,exact,3,3
+38,South Korea,3,South Korea,3,,3,3,exact,3,3
+39,Turkey,3,Turkey,3,,3,3,exact,3,3
+40,Algeria,2,Algeria,2,,2,2,exact,2,2
+41,Chile,2,Chile,2,,2,2,exact,2,2
+42,Colombia,2,Colombia,2,,2,2,exact,2,2
+43,East Timor,2,East Timor,2,,2,2,exact,2,2
+44,Iran,2,Iran,2,,2,2,exact,2,2
+45,Greece,2,Greece,2,,2,2,exact,2,2
+46,Guatemala,2,Guatemala,2,,2,2,exact,2,2
+47,Liberia,2,Liberia,2,,2,2,exact,2,2
+48,Luxembourg,2,Luxembourg,2,,2,2,exact,2,2
+49,Pakistan,2,Pakistan,2,,2,2,exact,2,2
+50,Portugal,2,Portugal,2,,2,2,exact,2,2
+51,Saint Lucia,2,Saint Lucia,2,,2,2,exact,2,2
+52,Tunisia,2,Tunisia,2,,2,2,exact,2,2
+53,Venezuela,2,Venezuela,2,,2,2,exact,2,2
+54,Azerbaijan,1,Azerbaijan,1,,1,1,exact,1,1
+55,Bangladesh,1,Bangladesh,1,,1,1,exact,1,1
+56,Brazil,1,Brazil,1,,1,1,exact,1,1
+57,Bulgaria,1,Bulgaria,1,,1,1,exact,1,1
+58,Costa Rica,1,Costa Rica,1,,1,1,exact,1,1
+59,Democratic Republic of the Congo,1,Democratic Republic of the Congo,1,,1,1,exact,1,1
+60,Cyprus,1,Cyprus,1,,1,1,exact,1,1
+61,Ethiopia,1,Ethiopia,1,,1,1,exact,1,1
+62,Faroe Islands,1,Faroe Islands,1,,1,1,exact,1,1
+63,Ghana,1,Ghana,1,,1,1,exact,1,1
+64,Hong Kong,1,Hong Kong,1,,1,1,exact,1,1
+65,Iraq,1,Iraq,1,,1,1,exact,1,1
+66,Jordan,1,Jordan,1,,1,1,exact,1,1
+67,Kenya,1,Kenya,1,,1,1,exact,1,1
+68,Latvia,1,Latvia,1,,1,1,exact,1,1
+69,Lebanon,1,Lebanon,1,,1,1,exact,1,1
+70,North Macedonia,1,North Macedonia,1,,1,1,exact,1,1
+71,Morocco,1,Morocco,1,,1,1,exact,1,1
+72,Myanmar,1,Myanmar,1,,1,1,exact,1,1
+73,Nigeria,1,Nigeria,1,,1,1,exact,1,1
+74,Palestine,1,Palestine,1,,1,1,exact,1,1
+75,Peru,1,Peru,1,,1,1,exact,1,1
+76,Philippines,1,Philippines,1,,1,1,exact,1,1
+77,Saudi Arabia,1,Saudi Arabia,1,,1,1,exact,1,1
+78,Tanzania,1,Tanzania,1,,1,1,exact,1,1
+79,Tibet,1,Tibet,1,,1,1,exact,1,1
+80,Trinidad and Tobago,1,Trinidad and Tobago,1,,1,1,exact,1,1
+81,Vietnam,1,Vietnam,1,,1,1,exact,1,1
+82,Yemen,1,Yemen,1,,1,1,exact,1,1
+83,Yugoslavia,1,Yugoslavia,1,,1,1,exact,1,1
+84,Zimbabwe,1,Zimbabwe,1,,1,1,exact,1,1
