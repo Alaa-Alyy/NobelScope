@@ -292,7 +292,24 @@ def load_wikipedia_input(
         df = df.rename(columns=rename_map)
 
     if "wikipedia_count_raw" not in df.columns:
-        df["wikipedia_count_raw"] = df["wikipedia_count"].astype(str)
+        raw_counts_path = ROOT / "data" / "interim" / "wikipedia_country_counts_raw.csv"
+        if raw_counts_path.exists():
+            raw_tbl = pd.read_csv(raw_counts_path, encoding="utf-8")
+            if len(raw_tbl.columns) >= 2:
+                raw_country_col, raw_val_col = raw_tbl.columns[0], raw_tbl.columns[1]
+                raw_map = {
+                    re.sub(r"\[[^\]]+\]", "", str(c)).strip().casefold(): str(v).strip()
+                    for c, v in zip(raw_tbl[raw_country_col], raw_tbl[raw_val_col])
+                    if pd.notna(c)
+                }
+                df["wikipedia_count_raw"] = df["country"].map(
+                    lambda c: raw_map.get(re.sub(r"\[[^\]]+\]", "", str(c)).strip().casefold(), "")
+                )
+        if "wikipedia_count_raw" not in df.columns:
+            df["wikipedia_count_raw"] = df["wikipedia_count"].astype(str)
+        else:
+            empty_mask = df["wikipedia_count_raw"].astype(str).str.strip() == ""
+            df.loc[empty_mask, "wikipedia_count_raw"] = df.loc[empty_mask, "wikipedia_count"].astype(str)
     if "wikipedia_count" in df.columns:
         df["wikipedia_count"] = pd.to_numeric(df["wikipedia_count"], errors="coerce").astype("Int64")
 
@@ -584,11 +601,12 @@ def compare_with_wikipedia(
     statuses: list[str] = []
     notes: list[str] = []
 
-    for ind, ours, prizes, wcnt in zip(
+    for ind, ours, prizes, wcnt, wraw in zip(
         comp["_merge"],
         comp["our_unique_laureates"],
         comp["our_prize_rows"],
         comp["wikipedia_count"],
+        comp["wikipedia_count_raw"],
     ):
         ours = int(ours)
         prizes = int(prizes)
@@ -603,6 +621,11 @@ def compare_with_wikipedia(
             prize_diffs.append(None)
             statuses.append("only_in_wikipedia")
             notes.append("Present in Wikipedia summary but absent/unmapped in Nobel API countryNow")
+        elif pd.notna(wraw) and re.search(r"\d+\s*[–\-—]\s*\d+", str(wraw)):
+            differences.append(None)
+            prize_diffs.append(None)
+            statuses.append("ambiguous_wikipedia_range")
+            notes.append(f"Wikipedia displays an ambiguous range ({wraw}); not labeled exact_match")
         else:
             if pd.isna(wcnt):
                 differences.append(None)
