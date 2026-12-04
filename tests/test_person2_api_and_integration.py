@@ -409,3 +409,33 @@ def test_wikipedia_comparison_counts_unique_laureates_not_prize_rows() -> None:
     assert by_country.loc["Peru", "match_status"] == "only_in_our_data"
     assert by_country.loc["Yugoslavia", "match_status"] == "only_in_wikipedia"
     assert wiki_stats["multi_prize_extra_rows"] == 1
+
+
+def test_manifest_serializes_whole_number_rows_as_integers(tmp_path: Path) -> None:
+    from src.raw_snapshots import read_manifest, save_capture
+
+    raw_dir = tmp_path / "raw"
+    save_capture(
+        raw_dir,
+        "nobel",
+        [("sample.json", "https://example.org/nobel", "2026-12-04T00:00:00+00:00", b"{}", 100.0, "notes", "HTTPS GET")],
+    )
+    rows = read_manifest(raw_dir)
+    assert len(rows) == 1
+    assert rows[0]["rows"] == "100"
+    assert int(rows[0]["rows"]) == 100
+
+
+def test_wikipedia_range_not_labeled_exact_match() -> None:
+    nobel = pd.DataFrame([
+        {"laureate_prize_id": "10_che_1986", "laureate_id": "10", "country_current": "Taiwan"},
+    ])
+    wiki = pd.DataFrame([
+        {"country": "Taiwan", "wikipedia_count": 1, "wikipedia_count_raw": "1–6[Note 4]"},
+    ])
+    comp, _ = compare_with_wikipedia(nobel, wiki)
+    row = comp.set_index("country").loc["Taiwan"]
+    assert row["wikipedia_count_raw"] == "1–6[Note 4]"
+    assert row["match_status"] == "ambiguous_wikipedia_range"
+
+

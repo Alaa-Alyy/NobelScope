@@ -146,12 +146,33 @@ def capture_wikipedia(url, network, contact):
     ]
 
 
+def _as_manifest_int(value):
+    """Normalize whole-number manifest counts (e.g. 100.0 or '100.0') to int."""
+    if value is None or value == "":
+        return ""
+    if isinstance(value, bool):
+        return int(value)
+    if isinstance(value, int):
+        return value
+    if isinstance(value, float):
+        return int(value) if value.is_integer() else value
+    text = str(value).strip()
+    try:
+        num = float(text)
+    except ValueError:
+        return value
+    return int(num) if num.is_integer() else value
+
+
 def save_capture(raw_dir, source, files):
     """Publish a complete capture and update the manifest as a single inventory."""
     raw_dir.mkdir(parents=True, exist_ok=True)
     snapshot_id = utc_now().strftime("%Y%m%dT%H%M%S%fZ")
     folder = raw_dir / source / snapshot_id
     previous = read_manifest(raw_dir)
+    for row in previous:
+        row["rows"] = _as_manifest_int(row.get("rows"))
+        row["size_bytes"] = _as_manifest_int(row.get("size_bytes"))
     paths = []
     temp_path = None
     folder.mkdir(parents=True, exist_ok=False)
@@ -163,7 +184,7 @@ def save_capture(raw_dir, source, files):
                 stream.write(payload)
             previous.append(dict(zip(FIELDS, [
                 path.relative_to(raw_dir).as_posix(), url, stamp, hashlib.sha256(payload).hexdigest(),
-                count, notes, source, method, len(payload), snapshot_id,
+                _as_manifest_int(count), notes, source, method, _as_manifest_int(len(payload)), snapshot_id,
             ])))
         with NamedTemporaryFile("w", encoding="utf-8", newline="", dir=raw_dir, delete=False) as stream:
             temp_path = Path(stream.name)
