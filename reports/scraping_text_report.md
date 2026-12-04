@@ -1,92 +1,24 @@
+# Person 3 — Scraping & Text Lead
 
-# Scraping & Text Processing Report
-## Person 3 — Scraping & Text Lead
+## Sources and reproducibility
+Reused Person 1's byte-identical Wikipedia HTML and robots.txt from snapshot 20261130T084512443764Z. The HTML retrieval timestamp is 2026-11-30T08:45:12.230924+00:00 (original manifest, not a new download). Cache metadata records original paths, URLs, timestamps and SHA-256. Cache copies are registered in MANIFEST.csv to preserve Person 1's integrity checks. No network request was made during the delivered run. Source: https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country . Wikipedia content is subject to its applicable attribution/license terms; retain the source URL and snapshot.
 
-### 1. Wikipedia Scraping
+Offline command: `python -m src.person3`. Tests: `python -m pytest -q`. Install project dependencies before going offline. No NLTK, WordNet, or model download is needed. Optional live refresh: `python -m src.wikipedia_scraper --refresh --contact YOUR_REAL_TEAM_EMAIL` (replace placeholder). It checks robots.txt before fetching the page, uses a descriptive User-Agent, waits at least one second or the robots crawl delay, sets a timeout, and stops on HTTP failure or disallow. Refresh is saved separately under data/interim/wikipedia_refresh and does not overwrite original raw snapshots. Live refresh was not executed; robots denial was tested with a mock. The team must supply a real contact and review current site policies before refresh. Cached robots permits the page for the project agent; that is not a blanket legal permission.
 
-- Source: Wikipedia — List of Nobel laureates by country.
-- Used a previously downloaded HTML snapshot.
-- Extracted the relevant table using pandas read_html.
-- Selected the table containing country names and Nobel laureate counts.
+## Parsing and outputs
+Select the summary table by header names, not a fixed index. Preserve displayed strings and source row. Remove numeric, alphabetic and Note markers; normalize whitespace; parse complete integer or integer-with-parenthesized-prize-count. Keep historical country labels unchanged. No country mapping is inferred.
 
-### 2. Wikipedia Data Cleaning
+83 country rows extracted, 83 retained; 82 exact counts, 1 range, zero unparsed. Taiwan displays 1–6: retain bounds 1 and 6 and leave scalar count missing, rather than invent a value. Parenthetical prize counts are separate and missing when not explicitly stated. Examples: `426 (429) [ Note 1 ]` → laureates 426, prizes 429; `Egypt [a]` → Egypt; `12[1] (13)` → 12 and 13. Wikipedia attribution may include multiple countries and differs from API birth/founded country. The page itself contains quality warnings.
 
-- Removed footnote markers.
-- Extracted laureate counts and prize counts using regular expressions.
-- Removed one completely blank row.
-- Final number of country records: 83.
-- Missing laureate_count values: 0.
-- Missing prize_count values: 79.
-- Missing prize counts were preserved because the source did not provide them.
-- No duplicate country names were found.
+## Text processing
+Input: data/interim/nobel_api_extracted.csv, field prize_motivation, key laureate_prize_id. 1,036 unique prize-laureate rows, zero missing motivations, zero Arabic inputs. Keep original motivation, normalize Unicode and lowercase, replace punctuation with spaces, collapse whitespace. Example `Research,development` → `research development`. Keywords are alphabetic tokens of length >=3 excluding a documented English stop-word set; rank by corpus occurrence frequency, ties alphabetically. Offline conservative domain dictionary maps explicit inflections (discoveries → discovery, theories → theory); it is not a full WordNet replacement and unseen forms remain unchanged. No claim of semantic understanding. Top keyword discovery occurs 383 times.
 
-### 3. Nobel Motivation Text Processing
+Regex features on cleaned text: word_count (`\\b\\w+\\b`), research_mentions (`\\bresearch\\b`), discovery_mentions (`\\bdiscover\\w*\\b`), development_mentions (`\\bdevelop\\w*\\b`), theory_mentions (`\\btheor(?:y|ies)\\b`). Example `research discoveries development theories` → 4,1,1,1,1. Prefix patterns can overcount unrelated words; literal patterns miss synonyms; counts do not establish meaning. Missing motivations are flagged and produce zero counts.
 
-- Source: Nobel API extracted dataset.
-- Number of prize records processed: 1,036.
-- Converted motivation text to lowercase.
-- Removed punctuation and normalized whitespace.
-- Preserved the original prize_motivation column.
-- Created motivation_clean.
+Arabic module: NFKC, remove diacritics and tatweel, normalize alef variants and alif maqsura. Example `إِنْجَـازٌ عَلَى` → `انجاز علي`. May collapse meaningful spelling distinctions; not translation or Arabic stemming. Only applied when Arabic letters are detected; no actual input required it.
 
-### 4. Keyword Extraction and Lemmatization
+## Handoff
+P2: data/interim/wikipedia_country_counts.csv (country, wikipedia_count, wikipedia_count_raw, count_status, bounds, prize_count, raw fields). P2 loader accepts it. IMPORTANT: existing P2 aggregation uses sum which can convert all-missing Taiwan to zero; P2 should use sum(min_count=1) or explicitly exclude ranges from scalar comparisons. Existing integrated outputs were not regenerated or changed. P4/P5: data/interim/text_features.csv, join on laureate_prize_id, not laureate name; top_20_keywords_lemmatized.csv is corpus summary. P4/P2 must agree historical mappings and range policy; P6 can invoke src.person3.main() after API extraction. No actual team approval or GitHub upload is claimed.
 
-- Extracted words using regular expressions.
-- Applied a manually defined stop-word list.
-- Used NLTK WordNetLemmatizer.
-- Created motivation_lemmatized.
-- Created keywords_lemmatized while preserving original keywords.
-
-### 5. Text Features
-
-The following features were generated:
-
-- word_count
-- research_mentions
-- discovery_mentions
-- development_mentions
-- theory_mentions
-
-### 6. Top 20 Lemmatized Keywords
-
-The following table shows the 20 most frequent keywords
-after lemmatization and stop-word filtering.
-
-| Keyword | Frequency |
-|---|---:|
-| discovery | 383 |
-| concerning | 124 |
-| work | 113 |
-| development | 110 |
-| contribution | 87 |
-| theory | 80 |
-| structure | 70 |
-| method | 59 |
-| peace | 53 |
-| analysis | 49 |
-| effort | 49 |
-| recognition | 48 |
-| economic | 45 |
-| cell | 44 |
-| human | 44 |
-| chemical | 43 |
-| new | 41 |
-| system | 40 |
-| study | 39 |
-| research | 39 |
-
-### 7. Deliverables
-
-- wikipedia_country_counts_raw.csv
-- wikipedia_country_counts_cleaned.csv
-- text_features.csv
-- top_20_keywords_lemmatized.csv
-- scraping_text_report.md
-
-### 8. Notes and Limitations
-
-- Missing prize_count values were not estimated or filled.
-- WordNetLemmatizer was used with its default noun-based behavior.
-- Stop words were manually selected.
-- The Wikipedia HTML file was a previously downloaded snapshot,
-  not a live scrape during this processing step.
+## Defense
+Responsible scraping: cache-first, robots check, delay, real contact, bounded requests. Offline replay: original snapshot and extracted API CSV, no network. Footnotes: regex strips bracketed markers before full-match count parsing. Regex/keywords: examples above; lexical features have limited semantic coverage. See tests/test_person3.py and person3_test_results.txt.
