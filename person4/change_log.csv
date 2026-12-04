@@ -1,0 +1,466 @@
+change_id,step,source,record_id,column,rule,before,after,reason
+P4-00001,3_world_bank_entities,world_bank,*,Unnamed: 70,drop_empty_column,266 empty cells,column dropped,Trailing delimiter creates an all-empty column
+P4-00002,3_world_bank_entities,world_bank,AFE,*,world_bank_regional_or_income_aggregate,Africa Eastern and Southern,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00003,3_world_bank_entities,world_bank,AFW,*,world_bank_regional_or_income_aggregate,Africa Western and Central,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00004,3_world_bank_entities,world_bank,ARB,*,world_bank_regional_or_income_aggregate,Arab World,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00005,3_world_bank_entities,world_bank,CEB,*,world_bank_regional_or_income_aggregate,Central Europe and the Baltics,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00006,3_world_bank_entities,world_bank,CSS,*,world_bank_regional_or_income_aggregate,Caribbean small states,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00007,3_world_bank_entities,world_bank,EAP,*,world_bank_regional_or_income_aggregate,East Asia & Pacific (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00008,3_world_bank_entities,world_bank,EAR,*,world_bank_regional_or_income_aggregate,Early-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00009,3_world_bank_entities,world_bank,EAS,*,world_bank_regional_or_income_aggregate,East Asia & Pacific,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00010,3_world_bank_entities,world_bank,ECA,*,world_bank_regional_or_income_aggregate,Europe & Central Asia (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00011,3_world_bank_entities,world_bank,ECS,*,world_bank_regional_or_income_aggregate,Europe & Central Asia,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00012,3_world_bank_entities,world_bank,EMU,*,world_bank_regional_or_income_aggregate,Euro area,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00013,3_world_bank_entities,world_bank,EUU,*,world_bank_regional_or_income_aggregate,European Union,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00014,3_world_bank_entities,world_bank,FCV,*,world_bank_regional_or_income_aggregate,"Fragility, Conflict, and Violence (FCV) situations",moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00015,3_world_bank_entities,world_bank,HIC,*,world_bank_regional_or_income_aggregate,High income,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00016,3_world_bank_entities,world_bank,HPC,*,world_bank_regional_or_income_aggregate,Heavily indebted poor countries (HIPC),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00017,3_world_bank_entities,world_bank,IBD,*,world_bank_regional_or_income_aggregate,IBRD only,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00018,3_world_bank_entities,world_bank,IBT,*,world_bank_regional_or_income_aggregate,IDA & IBRD total,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00019,3_world_bank_entities,world_bank,IDA,*,world_bank_regional_or_income_aggregate,IDA total,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00020,3_world_bank_entities,world_bank,IDB,*,world_bank_regional_or_income_aggregate,IDA blend,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00021,3_world_bank_entities,world_bank,IDX,*,world_bank_regional_or_income_aggregate,IDA only,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00022,3_world_bank_entities,world_bank,INX,*,world_bank_code_not_in_country_metadata,Not classified,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00023,3_world_bank_entities,world_bank,LAC,*,world_bank_regional_or_income_aggregate,Latin America & Caribbean (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00024,3_world_bank_entities,world_bank,LCN,*,world_bank_regional_or_income_aggregate,Latin America & Caribbean,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00025,3_world_bank_entities,world_bank,LDC,*,world_bank_regional_or_income_aggregate,Least developed countries: UN classification,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00026,3_world_bank_entities,world_bank,LIC,*,world_bank_regional_or_income_aggregate,Low income,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00027,3_world_bank_entities,world_bank,LMC,*,world_bank_regional_or_income_aggregate,Lower middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00028,3_world_bank_entities,world_bank,LMY,*,world_bank_regional_or_income_aggregate,Low & middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00029,3_world_bank_entities,world_bank,LTE,*,world_bank_regional_or_income_aggregate,Late-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00030,3_world_bank_entities,world_bank,MEA,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan",moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00031,3_world_bank_entities,world_bank,MIC,*,world_bank_regional_or_income_aggregate,Middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00032,3_world_bank_entities,world_bank,MNA,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00033,3_world_bank_entities,world_bank,NAC,*,world_bank_regional_or_income_aggregate,North America,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00034,3_world_bank_entities,world_bank,OED,*,world_bank_regional_or_income_aggregate,OECD members,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00035,3_world_bank_entities,world_bank,OSS,*,world_bank_regional_or_income_aggregate,Other small states,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00036,3_world_bank_entities,world_bank,PRE,*,world_bank_regional_or_income_aggregate,Pre-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00037,3_world_bank_entities,world_bank,PSS,*,world_bank_regional_or_income_aggregate,Pacific island small states,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00038,3_world_bank_entities,world_bank,PST,*,world_bank_regional_or_income_aggregate,Post-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00039,3_world_bank_entities,world_bank,SAS,*,world_bank_regional_or_income_aggregate,South Asia,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00040,3_world_bank_entities,world_bank,SSA,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00041,3_world_bank_entities,world_bank,SSF,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00042,3_world_bank_entities,world_bank,SST,*,world_bank_regional_or_income_aggregate,Small states,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00043,3_world_bank_entities,world_bank,TEA,*,world_bank_regional_or_income_aggregate,East Asia & Pacific (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00044,3_world_bank_entities,world_bank,TEC,*,world_bank_regional_or_income_aggregate,Europe & Central Asia (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00045,3_world_bank_entities,world_bank,TLA,*,world_bank_regional_or_income_aggregate,Latin America & the Caribbean (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00046,3_world_bank_entities,world_bank,TMN,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00047,3_world_bank_entities,world_bank,TSA,*,world_bank_regional_or_income_aggregate,South Asia (IDA & IBRD),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00048,3_world_bank_entities,world_bank,TSS,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00049,3_world_bank_entities,world_bank,UMC,*,world_bank_regional_or_income_aggregate,Upper middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00050,3_world_bank_entities,world_bank,WLD,*,world_bank_regional_or_income_aggregate,World,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00051,5_country_standardization,nobel,745_eco_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00052,5_country_standardization,nobel,1004_lit_2021,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00053,5_country_standardization,nobel,866_phy_2011,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00054,5_country_standardization,nobel,292_che_1999,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.
+P4-00055,5_country_standardization,nobel,819_pea_2007,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00056,5_country_standardization,nobel,729_che_2000,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00057,5_country_standardization,nobel,644_lit_1970,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00058,5_country_standardization,nobel,1031_che_2023,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00059,5_country_standardization,nobel,1018_pea_2022,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00060,5_country_standardization,nobel,766_phy_2003,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00061,5_country_standardization,nobel,392_med_1969,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00062,5_country_standardization,nobel,450_med_1994,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00063,5_country_standardization,nobel,882_eco_2012,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00064,5_country_standardization,nobel,509_pea_1947,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00065,5_country_standardization,nobel,849_phy_2010,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00066,5_country_standardization,nobel,990_phy_2020,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00067,5_country_standardization,nobel,534_pea_1975,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00068,5_country_standardization,nobel,802_med_2006,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00069,5_country_standardization,nobel,926_eco_2015,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00070,5_country_standardization,nobel,538_pea_1978,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.
+P4-00071,5_country_standardization,nobel,960_phy_2018,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00072,5_country_standardization,nobel,33_phy_1927,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00073,5_country_standardization,nobel,499_pea_1934,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00074,5_country_standardization,nobel,368_med_1959,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00075,5_country_standardization,nobel,119_phy_1981,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00076,5_country_standardization,nobel,923_che_2015,country_current_standardized,reviewed_alias,Turkey,Turkiye,Same country; World Bank uses 'Turkiye'.
+P4-00077,5_country_standardization,nobel,845_pea_2009,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00078,5_country_standardization,nobel,428_med_1983,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00079,5_country_standardization,nobel,942_phy_2017,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00080,5_country_standardization,nobel,409_med_1976,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00081,5_country_standardization,nobel,419_med_1980,country_current_standardized,reviewed_alias,Venezuela,"Venezuela, RB",Same country; World Bank long-form name.
+P4-00082,5_country_standardization,nobel,1021_eco_2022,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00083,5_country_standardization,nobel,103_phy_1975,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00084,5_country_standardization,nobel,933_che_2016,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00085,5_country_standardization,nobel,468_pea_1905,country_current_standardized,reviewed_alias,Czech Republic,Czechia,Official short name changed in 2016; World Bank uses 'Czechia'.
+P4-00086,5_country_standardization,nobel,535_pea_1976,country_current_standardized,reviewed_alias,Northern Ireland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00087,5_country_standardization,nobel,937_lit_2016,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00088,5_country_standardization,nobel,629_lit_1958,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00089,5_country_standardization,nobel,879_che_2012,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00090,5_country_standardization,nobel,865_phy_2011,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00091,5_country_standardization,nobel,861_med_2011,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00092,5_country_standardization,nobel,261_che_1984,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00093,5_country_standardization,nobel,105_phy_1976,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00094,5_country_standardization,nobel,34_phy_1927,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00095,5_country_standardization,nobel,343_med_1947,country_current_standardized,reviewed_alias,Czech Republic,Czechia,Official short name changed in 2016; World Bank uses 'Czechia'.
+P4-00096,5_country_standardization,nobel,43_phy_1936,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00097,5_country_standardization,nobel,740_phy_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00098,5_country_standardization,nobel,562_pea_1996,country_current_standardized,reviewed_alias,East Timor,Timor-Leste,Official name of East Timor.
+P4-00099,5_country_standardization,nobel,836_med_2009,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00100,5_country_standardization,nobel,1015_che_2022,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00101,5_country_standardization,nobel,489_pea_1925,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00102,5_country_standardization,nobel,81_phy_1964,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00103,5_country_standardization,nobel,269_che_1987,country_current_standardized,reviewed_alias,South Korea,"Korea, Rep.","Republic of Korea. Must NOT map to 'Korea, Dem. People's Rep.' (North Korea)."
+P4-00104,5_country_standardization,nobel,987_med_2020,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00105,5_country_standardization,nobel,319_med_1929,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00106,5_country_standardization,nobel,241_che_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00107,5_country_standardization,nobel,873_eco_2011,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00108,5_country_standardization,nobel,1034_eco_2023,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00109,5_country_standardization,nobel,146_phy_1994,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00110,5_country_standardization,nobel,44_phy_1937,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00111,5_country_standardization,nobel,505_pea_1945,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00112,5_country_standardization,nobel,803_med_2006,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00113,5_country_standardization,nobel,410_med_1976,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00114,5_country_standardization,nobel,857_eco_2010,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00115,5_country_standardization,nobel,733_eco_2000,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00116,5_country_standardization,nobel,415_med_1978,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00117,5_country_standardization,nobel,1044_eco_2024,country_current_standardized,reviewed_alias,Turkey,Turkiye,Same country; World Bank uses 'Turkiye'.
+P4-00118,5_country_standardization,nobel,1039_che_2024,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00119,5_country_standardization,nobel,406_med_1975,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00120,5_country_standardization,nobel,776_phy_2004,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00121,5_country_standardization,nobel,877_phy_2012,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00122,5_country_standardization,nobel,997_med_2021,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00123,5_country_standardization,nobel,149_phy_1996,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00124,5_country_standardization,nobel,567_pea_1998,country_current_standardized,reviewed_alias,Northern Ireland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00125,5_country_standardization,nobel,966_pea_2018,country_current_standardized,reviewed_alias,Democratic Republic of the Congo,"Congo, Dem. Rep.","Kinshasa. Must NOT map to 'Congo, Rep.' (Brazzaville), a different country."
+P4-00126,5_country_standardization,nobel,669_lit_1992,country_current_standardized,reviewed_alias,Saint Lucia,St. Lucia,Same country; World Bank abbreviates 'Saint' to 'St.'.
+P4-00127,5_country_standardization,nobel,362_med_1956,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00128,5_country_standardization,nobel,1006_pea_2021,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00129,5_country_standardization,nobel,74_phy_1960,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00130,5_country_standardization,nobel,267_che_1987,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00131,5_country_standardization,nobel,817_lit_2007,country_current_standardized,reviewed_alias,Iran,"Iran, Islamic Rep.",Same country; World Bank long-form name.
+P4-00132,5_country_standardization,nobel,230_che_1964,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.
+P4-00133,5_country_standardization,nobel,150_phy_1996,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00134,5_country_standardization,nobel,1022_eco_2022,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00135,5_country_standardization,nobel,710_eco_1993,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00136,5_country_standardization,nobel,1025_med_2023,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00137,5_country_standardization,nobel,264_che_1986,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00138,5_country_standardization,nobel,443_med_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00139,5_country_standardization,nobel,59_phy_1952,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00140,5_country_standardization,nobel,397_med_1971,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00141,5_country_standardization,nobel,807_eco_2006,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00142,5_country_standardization,nobel,336_med_1943,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00143,5_country_standardization,nobel,452_med_1995,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00144,5_country_standardization,nobel,349_med_1950,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00145,5_country_standardization,nobel,787_eco_2004,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00146,5_country_standardization,nobel,365_med_1958,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00147,5_country_standardization,nobel,447_med_1992,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00148,5_country_standardization,nobel,212_che_1951,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00149,5_country_standardization,nobel,275_che_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00150,5_country_standardization,nobel,480_pea_1912,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00151,5_country_standardization,nobel,846_eco_2009,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00152,5_country_standardization,nobel,506_pea_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00153,5_country_standardization,nobel,909_che_2014,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00154,5_country_standardization,nobel,738_phy_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00155,5_country_standardization,nobel,454_med_1995,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00156,5_country_standardization,nobel,821_eco_2007,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00157,5_country_standardization,nobel,625_lit_1954,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00158,5_country_standardization,nobel,47_phy_1939,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00159,5_country_standardization,nobel,894_eco_2013,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00160,5_country_standardization,nobel,608_lit_1936,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00161,5_country_standardization,nobel,881_pea_2012,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00162,5_country_standardization,nobel,283_che_1995,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00163,5_country_standardization,nobel,460_med_1998,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00164,5_country_standardization,nobel,963_che_2018,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00165,5_country_standardization,nobel,494_pea_1929,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00166,5_country_standardization,nobel,778_phy_2004,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00167,5_country_standardization,nobel,1048_med_2025,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00168,5_country_standardization,nobel,358_med_1954,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00169,5_country_standardization,nobel,148_phy_1995,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00170,5_country_standardization,nobel,60_phy_1953,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00171,5_country_standardization,nobel,355_med_1953,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00172,5_country_standardization,nobel,708_eco_1992,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00173,5_country_standardization,nobel,1036_med_2024,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00174,5_country_standardization,nobel,744_eco_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00175,5_country_standardization,nobel,364_med_1958,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00176,5_country_standardization,nobel,514_pea_1953,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00177,5_country_standardization,nobel,421_med_1980,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00178,5_country_standardization,nobel,840_phy_2009,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00179,5_country_standardization,nobel,805_phy_2006,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00180,5_country_standardization,nobel,439_med_1988,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00181,5_country_standardization,nobel,326_med_1934,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00182,5_country_standardization,nobel,696_eco_1982,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00183,5_country_standardization,nobel,964_che_2018,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00184,5_country_standardization,nobel,327_med_1934,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00185,5_country_standardization,nobel,387_med_1967,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00186,5_country_standardization,nobel,398_med_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00187,5_country_standardization,nobel,158_phy_1999,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00188,5_country_standardization,nobel,438_med_1988,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00189,5_country_standardization,nobel,344_med_1947,country_current_standardized,reviewed_alias,Czech Republic,Czechia,Official short name changed in 2016; World Bank uses 'Czechia'.
+P4-00190,5_country_standardization,nobel,635_lit_1963,country_current_standardized,reviewed_alias,Turkey,Turkiye,Same country; World Bank uses 'Turkiye'.
+P4-00191,5_country_standardization,nobel,213_che_1951,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00192,5_country_standardization,nobel,972_med_2019,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00193,5_country_standardization,nobel,1009_eco_2021,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00194,5_country_standardization,nobel,777_phy_2004,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00195,5_country_standardization,nobel,751_med_2002,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00196,5_country_standardization,nobel,416_med_1978,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00197,5_country_standardization,nobel,1042_lit_2024,country_current_standardized,reviewed_alias,South Korea,"Korea, Rep.","Republic of Korea. Must NOT map to 'Korea, Dem. People's Rep.' (North Korea)."
+P4-00198,5_country_standardization,nobel,192_che_1934,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00199,5_country_standardization,nobel,441_med_1989,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00200,5_country_standardization,nobel,704_eco_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00201,5_country_standardization,nobel,985_med_2020,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00202,5_country_standardization,nobel,18_phy_1913,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00203,5_country_standardization,nobel,2_phy_1902,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00204,5_country_standardization,nobel,139_phy_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00205,5_country_standardization,nobel,262_che_1985,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00206,5_country_standardization,nobel,338_med_1944,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00207,5_country_standardization,nobel,691_eco_1978,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00208,5_country_standardization,nobel,342_med_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00209,5_country_standardization,nobel,408_med_1975,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00210,5_country_standardization,nobel,71_phy_1958,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00211,5_country_standardization,nobel,721_phy_1958,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00212,5_country_standardization,nobel,250_che_1977,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00213,5_country_standardization,nobel,818_pea_2007,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00214,5_country_standardization,nobel,564_pea_1997,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00215,5_country_standardization,nobel,547_pea_1985,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00216,5_country_standardization,nobel,191_che_1932,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00217,5_country_standardization,nobel,781_che_2004,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00218,5_country_standardization,nobel,606_lit_1933,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00219,5_country_standardization,nobel,296_med_1904,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00220,5_country_standardization,nobel,440_med_1989,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00221,5_country_standardization,nobel,728_phy_2000,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00222,5_country_standardization,nobel,160_che_1901,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00223,5_country_standardization,nobel,715_eco_1996,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00224,5_country_standardization,nobel,1046_eco_2024,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00225,5_country_standardization,nobel,204_che_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00226,5_country_standardization,nobel,116_phy_1980,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00227,5_country_standardization,nobel,884_med_2013,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00228,5_country_standardization,nobel,732_eco_2000,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00229,5_country_standardization,nobel,700_eco_1986,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00230,5_country_standardization,nobel,958_med_2018,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00231,5_country_standardization,nobel,104_phy_1975,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00232,5_country_standardization,nobel,695_eco_1981,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00233,5_country_standardization,nobel,373_med_1962,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00234,5_country_standardization,nobel,678_eco_1969,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00235,5_country_standardization,nobel,496_pea_1931,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00236,5_country_standardization,nobel,223_che_1959,country_current_standardized,reviewed_alias,Czech Republic,Czechia,Official short name changed in 2016; World Bank uses 'Czechia'.
+P4-00237,5_country_standardization,nobel,661_lit_1984,country_current_standardized,reviewed_alias,Czech Republic,Czechia,Official short name changed in 2016; World Bank uses 'Czechia'.
+P4-00238,5_country_standardization,nobel,938_med_2017,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00239,5_country_standardization,nobel,992_che_2020,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00240,5_country_standardization,nobel,138_phy_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00241,5_country_standardization,nobel,263_che_1985,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00242,5_country_standardization,nobel,762_pea_2002,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00243,5_country_standardization,nobel,565_pea_1997,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00244,5_country_standardization,nobel,1058_eco_2025,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00245,5_country_standardization,nobel,15_phy_1910,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00246,5_country_standardization,nobel,756_che_2002,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00247,5_country_standardization,nobel,66_phy_1956,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00248,5_country_standardization,nobel,66_phy_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00249,5_country_standardization,nobel,804_phy_2006,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00250,5_country_standardization,nobel,1013_phy_2022,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00251,5_country_standardization,nobel,356_med_1954,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00252,5_country_standardization,nobel,712_eco_1994,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00253,5_country_standardization,nobel,205_che_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00254,5_country_standardization,nobel,109_phy_1977,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00255,5_country_standardization,nobel,566_pea_1998,country_current_standardized,reviewed_alias,Northern Ireland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00256,5_country_standardization,nobel,1037_phy_2024,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00257,5_country_standardization,nobel,1041_che_2024,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00258,5_country_standardization,nobel,792_phy_2005,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00259,5_country_standardization,nobel,1052_phy_2025,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00260,5_country_standardization,nobel,314_med_1923,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00261,5_country_standardization,nobel,903_med_2014,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00262,5_country_standardization,nobel,507_pea_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00263,5_country_standardization,nobel,634_lit_1962,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00264,5_country_standardization,nobel,563_pea_1996,country_current_standardized,reviewed_alias,East Timor,Timor-Leste,Official name of East Timor.
+P4-00265,5_country_standardization,nobel,664_lit_1987,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00266,5_country_standardization,nobel,442_med_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00267,5_country_standardization,nobel,746_eco_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00268,5_country_standardization,nobel,337_med_1944,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00269,5_country_standardization,nobel,144_phy_1993,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00270,5_country_standardization,nobel,433_med_1985,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00271,5_country_standardization,nobel,1008_eco_2021,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00272,5_country_standardization,nobel,366_med_1958,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00273,5_country_standardization,nobel,85_phy_1965,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00274,5_country_standardization,nobel,396_med_1970,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00275,5_country_standardization,nobel,743_che_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00276,5_country_standardization,nobel,743_che_2022,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00277,5_country_standardization,nobel,1061_med_2026,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00278,5_country_standardization,nobel,278_che_1993,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00279,5_country_standardization,nobel,386_med_1967,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00280,5_country_standardization,nobel,121_phy_1982,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00281,5_country_standardization,nobel,682_eco_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00282,5_country_standardization,nobel,725_pea_2000,country_current_standardized,reviewed_alias,South Korea,"Korea, Rep.","Republic of Korea. Must NOT map to 'Korea, Dem. People's Rep.' (North Korea)."
+P4-00283,5_country_standardization,nobel,943_phy_2017,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00284,5_country_standardization,nobel,850_phy_2010,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00285,5_country_standardization,nobel,895_eco_2013,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00286,5_country_standardization,nobel,694_eco_1980,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00287,5_country_standardization,nobel,531_pea_1973,country_current_standardized,reviewed_alias,Vietnam,Viet Nam,Same country; World Bank spelling.
+P4-00288,5_country_standardization,nobel,735_med_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00289,5_country_standardization,nobel,132_phy_1988,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00290,5_country_standardization,nobel,95_phy_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00291,5_country_standardization,nobel,820_eco_2007,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00292,5_country_standardization,nobel,686_eco_1975,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00293,5_country_standardization,nobel,775_med_2004,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00294,5_country_standardization,nobel,217_che_1954,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00295,5_country_standardization,nobel,217_pea_1962,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00296,5_country_standardization,nobel,883_eco_2012,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00297,5_country_standardization,nobel,510_pea_1949,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00298,5_country_standardization,nobel,221_che_1957,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00299,5_country_standardization,nobel,1030_che_2023,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00300,5_country_standardization,nobel,459_med_1998,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00301,5_country_standardization,nobel,993_lit_2020,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00302,5_country_standardization,nobel,89_phy_1968,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00303,5_country_standardization,nobel,536_pea_1976,country_current_standardized,reviewed_alias,Northern Ireland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00304,5_country_standardization,nobel,1057_pea_2025,country_current_standardized,reviewed_alias,Venezuela,"Venezuela, RB",Same country; World Bank long-form name.
+P4-00305,5_country_standardization,nobel,390_med_1968,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00306,5_country_standardization,nobel,830_che_2008,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00307,5_country_standardization,nobel,147_phy_1995,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00308,5_country_standardization,nobel,524_pea_1964,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00309,5_country_standardization,nobel,451_med_1994,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00310,5_country_standardization,nobel,159_phy_1999,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00311,5_country_standardization,nobel,1047_med_2025,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00312,5_country_standardization,nobel,225_che_1961,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00313,5_country_standardization,nobel,133_phy_1988,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00314,5_country_standardization,nobel,1019_pea_2022,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00315,5_country_standardization,nobel,705_eco_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00316,5_country_standardization,nobel,984_eco_2019,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00317,5_country_standardization,nobel,939_med_2017,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00318,5_country_standardization,nobel,432_med_1985,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00319,5_country_standardization,nobel,940_med_2017,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00320,5_country_standardization,nobel,1070_eco_2026,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00321,5_country_standardization,nobel,552_pea_1990,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00322,5_country_standardization,nobel,638_lit_1965,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00323,5_country_standardization,nobel,688_eco_1976,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00324,5_country_standardization,nobel,798_pea_2005,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.
+P4-00325,5_country_standardization,nobel,90_phy_1969,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00326,5_country_standardization,nobel,665_lit_1988,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.
+P4-00327,5_country_standardization,nobel,1033_pea_2023,country_current_standardized,reviewed_alias,Iran,"Iran, Islamic Rep.",Same country; World Bank long-form name.
+P4-00328,5_country_standardization,nobel,497_pea_1931,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00329,5_country_standardization,nobel,118_phy_1981,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00330,5_country_standardization,nobel,82_phy_1964,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00331,5_country_standardization,nobel,295_med_1903,country_current_standardized,reviewed_alias,Faroe Islands (Denmark),Faroe Islands,World Bank publishes the Faroe Islands as a separate economy (FRO); Wikipedia also lists it separately.
+P4-00332,5_country_standardization,nobel,402_med_1973,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00333,5_country_standardization,nobel,220_che_1956,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00334,5_country_standardization,nobel,528_pea_1970,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00335,5_country_standardization,nobel,135_phy_1989,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00336,5_country_standardization,nobel,847_eco_2009,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00337,5_country_standardization,nobel,893_pea_2013,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00338,5_country_standardization,nobel,808_lit_2006,country_current_standardized,reviewed_alias,Turkey,Turkiye,Same country; World Bank uses 'Turkiye'.
+P4-00339,5_country_standardization,nobel,169_che_1910,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00340,5_country_standardization,nobel,73_phy_1959,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00341,5_country_standardization,nobel,679_eco_1970,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00342,5_country_standardization,nobel,254_che_1980,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00343,5_country_standardization,nobel,764_med_2003,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00344,5_country_standardization,nobel,287_che_1997,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00345,5_country_standardization,nobel,723_med_2000,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00346,5_country_standardization,nobel,281_che_1995,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00347,5_country_standardization,nobel,246_che_1974,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00348,5_country_standardization,nobel,197_che_1937,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00349,5_country_standardization,nobel,834_eco_2008,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00350,5_country_standardization,nobel,969_eco_2018,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00351,5_country_standardization,nobel,922_che_2015,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00352,5_country_standardization,nobel,995_eco_2020,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00353,5_country_standardization,nobel,70_phy_1958,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00354,5_country_standardization,nobel,610_lit_1938,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00355,5_country_standardization,nobel,51_phy_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00356,5_country_standardization,nobel,856_eco_2010,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00357,5_country_standardization,nobel,769_che_2003,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00358,5_country_standardization,nobel,195_che_1936,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00359,5_country_standardization,nobel,815_phy_2007,country_current_standardized,reviewed_alias,Czech Republic,Czechia,Official short name changed in 2016; World Bank uses 'Czechia'.
+P4-00360,5_country_standardization,nobel,383_med_1966,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00361,5_country_standardization,nobel,1023_eco_2022,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00362,5_country_standardization,nobel,351_med_1950,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00363,5_country_standardization,nobel,107_phy_1977,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00364,5_country_standardization,nobel,9_phy_1905,country_current_standardized,reviewed_alias,Slovakia,Slovak Republic,Same country; World Bank long-form name.
+P4-00365,5_country_standardization,nobel,449_med_1993,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00366,5_country_standardization,nobel,3_phy_1902,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00367,5_country_standardization,nobel,110_phy_1978,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00368,5_country_standardization,nobel,511_pea_1950,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00369,5_country_standardization,nobel,885_med_2013,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00370,5_country_standardization,nobel,753_phy_2002,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00371,5_country_standardization,nobel,774_med_2004,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00372,5_country_standardization,nobel,286_che_1996,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00373,5_country_standardization,nobel,851_che_2010,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00374,5_country_standardization,nobel,949_eco_2017,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00375,5_country_standardization,nobel,946_che_2017,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00376,5_country_standardization,nobel,86_phy_1965,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00377,5_country_standardization,nobel,796_che_2005,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00378,5_country_standardization,nobel,28_phy_1923,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00379,5_country_standardization,nobel,155_phy_1998,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00380,5_country_standardization,nobel,996_eco_2020,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00381,5_country_standardization,nobel,231_che_1965,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00382,5_country_standardization,nobel,717_eco_1997,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00383,5_country_standardization,nobel,151_phy_1996,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00384,5_country_standardization,nobel,1069_eco_2026,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00385,5_country_standardization,nobel,714_eco_1995,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00386,5_country_standardization,nobel,284_che_1996,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00387,5_country_standardization,nobel,771_eco_2003,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00388,5_country_standardization,nobel,458_med_1998,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00389,5_country_standardization,nobel,795_che_2005,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00390,5_country_standardization,nobel,75_phy_1961,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00391,5_country_standardization,nobel,878_che_2012,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00392,5_country_standardization,nobel,896_eco_2013,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00393,5_country_standardization,nobel,701_eco_1987,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00394,5_country_standardization,nobel,232_che_1966,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00395,5_country_standardization,nobel,96_phy_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00396,5_country_standardization,nobel,709_eco_1993,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00397,5_country_standardization,nobel,388_med_1968,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00398,5_country_standardization,nobel,112_phy_1978,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00399,5_country_standardization,nobel,770_che_2003,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00400,5_country_standardization,nobel,822_eco_2007,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00401,5_country_standardization,nobel,806_che_2006,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00402,5_country_standardization,nobel,422_med_1981,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00403,5_country_standardization,nobel,831_che_2008,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00404,5_country_standardization,nobel,413_med_1977,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00405,5_country_standardization,nobel,791_phy_2005,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00406,5_country_standardization,nobel,143_phy_1993,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00407,5_country_standardization,nobel,631_lit_1960,country_current_standardized,reviewed_alias,"Guadeloupe, France",France,Guadeloupe is an overseas department of France and has no separate World Bank row.
+P4-00408,5_country_standardization,nobel,106_phy_1976,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00409,5_country_standardization,nobel,864_phy_2011,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00410,5_country_standardization,nobel,672_lit_1995,country_current_standardized,reviewed_alias,Northern Ireland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00411,5_country_standardization,nobel,113_phy_1979,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00412,5_country_standardization,nobel,773_pea_2003,country_current_standardized,reviewed_alias,Iran,"Iran, Islamic Rep.",Same country; World Bank long-form name.
+P4-00413,5_country_standardization,nobel,125_phy_1984,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00414,5_country_standardization,nobel,603_lit_1930,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00415,5_country_standardization,nobel,339_med_1945,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00416,5_country_standardization,nobel,693_eco_1979,country_current_standardized,reviewed_alias,Saint Lucia,St. Lucia,Same country; World Bank abbreviates 'Saint' to 'St.'.
+P4-00417,5_country_standardization,nobel,437_med_1988,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00418,5_country_standardization,nobel,163_che_1904,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+P4-00419,5_country_standardization,nobel,242_che_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00420,5_country_standardization,nobel,457_med_1997,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00421,5_country_standardization,nobel,434_med_1986,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00422,5_country_standardization,nobel,152_phy_1997,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00423,5_country_standardization,nobel,115_phy_1979,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00424,5_country_standardization,nobel,619_lit_1948,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00425,5_country_standardization,nobel,871_pea_2011,country_current_standardized,reviewed_alias,Yemen,"Yemen, Rep.",Same country; World Bank long-form name.
+P4-00426,5_country_standardization,nobel,470_pea_1906,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00427,5_country_standardization,nobel,175_che_1914,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00428,5_country_standardization,nobel,692_eco_1979,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00429,5_country_standardization,nobel,842_che_2009,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00430,5_country_standardization,nobel,800_eco_2005,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00431,5_country_standardization,nobel,325_med_1933,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00432,5_country_standardization,nobel,357_med_1954,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00433,5_country_standardization,nobel,872_eco_2011,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00434,5_country_standardization,nobel,274_che_1989,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00435,5_country_standardization,nobel,687_eco_1975,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00436,5_country_standardization,nobel,478_pea_1911,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
+P4-00437,5_country_standardization,nobel,670_lit_1993,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00438,5_country_standardization,nobel,748_pea_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00439,5_country_standardization,nobel,525_pea_1965,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00440,5_country_standardization,nobel,550_pea_1988,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00441,5_country_standardization,nobel,117_phy_1980,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00442,5_country_standardization,nobel,760_eco_2002,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00443,5_country_standardization,nobel,1035_med_2024,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00444,5_country_standardization,nobel,218_che_1955,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00445,5_country_standardization,nobel,767_phy_2003,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00446,5_country_standardization,nobel,255_che_1980,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00447,5_country_standardization,nobel,683_eco_1973,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00448,5_country_standardization,nobel,206_che_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00449,5_country_standardization,nobel,16_phy_1911,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
+P4-00450,5_country_standardization,nobel,224_che_1960,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00451,5_country_standardization,nobel,123_phy_1983,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00452,5_country_standardization,nobel,968_eco_2018,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00453,5_country_standardization,nobel,154_phy_1997,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00454,5_country_standardization,nobel,911_che_2014,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00455,5_country_standardization,nobel,706_eco_1990,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00456,5_country_standardization,nobel,620_lit_1949,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00457,5_country_standardization,nobel,970_med_2019,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00458,5_country_standardization,nobel,243_che_1972,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00459,5_country_standardization,nobel,741_che_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00460,5_country_standardization,nobel,249_che_1976,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00461,5_country_standardization,nobel,328_med_1934,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00462,5_country_standardization,nobel,63_phy_1955,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00463,5_country_standardization,nobel,483_pea_1919,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
+P4-00464,5_country_standardization,nobel,994_pea_2020,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00465,5_country_standardization,nobel,557_pea_1994,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.

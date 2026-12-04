@@ -1,0 +1,9 @@
+step,source,column,rule,rows_affected,before_example,after_example,example_record_id
+2_deduplication,nobel,*,duplicate_laureate_and_prize,0,,,
+2_deduplication,nobel,*,duplicate_laureate_prize_id,0,,,
+2_deduplication,nobel,*,exact_row_duplicate,0,,,
+3_world_bank_entities,world_bank,*,world_bank_code_not_in_country_metadata,1,Not classified,moved to rejected_rows.csv,INX
+3_world_bank_entities,world_bank,*,world_bank_regional_or_income_aggregate,48,Africa Eastern and Southern,moved to rejected_rows.csv,AFE
+3_world_bank_entities,world_bank,Unnamed: 70,drop_empty_column,1,266 empty cells,column dropped,*
+5_country_standardization,nobel,country_current_standardized,reviewed_alias,409,USA,United States,745_eco_2001
+5_country_standardization,nobel,country_missing_reason,flag_missing_country,6,,individual_has_no_birthplace_in_source,1004_lit_2021
