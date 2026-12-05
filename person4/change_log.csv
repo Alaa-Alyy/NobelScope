@@ -1,56 +1,56 @@
 change_id,step,source,record_id,column,rule,before,after,reason
-P4-00001,3_world_bank_entities,world_bank,*,Unnamed: 70,drop_empty_column,266 empty cells,column dropped,Trailing delimiter creates an all-empty column
-P4-00002,3_world_bank_entities,world_bank,AFE,*,world_bank_regional_or_income_aggregate,Africa Eastern and Southern,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00003,3_world_bank_entities,world_bank,AFW,*,world_bank_regional_or_income_aggregate,Africa Western and Central,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00004,3_world_bank_entities,world_bank,ARB,*,world_bank_regional_or_income_aggregate,Arab World,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00005,3_world_bank_entities,world_bank,CEB,*,world_bank_regional_or_income_aggregate,Central Europe and the Baltics,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00006,3_world_bank_entities,world_bank,CSS,*,world_bank_regional_or_income_aggregate,Caribbean small states,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00007,3_world_bank_entities,world_bank,EAP,*,world_bank_regional_or_income_aggregate,East Asia & Pacific (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00008,3_world_bank_entities,world_bank,EAR,*,world_bank_regional_or_income_aggregate,Early-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00009,3_world_bank_entities,world_bank,EAS,*,world_bank_regional_or_income_aggregate,East Asia & Pacific,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00010,3_world_bank_entities,world_bank,ECA,*,world_bank_regional_or_income_aggregate,Europe & Central Asia (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00011,3_world_bank_entities,world_bank,ECS,*,world_bank_regional_or_income_aggregate,Europe & Central Asia,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00012,3_world_bank_entities,world_bank,EMU,*,world_bank_regional_or_income_aggregate,Euro area,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00013,3_world_bank_entities,world_bank,EUU,*,world_bank_regional_or_income_aggregate,European Union,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00014,3_world_bank_entities,world_bank,FCV,*,world_bank_regional_or_income_aggregate,"Fragility, Conflict, and Violence (FCV) situations",moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00015,3_world_bank_entities,world_bank,HIC,*,world_bank_regional_or_income_aggregate,High income,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00016,3_world_bank_entities,world_bank,HPC,*,world_bank_regional_or_income_aggregate,Heavily indebted poor countries (HIPC),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00017,3_world_bank_entities,world_bank,IBD,*,world_bank_regional_or_income_aggregate,IBRD only,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00018,3_world_bank_entities,world_bank,IBT,*,world_bank_regional_or_income_aggregate,IDA & IBRD total,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00019,3_world_bank_entities,world_bank,IDA,*,world_bank_regional_or_income_aggregate,IDA total,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00020,3_world_bank_entities,world_bank,IDB,*,world_bank_regional_or_income_aggregate,IDA blend,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00021,3_world_bank_entities,world_bank,IDX,*,world_bank_regional_or_income_aggregate,IDA only,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00022,3_world_bank_entities,world_bank,INX,*,world_bank_code_not_in_country_metadata,Not classified,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00023,3_world_bank_entities,world_bank,LAC,*,world_bank_regional_or_income_aggregate,Latin America & Caribbean (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00024,3_world_bank_entities,world_bank,LCN,*,world_bank_regional_or_income_aggregate,Latin America & Caribbean,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00025,3_world_bank_entities,world_bank,LDC,*,world_bank_regional_or_income_aggregate,Least developed countries: UN classification,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00026,3_world_bank_entities,world_bank,LIC,*,world_bank_regional_or_income_aggregate,Low income,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00027,3_world_bank_entities,world_bank,LMC,*,world_bank_regional_or_income_aggregate,Lower middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00028,3_world_bank_entities,world_bank,LMY,*,world_bank_regional_or_income_aggregate,Low & middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00029,3_world_bank_entities,world_bank,LTE,*,world_bank_regional_or_income_aggregate,Late-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00030,3_world_bank_entities,world_bank,MEA,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan",moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00031,3_world_bank_entities,world_bank,MIC,*,world_bank_regional_or_income_aggregate,Middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00032,3_world_bank_entities,world_bank,MNA,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00033,3_world_bank_entities,world_bank,NAC,*,world_bank_regional_or_income_aggregate,North America,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00034,3_world_bank_entities,world_bank,OED,*,world_bank_regional_or_income_aggregate,OECD members,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00035,3_world_bank_entities,world_bank,OSS,*,world_bank_regional_or_income_aggregate,Other small states,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00036,3_world_bank_entities,world_bank,PRE,*,world_bank_regional_or_income_aggregate,Pre-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00037,3_world_bank_entities,world_bank,PSS,*,world_bank_regional_or_income_aggregate,Pacific island small states,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00038,3_world_bank_entities,world_bank,PST,*,world_bank_regional_or_income_aggregate,Post-demographic dividend,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00039,3_world_bank_entities,world_bank,SAS,*,world_bank_regional_or_income_aggregate,South Asia,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00040,3_world_bank_entities,world_bank,SSA,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa (excluding high income),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00041,3_world_bank_entities,world_bank,SSF,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00042,3_world_bank_entities,world_bank,SST,*,world_bank_regional_or_income_aggregate,Small states,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00043,3_world_bank_entities,world_bank,TEA,*,world_bank_regional_or_income_aggregate,East Asia & Pacific (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00044,3_world_bank_entities,world_bank,TEC,*,world_bank_regional_or_income_aggregate,Europe & Central Asia (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00045,3_world_bank_entities,world_bank,TLA,*,world_bank_regional_or_income_aggregate,Latin America & the Caribbean (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00046,3_world_bank_entities,world_bank,TMN,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00047,3_world_bank_entities,world_bank,TSA,*,world_bank_regional_or_income_aggregate,South Asia (IDA & IBRD),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00048,3_world_bank_entities,world_bank,TSS,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa (IDA & IBRD countries),moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00049,3_world_bank_entities,world_bank,UMC,*,world_bank_regional_or_income_aggregate,Upper middle income,moved to rejected_rows.csv,"Regional/income total, not a country"
-P4-00050,3_world_bank_entities,world_bank,WLD,*,world_bank_regional_or_income_aggregate,World,moved to rejected_rows.csv,"Regional/income total, not a country"
+P4-00001,3_world_bank_entities,world_bank,AFE,*,world_bank_regional_or_income_aggregate,Africa Eastern and Southern,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00002,3_world_bank_entities,world_bank,AFW,*,world_bank_regional_or_income_aggregate,Africa Western and Central,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00003,3_world_bank_entities,world_bank,ARB,*,world_bank_regional_or_income_aggregate,Arab World,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00004,3_world_bank_entities,world_bank,CEB,*,world_bank_regional_or_income_aggregate,Central Europe and the Baltics,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00005,3_world_bank_entities,world_bank,CSS,*,world_bank_regional_or_income_aggregate,Caribbean small states,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00006,3_world_bank_entities,world_bank,EAP,*,world_bank_regional_or_income_aggregate,East Asia & Pacific (excluding high income),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00007,3_world_bank_entities,world_bank,EAR,*,world_bank_regional_or_income_aggregate,Early-demographic dividend,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00008,3_world_bank_entities,world_bank,EAS,*,world_bank_regional_or_income_aggregate,East Asia & Pacific,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00009,3_world_bank_entities,world_bank,ECA,*,world_bank_regional_or_income_aggregate,Europe & Central Asia (excluding high income),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00010,3_world_bank_entities,world_bank,ECS,*,world_bank_regional_or_income_aggregate,Europe & Central Asia,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00011,3_world_bank_entities,world_bank,EMU,*,world_bank_regional_or_income_aggregate,Euro area,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00012,3_world_bank_entities,world_bank,EUU,*,world_bank_regional_or_income_aggregate,European Union,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00013,3_world_bank_entities,world_bank,FCV,*,world_bank_regional_or_income_aggregate,"Fragility, Conflict, and Violence (FCV) situations",moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00014,3_world_bank_entities,world_bank,HIC,*,world_bank_regional_or_income_aggregate,High income,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00015,3_world_bank_entities,world_bank,HPC,*,world_bank_regional_or_income_aggregate,Heavily indebted poor countries (HIPC),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00016,3_world_bank_entities,world_bank,IBD,*,world_bank_regional_or_income_aggregate,IBRD only,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00017,3_world_bank_entities,world_bank,IBT,*,world_bank_regional_or_income_aggregate,IDA & IBRD total,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00018,3_world_bank_entities,world_bank,IDA,*,world_bank_regional_or_income_aggregate,IDA total,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00019,3_world_bank_entities,world_bank,IDB,*,world_bank_regional_or_income_aggregate,IDA blend,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00020,3_world_bank_entities,world_bank,IDX,*,world_bank_regional_or_income_aggregate,IDA only,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00021,3_world_bank_entities,world_bank,INX,*,world_bank_code_not_in_country_metadata,Not classified,moved to rejected_rows.csv,world_bank_code_not_in_country_metadata
+P4-00022,3_world_bank_entities,world_bank,LAC,*,world_bank_regional_or_income_aggregate,Latin America & Caribbean (excluding high income),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00023,3_world_bank_entities,world_bank,LCN,*,world_bank_regional_or_income_aggregate,Latin America & Caribbean,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00024,3_world_bank_entities,world_bank,LDC,*,world_bank_regional_or_income_aggregate,Least developed countries: UN classification,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00025,3_world_bank_entities,world_bank,LIC,*,world_bank_regional_or_income_aggregate,Low income,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00026,3_world_bank_entities,world_bank,LMC,*,world_bank_regional_or_income_aggregate,Lower middle income,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00027,3_world_bank_entities,world_bank,LMY,*,world_bank_regional_or_income_aggregate,Low & middle income,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00028,3_world_bank_entities,world_bank,LTE,*,world_bank_regional_or_income_aggregate,Late-demographic dividend,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00029,3_world_bank_entities,world_bank,MEA,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan",moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00030,3_world_bank_entities,world_bank,MIC,*,world_bank_regional_or_income_aggregate,Middle income,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00031,3_world_bank_entities,world_bank,MNA,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00032,3_world_bank_entities,world_bank,NAC,*,world_bank_regional_or_income_aggregate,North America,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00033,3_world_bank_entities,world_bank,OED,*,world_bank_regional_or_income_aggregate,OECD members,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00034,3_world_bank_entities,world_bank,OSS,*,world_bank_regional_or_income_aggregate,Other small states,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00035,3_world_bank_entities,world_bank,PRE,*,world_bank_regional_or_income_aggregate,Pre-demographic dividend,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00036,3_world_bank_entities,world_bank,PSS,*,world_bank_regional_or_income_aggregate,Pacific island small states,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00037,3_world_bank_entities,world_bank,PST,*,world_bank_regional_or_income_aggregate,Post-demographic dividend,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00038,3_world_bank_entities,world_bank,SAS,*,world_bank_regional_or_income_aggregate,South Asia,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00039,3_world_bank_entities,world_bank,SSA,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa (excluding high income),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00040,3_world_bank_entities,world_bank,SSF,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00041,3_world_bank_entities,world_bank,SST,*,world_bank_regional_or_income_aggregate,Small states,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00042,3_world_bank_entities,world_bank,TEA,*,world_bank_regional_or_income_aggregate,East Asia & Pacific (IDA & IBRD countries),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00043,3_world_bank_entities,world_bank,TEC,*,world_bank_regional_or_income_aggregate,Europe & Central Asia (IDA & IBRD countries),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00044,3_world_bank_entities,world_bank,TLA,*,world_bank_regional_or_income_aggregate,Latin America & the Caribbean (IDA & IBRD countries),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00045,3_world_bank_entities,world_bank,TMN,*,world_bank_regional_or_income_aggregate,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00046,3_world_bank_entities,world_bank,TSA,*,world_bank_regional_or_income_aggregate,South Asia (IDA & IBRD),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00047,3_world_bank_entities,world_bank,TSS,*,world_bank_regional_or_income_aggregate,Sub-Saharan Africa (IDA & IBRD countries),moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00048,3_world_bank_entities,world_bank,UMC,*,world_bank_regional_or_income_aggregate,Upper middle income,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00049,3_world_bank_entities,world_bank,WLD,*,world_bank_regional_or_income_aggregate,World,moved to rejected_rows.csv,world_bank_regional_or_income_aggregate
+P4-00050,3_world_bank_entities,world_bank,*,Unnamed: 70,drop_empty_column,266 empty cells,column dropped,drop_empty_column
 P4-00051,5_country_standardization,nobel,745_eco_2001,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
-P4-00052,5_country_standardization,nobel,1004_lit_2021,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00052,5_country_standardization,nobel,1004_lit_2021,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,flag_missing_country
 P4-00053,5_country_standardization,nobel,866_phy_2011,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00054,5_country_standardization,nobel,292_che_1999,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.
 P4-00055,5_country_standardization,nobel,819_pea_2007,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
@@ -159,7 +159,7 @@ P4-00157,5_country_standardization,nobel,625_lit_1954,country_current_standardiz
 P4-00158,5_country_standardization,nobel,47_phy_1939,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00159,5_country_standardization,nobel,894_eco_2013,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00160,5_country_standardization,nobel,608_lit_1936,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
-P4-00161,5_country_standardization,nobel,881_pea_2012,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00161,5_country_standardization,nobel,881_pea_2012,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,flag_missing_country
 P4-00162,5_country_standardization,nobel,283_che_1995,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00163,5_country_standardization,nobel,460_med_1998,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00164,5_country_standardization,nobel,963_che_2018,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
@@ -222,7 +222,7 @@ P4-00220,5_country_standardization,nobel,440_med_1989,country_current_standardiz
 P4-00221,5_country_standardization,nobel,728_phy_2000,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00222,5_country_standardization,nobel,160_che_1901,country_current_standardized,reviewed_alias,the Netherlands,Netherlands,Leading article only; World Bank name is 'Netherlands'.
 P4-00223,5_country_standardization,nobel,715_eco_1996,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
-P4-00224,5_country_standardization,nobel,1046_eco_2024,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00224,5_country_standardization,nobel,1046_eco_2024,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,flag_missing_country
 P4-00225,5_country_standardization,nobel,204_che_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00226,5_country_standardization,nobel,116_phy_1980,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00227,5_country_standardization,nobel,884_med_2013,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
@@ -257,7 +257,7 @@ P4-00255,5_country_standardization,nobel,566_pea_1998,country_current_standardiz
 P4-00256,5_country_standardization,nobel,1037_phy_2024,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00257,5_country_standardization,nobel,1041_che_2024,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00258,5_country_standardization,nobel,792_phy_2005,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
-P4-00259,5_country_standardization,nobel,1052_phy_2025,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00259,5_country_standardization,nobel,1052_phy_2025,country_missing_reason,flag_missing_country,,individual_has_no_birthplace_in_source,flag_missing_country
 P4-00260,5_country_standardization,nobel,314_med_1923,country_current_standardized,reviewed_alias,Scotland,United Kingdom,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
 P4-00261,5_country_standardization,nobel,903_med_2014,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00262,5_country_standardization,nobel,507_pea_1946,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
@@ -335,7 +335,7 @@ P4-00333,5_country_standardization,nobel,220_che_1956,country_current_standardiz
 P4-00334,5_country_standardization,nobel,528_pea_1970,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00335,5_country_standardization,nobel,135_phy_1989,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00336,5_country_standardization,nobel,847_eco_2009,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
-P4-00337,5_country_standardization,nobel,893_pea_2013,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00337,5_country_standardization,nobel,893_pea_2013,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,flag_missing_country
 P4-00338,5_country_standardization,nobel,808_lit_2006,country_current_standardized,reviewed_alias,Turkey,Turkiye,Same country; World Bank uses 'Turkiye'.
 P4-00339,5_country_standardization,nobel,169_che_1910,country_current_standardized,reviewed_alias,Russia,Russian Federation,Same country; World Bank name is 'Russian Federation'.
 P4-00340,5_country_standardization,nobel,73_phy_1959,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
@@ -462,5 +462,5 @@ P4-00460,5_country_standardization,nobel,249_che_1976,country_current_standardiz
 P4-00461,5_country_standardization,nobel,328_med_1934,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00462,5_country_standardization,nobel,63_phy_1955,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
 P4-00463,5_country_standardization,nobel,483_pea_1919,country_current_standardized,reviewed_alias,USA,United States,Same country; World Bank name is 'United States'.
-P4-00464,5_country_standardization,nobel,994_pea_2020,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,"country_current empty in the Nobel API; kept, not imputed"
+P4-00464,5_country_standardization,nobel,994_pea_2020,country_missing_reason,flag_missing_country,,organization_has_no_founding_country_in_source,flag_missing_country
 P4-00465,5_country_standardization,nobel,557_pea_1994,country_current_standardized,reviewed_alias,Egypt,"Egypt, Arab Rep.",Same country; World Bank long-form name.
