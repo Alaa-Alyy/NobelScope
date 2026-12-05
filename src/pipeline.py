@@ -16,6 +16,8 @@ from typing import Any, Callable
 from .api_fetch import configure_utc_logger, load_config, run_api_extraction
 from .nobel_api_transform import run_transformation
 from .integration import run_integration
+from .validation import run_validation, write_validation_report
+from .publish import run_publish
 from . import person3
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,6 +63,16 @@ def run_pipeline() -> dict[str, Any]:
     results["person2_integration"] = _run_stage(
         logger, "person2_integration", run_integration
     )
+    results["person6_validation"] = _run_stage(
+        logger, "person6_validation", run_validation
+    )
+    write_validation_report(results["person6_validation"], ROOT / "reports/validation_report.md")
+    if not results["person6_validation"].passed:
+        logger.error("Pipeline stopped: validation failed, refusing to publish.")
+        raise ValueError("Validation failed; see reports/validation_report.md for details.")
+    results["person6_publish"] = _run_stage(
+        logger, "person6_publish", run_publish
+    )
 
     integration_result = results["person2_integration"]
     ms = integration_result.merge_stats
@@ -69,12 +81,12 @@ def run_pipeline() -> dict[str, Any]:
         ms["nobel_rows_after"],
         ms["matched_count"],
         ms["unmatched_count"],
-        all(integration_result.validation_checks.values()),
+        results["person6_validation"].passed,
     )
     print(
         f"Pipeline complete: rows={ms['nobel_rows_after']}, "
         f"matched={ms['matched_count']}, unmatched={ms['unmatched_count']}, "
-        f"validation_passed={all(integration_result.validation_checks.values())}"
+        f"validation_passed={results['person6_validation'].passed}"
     )
     return results
 
