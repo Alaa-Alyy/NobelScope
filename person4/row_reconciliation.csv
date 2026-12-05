@@ -1,4 +1,4 @@
 source,input_file,input_rows,cleaned_rows,rejected_rows,cleaned_file,reconciles
 nobel,data/interim/nobel_api_extracted.csv,1036,1036,0,nobel_cleaned.csv,True
 world_bank,data/raw/world_bank/20261130T084510226363Z/API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv,266,217,49,world_bank_population_countries_wide.csv,True
-wikipedia,data/interim/wikipedia_country_counts_raw.csv,84,83,1,"data/interim/wikipedia_country_counts_cleaned.csv (Person 3, unchanged)",True
+wikipedia,data/interim/wikipedia_country_counts_raw.csv,83,83,0,"data/interim/wikipedia_country_counts_cleaned.csv (Person 3, unchanged)",True

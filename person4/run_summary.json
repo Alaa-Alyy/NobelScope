@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "source": "nobel",
+      "input_file": "data/interim/nobel_api_extracted.csv",
+      "input_rows": 1036,
+      "cleaned_rows": 1036,
+      "rejected_rows": 0,
+      "cleaned_file": "nobel_cleaned.csv",
+      "reconciles": true
+    },
+    {
+      "source": "world_bank",
+      "input_file": "data/raw/world_bank/20261130T084510226363Z/API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv",
+      "input_rows": 266,
+      "cleaned_rows": 217,
+      "rejected_rows": 49,
+      "cleaned_file": "world_bank_population_countries_wide.csv",
+      "reconciles": true
+    },
+    {
+      "source": "wikipedia",
+      "input_file": "data/interim/wikipedia_country_counts_raw.csv",
+      "input_rows": 83,
+      "cleaned_rows": 83,
+      "rejected_rows": 0,
+      "cleaned_file": "data/interim/wikipedia_country_counts_cleaned.csv (Person 3, unchanged)",
+      "reconciles": true
+    }
+  ],
+  "changes": 465,
+  "imputed_values": 0,
+  "multi_prize_laureates": 7,
+  "multi_prize_rows": 15,
+  "country_status": {
+    "approved": 1029,
+    "missing_country": 6,
+    "approved_no_world_bank_equivalent": 1
+  },
+  "mapping_status": {
+    "approved": 117,
+    "resolved_per_record": 7,
+    "needs_team_review": 3,
+    "approved_no_world_bank_equivalent": 1,
+    "no_current_equivalent": 1
+  },
+  "input_sha256": {
+    "data/interim/nobel_api_extracted.csv": "9fa8d97e3abec34b92f6749111d2286ace5bd93f17284379b8003fa16c1eed90",
+    "data/interim/wikipedia_country_counts_cleaned.csv": "46506ba5f7300113208948dee4055f559a3c4f8c1d9cc47c7324805a07d2d18e",
+    "data/interim/wikipedia_country_counts_raw.csv": "b752e3e5450bd6ef0499e417b2ad4b6567cb4b2b1513b2f805cd1a721443b8a4",
+    "data/raw/world_bank/20261130T084510226363Z/API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv": "6a3173ab4dec5889c67e0f40911323db43e6f1a6cb72d15945f1800e7d137941",
+    "data/raw/world_bank/20261130T084510226363Z/Metadata_Country_API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1",
+    "person4/review/country_review_decisions.csv": "3896244ab91c0674b82ca5a1e0f9ac0c4ce0cbae549d1e1e0f01ea31851530f1",
+    "person4/missing_value_policy.csv": "22b350fd682e79dc27a69fa7a680a42cf0aa5a134b970f8fa915615f9d2aec15"
+  },
+  "fuzzy_threshold": 0.85,
+  "raw_manifest_verified": true
+}
