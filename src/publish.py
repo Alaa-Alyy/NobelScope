@@ -128,6 +128,18 @@ def publish_rejected_rows(rejected_input: Path | None = None, rejected_dir: Path
     return dest
 
 
+def publish_cleaning_changelog(changelog_input: Path | None = None, reports_dir: Path | None = None) -> Path | None:
+    """Copy Person 4's cleaning_changelog.csv into reports/, where the submission skeleton expects it."""
+    source = changelog_input or (ROOT / "person4/cleaning_changelog.csv")
+    if not source.exists():
+        return None
+    out_dir = reports_dir or (ROOT / "reports")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    dest = out_dir / "cleaning_changelog.csv"
+    shutil.copyfile(source, dest)
+    return dest
+
+
 def run_publish(
     integrated_input: Path | None = None,
     transformed_input: Path | None = None,
@@ -148,12 +160,18 @@ def run_publish(
     dictionary_df.to_csv(dictionary_path, index=False, encoding="utf-8")
 
     rejected_path = publish_rejected_rows()
+    changelog_path = publish_cleaning_changelog()
 
     logger.info(
-        "Publish complete: rows=%d columns=%d rejected_rows=%s",
-        len(final_df), len(final_df.columns), rejected_path,
+        "Publish complete: rows=%d columns=%d rejected_rows=%s cleaning_changelog=%s",
+        len(final_df), len(final_df.columns), rejected_path, changelog_path,
     )
-    return {"final": final_path, "data_dictionary": dictionary_path, "rejected": rejected_path}
+    return {
+        "final": final_path,
+        "data_dictionary": dictionary_path,
+        "rejected": rejected_path,
+        "cleaning_changelog": changelog_path,
+    }
 
 
 def build_arg_parser() -> argparse.ArgumentParser:
@@ -171,6 +189,8 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Published: {paths['final']} and {paths['data_dictionary']}")
     if paths["rejected"]:
         print(f"Rejected rows filed under: {paths['rejected']}")
+    if paths["cleaning_changelog"]:
+        print(f"Cleaning changelog filed under: {paths['cleaning_changelog']}")
     return 0
 
 
