@@ -1,14 +1,13 @@
-area,item,status,proposal,why
-country_mapping,Palestine,needs_team_review,West Bank and Gaza,Naming decision: World Bank label for this economy is 'West Bank and Gaza'. Team should confirm the label before it is used.
-country_mapping,Taiwan,approved_no_world_bank_equivalent,,World Bank does not publish Taiwan; the name is kept so Nobel and Wikipedia rows align. No population can be attached.
-country_mapping,Tibet,needs_team_review,China,"Nobel API maps the Tibet-born laureate to countryNow 'China' (birthplace-based), while Wikipedia lists Tibet separately. Team decides whether the comparison should merge it into China. Also used as a historical birth country; those records keep the per-record Nobel API countryNow: China (1)."
-country_mapping,Yugoslavia,no_current_equivalent,,"Dissolved state (successors: Serbia, Croatia, Slovenia, Bosnia and Herzegovina...); cannot be mapped to one current country by name."
-missing_country,1004_lit_2021 (Abdulrazak Gurnah),individual_has_no_birthplace_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
-missing_country,881_pea_2012 (European Union),organization_has_no_founding_country_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
-missing_country,1046_eco_2024 (James A. Robinson),individual_has_no_birthplace_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
-missing_country,1052_phy_2025 (John M. Martinis),individual_has_no_birthplace_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
-missing_country,893_pea_2013 (Organisation for the Prohibition of Chemical Weapons),organization_has_no_founding_country_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
-missing_country,994_pea_2020 (World Food Programme),organization_has_no_founding_country_in_source,keep empty (no source evidence),Nobel API has no birth/founding country; filling it would need a new source.
-prize_status,629_lit_1958 (Boris Leonidovich Pasternak),restricted,keep (official laureate),Declined/restricted prizes are still listed by the Nobel Foundation; Person 6 validation should allow them.
-prize_status,637_lit_1964 (Jean-Paul Sartre),declined,keep (official laureate),Declined/restricted prizes are still listed by the Nobel Foundation; Person 6 validation should allow them.
-prize_status,531_pea_1973 (Le Duc Tho),declined,keep (official laureate),Declined/restricted prizes are still listed by the Nobel Foundation; Person 6 validation should allow them.
+source_country,name_type,seen_in,nobel_current_rows,nobel_historical_rows,wikipedia_rows,standard_country,wb_country_code,method,review_status,proposed_standard_country,current_countries_observed,notes
+Austria-Hungary,historical,nobel_country_historical,0,13,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Czech Republic (4); Hungary (3); Slovenia (1); Poland (1); Croatia (1); Austria (1); Ukraine (1); Bosnia and Herzegovina (1),
+Austrian Empire,historical,nobel_country_historical,0,4,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Austria (2); Czech Republic (1); Italy (1),
+British India,historical,nobel_country_historical,0,2,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Bangladesh (1); India (1),
+Ottoman Empire,historical,nobel_country_historical,0,2,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Turkey (1); North Macedonia (1),
+Palestine,current,wikipedia,0,0,1,,,reviewed_needs_team_review,needs_team_review,West Bank and Gaza,,Naming decision: World Bank label for this economy is 'West Bank and Gaza'. Team should confirm the label before it is used.
+Prussia,historical,nobel_country_historical,0,13,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Poland (7); Germany (5); Russia (1),
+Russia / USSR,current,wikipedia,0,0,1,,,unresolved,needs_team_review,,,
+Russian Empire,historical,nobel_country_historical,0,17,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Poland (5); Finland (3); Ukraine (2); Russia (2); Belarus (2); Lithuania (1); Azerbaijan (1); Latvia (1),
+Taiwan,current,nobel_country_current; wikipedia,1,0,1,Taiwan,,reviewed_no_world_bank_equivalent,approved_no_world_bank_equivalent,,,World Bank does not publish Taiwan; the name is kept so Nobel and Wikipedia rows align. No population can be attached.
+Tibet,current_and_historical,nobel_country_historical; wikipedia,0,1,1,,,reviewed_needs_team_review,needs_team_review,China,China (1),"Nobel API maps the Tibet-born laureate to countryNow 'China' (birthplace-based), while Wikipedia lists Tibet separately. Team decides whether the comparison should merge it into China."
+USSR,historical,nobel_country_historical,0,7,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Russia (6); Belarus (1),
+Yugoslavia,current,wikipedia,0,0,1,,,reviewed_no_current_equivalent,no_current_equivalent,,,"Dissolved state (successors: Serbia, Croatia, Slovenia, Bosnia and Herzegovina...); cannot be mapped to one current country by name."

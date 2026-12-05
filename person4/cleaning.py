@@ -193,7 +193,7 @@ def run(root=ROOT, output_dir=None, threshold=0.85):
     for idx, row in wiki_raw.iterrows():
         if row.isna().all():
             reject('wikipedia', wiki_raw_path, idx, row, 'blank_separator_row')
-        elif str(row.Country).strip().casefold() in ('total', 'world', 'overall'):
+        elif str(row.country_as_displayed).strip().casefold() in ('total', 'world', 'overall'):
             reject('wikipedia', wiki_raw_path, idx, row, 'wikipedia_total_row')
     wiki_rejected = sum(r['source'] == 'wikipedia' for r in rejects)
     if len(wiki_raw) != len(wiki) + wiki_rejected:
@@ -237,6 +237,9 @@ def run(root=ROOT, output_dir=None, threshold=0.85):
                                       'data/interim/wikipedia_country_counts_cleaned.csv (Person 3, unchanged)']
     reconciliation = reconciliation[['source', 'input_file', 'input_rows', 'cleaned_rows', 'rejected_rows', 'cleaned_file', 'reconciles']]
     out.mkdir(parents=True, exist_ok=True)
+    # birth_year is whole-number-or-missing (NaN for organizations); keep it a clean
+    # integer in the published CSV instead of a float ("1943" not "1943.0").
+    nobel['birth_year'] = nobel['birth_year'].astype('Int64')
     multi_summary = multi.groupby(['laureate_id', 'laureate_name'], sort=True).agg(prize_rows=('prize_id', 'size'), prizes=('prize_id', lambda x: '; '.join(sorted(x)))).reset_index()
     outputs = {'nobel_cleaned': nobel, 'world_bank_population_countries_wide': pop_clean,
                'world_bank_entity_classification': pd.DataFrame(classifications).sort_values('Country Code'),
