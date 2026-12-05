@@ -24,3 +24,7 @@ IndexError: index 110 is out of bounds for axis 0 with size 3
 2026-12-01T18:17:47Z INFO [person2.api_fetch] Nobel offline reuse complete: snapshot=20261130T084559389951Z pages=11 records=1028
 2026-12-01T18:17:49Z INFO [person2.transform] Nobel API transformation complete: rows=1036 individuals=1005 organizations=31 multi_prize_laureates=7 out=D:\KB\NobelScope\data\interim\nobel_api_extracted.csv
 2026-12-01T18:17:51Z INFO [person2.integration] Integration complete: nobel=1036 matched=381 unmatched=655 wiki_countries=97 validation_passed=True
+2026-12-05T14:04:33Z INFO [person6.validation] Validation complete: checks=12 passed=12 failed=none
+2026-12-05T14:04:33Z INFO [person6.validation] Validation complete: checks=12 passed=8 failed=['award_year_valid', 'row_count_matches_known_total', 'prize_share_sums_to_one_per_award', 'birth_year_before_award_year']
+2026-12-05T14:04:33Z INFO [person6.validation] Validation complete: checks=12 passed=10 failed=['no_duplicate_laureate_prize_id', 'row_count_matches_known_total']
+2026-12-05T14:04:33Z INFO [person6.validation] Validation complete: checks=12 passed=9 failed=['prize_share_valid', 'row_count_matches_known_total', 'prize_share_sums_to_one_per_award']
