@@ -143,7 +143,7 @@ flowchart LR
 | `03` | **Yasmin** | Data Discovery & Profiling |
 | `04` | **Malak Adel** | Data Cleaning & Country Mapping |
 | `05` | **Rahma** | Date Processing, Reshaping & Visualization |
-| `06` | **Malak** | Validation & Publishing |
+| `06` | **Alaa** | Validation & Publishing |
 
 </div>
 
