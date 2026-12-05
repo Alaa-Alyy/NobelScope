@@ -1,0 +1,43 @@
+column,dtype,nullable,description
+laureate_prize_id,str,False,Unique id for one laureate-prize record; the row grain of this file.
+laureate_id,int64,False,Nobel API id for the person or organization; repeats for multi-prize laureates.
+prize_id,str,False,Nobel API id for the specific prize (year + category).
+laureate_type,str,False,individual or organization.
+laureate_name,str,False,"Display name (person's known name, or organization name)."
+full_name,str,True,Full given/family name; empty for organizations.
+known_name,str,True,Commonly used short name; empty for organizations.
+organization_name,str,True,Organization's full name; empty for individuals.
+gender,str,True,Reported gender; empty for organizations.
+birth_date,str,True,"Birth date as recorded by the Nobel API (may be partial, e.g. year only)."
+birth_year,float64,True,"Birth year only, as a clean integer (empty for organizations)."
+birth_city,str,True,Birth city as recorded by the Nobel API.
+birth_country_current,str,True,Birth country using today's country names/borders.
+death_date,str,True,Death date as recorded by the Nobel API; empty if living or unknown.
+death_city,str,True,Death city as recorded by the Nobel API.
+death_country_current,str,True,Death country using today's country names/borders.
+award_year,int64,False,Year the prize was awarded.
+date_awarded,str,False,"Date the prize was announced/awarded, where recorded."
+category,str,False,"Prize category: Physics, Chemistry, Physiology or Medicine, Literature, Peace, Economic Sciences."
+prize_status,str,False,Status of the prize record as published by the Nobel API.
+prize_motivation,str,False,The official motivation text for the award.
+prize_share,str,False,"Share of the prize awarded to this laureate, as a fraction string (e.g. 1/2)."
+prize_share_numeric,float64,False,"prize_share converted to a number (1, 0.5, 0.333..., or 0.25)."
+prize_amount,int64,False,"Prize amount in the currency/units reported for that year, where available."
+prize_amount_adjusted,int64,False,"Prize amount adjusted for comparison across years, where available."
+laureate_prize_count,int64,False,How many Nobel prizes this laureate has won in total.
+is_multiple_prize_laureate,bool,False,True if this laureate has won more than one Nobel prize.
+country_current,str,True,Country attributed to this laureate using today's borders (birth or founding country).
+country_current_standardized,str,True,country_current after name standardization for matching.
+country_iso3,str,True,"ISO 3166-1 alpha-3 code for country_current_standardized, where matched."
+country_mapping_status,str,False,"How country_current_standardized was resolved (direct, historical mapping, fuzzy match, unresolved)."
+country_missing_reason,str,True,"Why country_current is missing, when it is."
+population,float64,True,"World Bank population for country_current_standardized in award_year, where matched."
+wb_country_name,str,True,"Matching World Bank country name, where population matched."
+population_merge_status,str,False,"matched, or a specific reason the population lookup did not match."
+unmatched_reason,str,True,Human-readable reason for an unmatched population_merge_status; empty when matched.
+age_at_award,str,True,Laureate's age in the award year (individuals only; empty for organizations).
+age_status,str,False,"exact, approximate, or not_applicable (organizations), describing age_at_award's precision."
+birth_date_iso,str,True,"birth_date normalized to ISO 8601 (YYYY, YYYY-MM, or YYYY-MM-DD), where parseable."
+death_date_iso,str,True,"death_date normalized to ISO 8601, where parseable."
+award_decade,str,False,The decade of award_year as an integer (e.g. 2000 for 2001-2010... per Person 5's binning).
+award_decade_label,str,False,Human-readable label for award_decade (e.g. '2000s').
