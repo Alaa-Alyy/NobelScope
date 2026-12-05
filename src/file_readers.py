@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 
 
 def read_population_csv(raw, skiprows=4):
+    # Keep the four World Bank metadata lines out of the inferred header.
     frame = pd.read_csv(io.BytesIO(raw), skiprows=skiprows, keep_default_na=False, na_values=[""])
     required = {"Country Name", "Country Code", "Indicator Name", "Indicator Code"}
     if not required.issubset(frame) or not any(re.fullmatch(r"\d{4}", c) for c in frame):
@@ -17,6 +18,7 @@ def read_population_csv(raw, skiprows=4):
 
 
 def population_members(raw):
+    # Select the indicator member by its stable code; archive order can vary.
     with ZipFile(io.BytesIO(raw)) as archive:
         members = [n for n in archive.namelist() if n.lower().endswith(".csv")]
         data = [n for n in members if n.rsplit("/", 1)[-1].startswith("API_SP.POP.TOTL")]
