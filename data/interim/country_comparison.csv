@@ -1,12 +1,12 @@
 country,our_country_name,wikipedia_country_name,our_unique_laureates,our_prize_rows,wikipedia_count,wikipedia_count_raw,difference,prize_vs_wiki_difference,match_status,notes
-United States,United States,United States,306,309,426,426 (429)[Note 1],-120,-117,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
-United Kingdom,United Kingdom,United Kingdom,112,113,143,143 (144)[Note 2],-31,-30,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+United States,United States,United States,306,309,426,426 (429) [ Note 1 ],-120,-117,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+United Kingdom,United Kingdom,United Kingdom,112,113,143,143 (144) [ Note 2 ],-31,-30,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
 Germany,Germany,Germany,86,86,116,116,-30,-30,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
-France,France,France,67,67,78,78 (79)[Note 3],-11,-11,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+France,France,France,67,67,78,78 (79) [ Note 3 ],-11,-11,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
 Japan,Japan,Japan,32,32,34,34,-2,-2,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
-Russian Federation,Russian Federation,Russia/ USSR,30,30,30,30,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
+Russian Federation,Russian Federation,,30,30,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
 Sweden,Sweden,Sweden,30,30,34,34,-4,-4,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
-Poland,Poland,Poland,28,29,19,19 (20)[Note 3],9,10,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
+Poland,Poland,Poland,28,29,19,19 (20) [ Note 3 ],9,10,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
 Canada,Canada,Canada,24,24,30,30,-6,-6,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
 Switzerland,Switzerland,Switzerland,24,27,27,27,-3,0,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
 Austria,Austria,Austria,20,20,25,25,-5,-5,count_mismatch,Differs due to Wikipedia multi-country/residence attribution vs Nobel birth/founded countryNow
@@ -77,13 +77,14 @@ Peru,Peru,Peru,1,1,1,1,0,0,exact_match,Unique laureate count matches Wikipedia p
 Philippines,Philippines,Philippines,1,1,1,1,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
 Slovak Republic,Slovak Republic,,1,1,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
 Slovenia,Slovenia,,1,1,,,,,only_in_our_data,Present in Nobel API countryNow but absent/unmapped in Wikipedia summary
-Taiwan,Taiwan,Taiwan,1,1,1,1–6[Note 4],,,ambiguous_wikipedia_range,Wikipedia displays an ambiguous range (1–6[Note 4]); not labeled exact_match
+Taiwan,Taiwan,Taiwan,1,1,0,1–6 [ Note 4 ],,,ambiguous_wikipedia_range,Wikipedia displays an ambiguous range (1–6 [ Note 4 ]); not labeled exact_match
 Trinidad and Tobago,Trinidad and Tobago,Trinidad and Tobago,1,1,1,1,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
 Viet Nam,Viet Nam,Vietnam,1,1,1,1,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
 "Yemen, Rep.","Yemen, Rep.",Yemen,1,1,1,1,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
 Zimbabwe,Zimbabwe,Zimbabwe,1,1,1,1,0,0,exact_match,Unique laureate count matches Wikipedia primary display count
 "Hong Kong SAR, China",,Hong Kong,0,0,1,1,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
 Palestine,,Palestine,0,0,1,1,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
+Russia / USSR,,Russia / USSR,0,0,30,30,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
 Saudi Arabia,,Saudi Arabia,0,0,1,1,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
 Tanzania,,Tanzania,0,0,1,1,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
 Tibet,,Tibet,0,0,1,1,,,only_in_wikipedia,Present in Wikipedia summary but absent/unmapped in Nobel API countryNow
