@@ -3,77 +3,77 @@ Algeria,current,nobel_country_current; wikipedia,2,0,1,Algeria,DZA,exact_world_b
 Argentina,current,nobel_country_current; wikipedia,4,0,1,Argentina,ARG,exact_world_bank_name,approved,,,
 Australia,current,nobel_country_current; wikipedia,11,0,1,Australia,AUS,exact_world_bank_name,approved,,,
 Austria,current,nobel_country_current; wikipedia,20,0,1,Austria,AUT,exact_world_bank_name,approved,,,
-Austria-Hungary,historical,nobel_country_historical,0,13,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Czech Republic (4); Hungary (3); Austria (1); Bosnia and Herzegovina (1); Croatia (1); Poland (1); Slovenia (1); Ukraine (1),Historical territory now split across several countries; each record keeps its own Nobel API countryNow (not mapped by name).
-Austrian Empire,historical,nobel_country_historical,0,4,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Austria (2); Czech Republic (1); Italy (1),Historical territory now split across several countries; each record keeps its own Nobel API countryNow (not mapped by name).
+Austria-Hungary,historical,nobel_country_historical,0,13,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Czech Republic (4); Hungary (3); Slovenia (1); Poland (1); Croatia (1); Austria (1); Ukraine (1); Bosnia and Herzegovina (1),
+Austrian Empire,historical,nobel_country_historical,0,4,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Austria (2); Czech Republic (1); Italy (1),
 Azerbaijan,current,nobel_country_current; wikipedia,1,0,1,Azerbaijan,AZE,exact_world_bank_name,approved,,,
 Bangladesh,current,nobel_country_current; wikipedia,2,0,1,Bangladesh,BGD,exact_world_bank_name,approved,,,
-Bavaria,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),Every record with this historical name has countryNow 'Germany'.
+Bavaria,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),
 Belarus,current,nobel_country_current; wikipedia,4,0,1,Belarus,BLR,exact_world_bank_name,approved,,,
-Belgian Congo,historical,nobel_country_historical,0,1,0,"Congo, Dem. Rep.",COD,nobel_api_countryNow_unambiguous,approved,,Democratic Republic of the Congo (1),Every record with this historical name has countryNow 'Democratic Republic of the Congo'.
+Belgian Congo,historical,nobel_country_historical,0,1,0,"Congo, Dem. Rep.",COD,nobel_api_countryNow_unambiguous,approved,,Democratic Republic of the Congo (1),
 Belgium,current,nobel_country_current; wikipedia,11,0,1,Belgium,BEL,exact_world_bank_name,approved,,,
-Bosnia,historical,nobel_country_historical,0,1,0,Bosnia and Herzegovina,BIH,nobel_api_countryNow_unambiguous,approved,,Bosnia and Herzegovina (1),Every record with this historical name has countryNow 'Bosnia and Herzegovina'.
+Bosnia,historical,nobel_country_historical,0,1,0,Bosnia and Herzegovina,BIH,nobel_api_countryNow_unambiguous,approved,,Bosnia and Herzegovina (1),
 Bosnia and Herzegovina,current,nobel_country_current,2,0,0,Bosnia and Herzegovina,BIH,exact_world_bank_name,approved,,,
 Brazil,current,nobel_country_current; wikipedia,1,0,1,Brazil,BRA,exact_world_bank_name,approved,,,
-British India,historical,nobel_country_historical,0,2,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Bangladesh (1); India (1),Historical territory now split across several countries; each record keeps its own Nobel API countryNow (not mapped by name).
-British Mandate of Palestine,historical,nobel_country_historical,0,5,0,Israel,ISR,nobel_api_countryNow_unambiguous,approved,,Israel (5),Every record with this historical name has countryNow 'Israel'.
-British Protectorate of Palestine,historical,nobel_country_historical,0,1,0,Israel,ISR,nobel_api_countryNow_unambiguous,approved,,Israel (1),Every record with this historical name has countryNow 'Israel'.
-British West Indies,historical,nobel_country_historical,0,1,0,St. Lucia,LCA,nobel_api_countryNow_unambiguous,approved,,Saint Lucia (1),Every record with this historical name has countryNow 'Saint Lucia'.
+British India,historical,nobel_country_historical,0,2,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Bangladesh (1); India (1),
+British Mandate of Palestine,historical,nobel_country_historical,0,5,0,Israel,ISR,nobel_api_countryNow_unambiguous,approved,,Israel (5),
+British Protectorate of Palestine,historical,nobel_country_historical,0,1,0,Israel,ISR,nobel_api_countryNow_unambiguous,approved,,Israel (1),
+British West Indies,historical,nobel_country_historical,0,1,0,St. Lucia,LCA,nobel_api_countryNow_unambiguous,approved,,Saint Lucia (1),
 Bulgaria,current,nobel_country_current; wikipedia,1,0,1,Bulgaria,BGR,exact_world_bank_name,approved,,,
-Burma,historical,nobel_country_historical,0,1,0,Myanmar,MMR,nobel_api_countryNow_unambiguous,approved,,Myanmar (1),Every record with this historical name has countryNow 'Myanmar'.
+Burma,historical,nobel_country_historical,0,1,0,Myanmar,MMR,nobel_api_countryNow_unambiguous,approved,,Myanmar (1),
 Canada,current,nobel_country_current; wikipedia,24,0,1,Canada,CAN,exact_world_bank_name,approved,,,
 Chile,current,nobel_country_current; wikipedia,2,0,1,Chile,CHL,exact_world_bank_name,approved,,,
 China,current,nobel_country_current; wikipedia,12,0,1,China,CHN,exact_world_bank_name,approved,,,
 Colombia,current,nobel_country_current; wikipedia,2,0,1,Colombia,COL,exact_world_bank_name,approved,,,
 Costa Rica,current,nobel_country_current; wikipedia,1,0,1,Costa Rica,CRI,exact_world_bank_name,approved,,,
-Crete,historical,nobel_country_historical,0,1,0,Greece,GRC,nobel_api_countryNow_unambiguous,approved,,Greece (1),Every record with this historical name has countryNow 'Greece'.
+Crete,historical,nobel_country_historical,0,1,0,Greece,GRC,nobel_api_countryNow_unambiguous,approved,,Greece (1),
 Croatia,current,nobel_country_current,1,0,0,Croatia,HRV,exact_world_bank_name,approved,,,
 Cyprus,current,nobel_country_current; wikipedia,1,0,1,Cyprus,CYP,exact_world_bank_name,approved,,,
-Czech Republic,current,nobel_country_current,6,0,0,Czechia,CZE,reviewed_decision,approved,,,Official short name changed in 2016; World Bank uses 'Czechia'.
+Czech Republic,current,nobel_country_current,6,0,0,Czechia,CZE,reviewed_alias,approved,,,Official short name changed in 2016; World Bank uses 'Czechia'.
 Czechia,current,wikipedia,0,0,1,Czechia,CZE,exact_world_bank_name,approved,,,
-Czechoslovakia,historical,nobel_country_historical,0,1,0,Czechia,CZE,nobel_api_countryNow_unambiguous,approved,,Czech Republic (1),Every record with this historical name has countryNow 'Czech Republic'.
-Democratic Republic of the Congo,current,nobel_country_current; wikipedia,1,0,1,"Congo, Dem. Rep.",COD,reviewed_decision,approved,,,"Kinshasa. Must NOT map to 'Congo, Rep.' (Brazzaville), a different country."
+Czechoslovakia,historical,nobel_country_historical,0,1,0,Czechia,CZE,nobel_api_countryNow_unambiguous,approved,,Czech Republic (1),
+Democratic Republic of the Congo,current,nobel_country_current; wikipedia,1,0,1,"Congo, Dem. Rep.",COD,reviewed_alias,approved,,,"Kinshasa. Must NOT map to 'Congo, Rep.' (Brazzaville), a different country."
 Denmark,current,nobel_country_current; wikipedia,12,0,1,Denmark,DNK,exact_world_bank_name,approved,,,
-East Friesland,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),Every record with this historical name has countryNow 'Germany'.
-East Timor,current,nobel_country_current; wikipedia,2,0,1,Timor-Leste,TLS,reviewed_decision,approved,,,Official name of East Timor.
-Egypt,current,nobel_country_current; wikipedia,6,0,1,"Egypt, Arab Rep.",EGY,reviewed_decision,approved,,,Same country; World Bank long-form name.
+East Friesland,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),
+East Timor,current,nobel_country_current; wikipedia,2,0,1,Timor-Leste,TLS,reviewed_alias,approved,,,Official name of East Timor.
+Egypt,current,nobel_country_current; wikipedia,6,0,1,"Egypt, Arab Rep.",EGY,reviewed_alias,approved,,,Same country; World Bank long-form name.
 Ethiopia,current,nobel_country_current; wikipedia,1,0,1,Ethiopia,ETH,exact_world_bank_name,approved,,,
 Faroe Islands,current,wikipedia,0,0,1,Faroe Islands,FRO,exact_world_bank_name,approved,,,
-Faroe Islands (Denmark),current,nobel_country_current,1,0,0,Faroe Islands,FRO,reviewed_decision,approved,,,World Bank publishes the Faroe Islands as a separate economy (FRO); Wikipedia also lists it separately.
+Faroe Islands (Denmark),current,nobel_country_current,1,0,0,Faroe Islands,FRO,reviewed_alias,approved,,,World Bank publishes the Faroe Islands as a separate economy (FRO); Wikipedia also lists it separately.
 Finland,current,nobel_country_current; wikipedia,5,0,1,Finland,FIN,exact_world_bank_name,approved,,,
 France,current,nobel_country_current; wikipedia,66,0,1,France,FRA,exact_world_bank_name,approved,,,
-Free City of Danzig,historical,nobel_country_historical,0,1,0,Poland,POL,nobel_api_countryNow_unambiguous,approved,,Poland (1),Every record with this historical name has countryNow 'Poland'.
-French Algeria,historical,nobel_country_historical,0,2,0,Algeria,DZA,nobel_api_countryNow_unambiguous,approved,,Algeria (2),Every record with this historical name has countryNow 'Algeria'.
-French protectorate of Tunisia,historical,nobel_country_historical,0,1,0,Tunisia,TUN,nobel_api_countryNow_unambiguous,approved,,Tunisia (1),Every record with this historical name has countryNow 'Tunisia'.
-German-occupied Poland,historical,nobel_country_historical,0,1,0,Poland,POL,nobel_api_countryNow_unambiguous,approved,,Poland (1),Every record with this historical name has countryNow 'Poland'.
-Germany,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,86,13,1,Germany,DEU,exact_world_bank_name,approved,,Poland (8); France (3); Russia (2),Also used as a historical birth country; those records keep the per-record Nobel API countryNow: Poland (8); France (3); Russia (2).
+Free City of Danzig,historical,nobel_country_historical,0,1,0,Poland,POL,nobel_api_countryNow_unambiguous,approved,,Poland (1),
+French Algeria,historical,nobel_country_historical,0,2,0,Algeria,DZA,nobel_api_countryNow_unambiguous,approved,,Algeria (2),
+French protectorate of Tunisia,historical,nobel_country_historical,0,1,0,Tunisia,TUN,nobel_api_countryNow_unambiguous,approved,,Tunisia (1),
+German-occupied Poland,historical,nobel_country_historical,0,1,0,Poland,POL,nobel_api_countryNow_unambiguous,approved,,Poland (1),
+Germany,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,86,13,1,Germany,DEU,exact_world_bank_name,approved,,Poland (8); France (3); Russia (2),
 Ghana,current,nobel_country_current; wikipedia,1,0,1,Ghana,GHA,exact_world_bank_name,approved,,,
-Gold Coast,historical,nobel_country_historical,0,1,0,Ghana,GHA,nobel_api_countryNow_unambiguous,approved,,Ghana (1),Every record with this historical name has countryNow 'Ghana'.
+Gold Coast,historical,nobel_country_historical,0,1,0,Ghana,GHA,nobel_api_countryNow_unambiguous,approved,,Ghana (1),
 Greece,current,nobel_country_current; wikipedia,1,0,1,Greece,GRC,exact_world_bank_name,approved,,,
-"Guadeloupe, France",current,nobel_country_current,1,0,0,France,FRA,reviewed_decision,approved,,,Guadeloupe is an overseas department of France and has no separate World Bank row.
+"Guadeloupe, France",current,nobel_country_current,1,0,0,France,FRA,reviewed_alias,approved,,,Guadeloupe is an overseas department of France and has no separate World Bank row.
 Guatemala,current,nobel_country_current; wikipedia,2,0,1,Guatemala,GTM,exact_world_bank_name,approved,,,
-Hesse-Kassel,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),Every record with this historical name has countryNow 'Germany'.
-Hong Kong,current,wikipedia,0,0,1,"Hong Kong SAR, China",HKG,reviewed_decision,approved,,,World Bank publishes Hong Kong SAR as a separate economy (HKG).
-Hungary,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,12,1,1,Hungary,HUN,exact_world_bank_name,approved,,Slovakia (1),Also used as a historical birth country; those records keep the per-record Nobel API countryNow: Slovakia (1).
+Hesse-Kassel,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),
+Hong Kong,current,wikipedia,0,0,1,"Hong Kong SAR, China",HKG,reviewed_alias,approved,,,World Bank publishes Hong Kong SAR as a separate economy (HKG).
+Hungary,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,12,1,1,Hungary,HUN,exact_world_bank_name,approved,,Slovakia (1),
 Iceland,current,nobel_country_current; wikipedia,1,0,1,Iceland,ISL,exact_world_bank_name,approved,,,
-India,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,9,2,1,India,IND,exact_world_bank_name,approved,,Pakistan (2),Also used as a historical birth country; those records keep the per-record Nobel API countryNow: Pakistan (2).
+India,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,9,2,1,India,IND,exact_world_bank_name,approved,,Pakistan (2),
 Indonesia,current,nobel_country_current,1,0,0,Indonesia,IDN,exact_world_bank_name,approved,,,
-Iran,current,nobel_country_current; wikipedia,3,0,1,"Iran, Islamic Rep.",IRN,reviewed_decision,approved,,,Same country; World Bank long-form name.
+Iran,current,nobel_country_current; wikipedia,3,0,1,"Iran, Islamic Rep.",IRN,reviewed_alias,approved,,,Same country; World Bank long-form name.
 Iraq,current,nobel_country_current; wikipedia,1,0,1,Iraq,IRQ,exact_world_bank_name,approved,,,
 Ireland,current,nobel_country_current; wikipedia,5,0,1,Ireland,IRL,exact_world_bank_name,approved,,,
 Israel,current,nobel_country_current; wikipedia,6,0,1,Israel,ISR,exact_world_bank_name,approved,,,
 Italy,current,nobel_country_current; wikipedia,20,0,1,Italy,ITA,exact_world_bank_name,approved,,,
 Japan,current,nobel_country_current; wikipedia,32,0,1,Japan,JPN,exact_world_bank_name,approved,,,
-"Java, Dutch East Indies",historical,nobel_country_historical,0,1,0,Indonesia,IDN,nobel_api_countryNow_unambiguous,approved,,Indonesia (1),Every record with this historical name has countryNow 'Indonesia'.
+"Java, Dutch East Indies",historical,nobel_country_historical,0,1,0,Indonesia,IDN,nobel_api_countryNow_unambiguous,approved,,Indonesia (1),
 Jordan,current,nobel_country_current; wikipedia,1,0,1,Jordan,JOR,exact_world_bank_name,approved,,,
 Kenya,current,nobel_country_current; wikipedia,1,0,1,Kenya,KEN,exact_world_bank_name,approved,,,
-Korea,historical,nobel_country_historical,0,2,0,"Korea, Rep.",KOR,nobel_api_countryNow_unambiguous,approved,,South Korea (2),Every record with this historical name has countryNow 'South Korea'.
+Korea,historical,nobel_country_historical,0,2,0,"Korea, Rep.",KOR,nobel_api_countryNow_unambiguous,approved,,South Korea (2),
 Latvia,current,nobel_country_current; wikipedia,1,0,1,Latvia,LVA,exact_world_bank_name,approved,,,
 Lebanon,current,nobel_country_current; wikipedia,1,0,1,Lebanon,LBN,exact_world_bank_name,approved,,,
 Liberia,current,nobel_country_current; wikipedia,2,0,1,Liberia,LBR,exact_world_bank_name,approved,,,
 Lithuania,current,nobel_country_current; wikipedia,3,0,1,Lithuania,LTU,exact_world_bank_name,approved,,,
 Luxembourg,current,nobel_country_current; wikipedia,2,0,1,Luxembourg,LUX,exact_world_bank_name,approved,,,
 Madagascar,current,nobel_country_current,1,0,0,Madagascar,MDG,exact_world_bank_name,approved,,,
-Mecklenburg,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),Every record with this historical name has countryNow 'Germany'.
+Mecklenburg,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),
 Mexico,current,nobel_country_current; wikipedia,3,0,1,Mexico,MEX,exact_world_bank_name,approved,,,
 Morocco,current,nobel_country_current; wikipedia,1,0,1,Morocco,MAR,exact_world_bank_name,approved,,,
 Myanmar,current,nobel_country_current; wikipedia,1,0,1,Myanmar,MMR,exact_world_bank_name,approved,,,
@@ -81,50 +81,50 @@ Netherlands,current,wikipedia,0,0,1,Netherlands,NLD,exact_world_bank_name,approv
 New Zealand,current,nobel_country_current; wikipedia,3,0,1,New Zealand,NZL,exact_world_bank_name,approved,,,
 Nigeria,current,nobel_country_current; wikipedia,1,0,1,Nigeria,NGA,exact_world_bank_name,approved,,,
 North Macedonia,current,nobel_country_current; wikipedia,1,0,1,North Macedonia,MKD,exact_world_bank_name,approved,,,
-Northern Ireland,current,nobel_country_current,5,0,0,United Kingdom,GBR,reviewed_decision,approved,,,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+Northern Ireland,current,nobel_country_current,5,0,0,United Kingdom,GBR,reviewed_alias,approved,,,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
 Norway,current,nobel_country_current; wikipedia,13,0,1,Norway,NOR,exact_world_bank_name,approved,,,
-Ottoman Empire,historical,nobel_country_historical,0,2,0,,,nobel_api_countryNow_per_record,resolved_per_record,,North Macedonia (1); Turkey (1),Historical territory now split across several countries; each record keeps its own Nobel API countryNow (not mapped by name).
+Ottoman Empire,historical,nobel_country_historical,0,2,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Turkey (1); North Macedonia (1),
 Pakistan,current,nobel_country_current; wikipedia,3,0,1,Pakistan,PAK,exact_world_bank_name,approved,,,
-Palestine,current,wikipedia,0,0,1,,,reviewed_decision,needs_team_review,West Bank and Gaza,,Naming decision: World Bank label for this economy is 'West Bank and Gaza'. Team should confirm the label before it is used.
-Persia,historical,nobel_country_historical,0,1,0,"Iran, Islamic Rep.",IRN,nobel_api_countryNow_unambiguous,approved,,Iran (1),Every record with this historical name has countryNow 'Iran'.
+Palestine,current,wikipedia,0,0,1,,,reviewed_needs_team_review,needs_team_review,West Bank and Gaza,,Naming decision: World Bank label for this economy is 'West Bank and Gaza'. Team should confirm the label before it is used.
+Persia,historical,nobel_country_historical,0,1,0,"Iran, Islamic Rep.",IRN,nobel_api_countryNow_unambiguous,approved,,Iran (1),
 Peru,current,nobel_country_current; wikipedia,1,0,1,Peru,PER,exact_world_bank_name,approved,,,
 Philippines,current,nobel_country_current; wikipedia,1,0,1,Philippines,PHL,exact_world_bank_name,approved,,,
-Poland,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,29,3,1,Poland,POL,exact_world_bank_name,approved,,Belarus (1); Lithuania (1); Ukraine (1),Also used as a historical birth country; those records keep the per-record Nobel API countryNow: Belarus (1); Lithuania (1); Ukraine (1).
+Poland,current_and_historical,nobel_country_current; nobel_country_historical; wikipedia,29,3,1,Poland,POL,exact_world_bank_name,approved,,Lithuania (1); Ukraine (1); Belarus (1),
 Portugal,current,nobel_country_current; wikipedia,2,0,1,Portugal,PRT,exact_world_bank_name,approved,,,
-Prussia,historical,nobel_country_historical,0,13,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Poland (7); Germany (5); Russia (1),Historical territory now split across several countries; each record keeps its own Nobel API countryNow (not mapped by name).
+Prussia,historical,nobel_country_historical,0,13,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Poland (7); Germany (5); Russia (1),
 Romania,current,nobel_country_current; wikipedia,4,0,1,Romania,ROU,exact_world_bank_name,approved,,,
-Russia,current,nobel_country_current,30,0,0,Russian Federation,RUS,reviewed_decision,approved,,,Same country; World Bank name is 'Russian Federation'.
-Russia/ USSR,current,wikipedia,0,0,1,Russian Federation,RUS,reviewed_decision,approved,,,"Wikipedia groups Russia and the USSR in one row; Russia is the successor state. Counts are expected to differ because Nobel countryNow assigns USSR-born laureates to Russia, Belarus, Ukraine... by birthplace."
-Russian Empire,historical,nobel_country_historical,0,17,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Poland (5); Finland (3); Belarus (2); Russia (2); Ukraine (2); Azerbaijan (1); Latvia (1); Lithuania (1),Historical territory now split across several countries; each record keeps its own Nobel API countryNow (not mapped by name).
-Saint Lucia,current,nobel_country_current; wikipedia,2,0,1,St. Lucia,LCA,reviewed_decision,approved,,,Same country; World Bank abbreviates 'Saint' to 'St.'.
+Russia,current,nobel_country_current,30,0,0,Russian Federation,RUS,reviewed_alias,approved,,,Same country; World Bank name is 'Russian Federation'.
+Russia / USSR,current,wikipedia,0,0,1,,,unresolved,needs_team_review,,,
+Russian Empire,historical,nobel_country_historical,0,17,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Poland (5); Finland (3); Ukraine (2); Russia (2); Belarus (2); Lithuania (1); Azerbaijan (1); Latvia (1),
+Saint Lucia,current,nobel_country_current; wikipedia,2,0,1,St. Lucia,LCA,reviewed_alias,approved,,,Same country; World Bank abbreviates 'Saint' to 'St.'.
 Saudi Arabia,current,wikipedia,0,0,1,Saudi Arabia,SAU,exact_world_bank_name,approved,,,
-Schleswig,historical,nobel_country_historical,0,2,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (2),Every record with this historical name has countryNow 'Germany'.
-Scotland,current,nobel_country_current,11,0,0,United Kingdom,GBR,reviewed_decision,approved,,,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
-Slovakia,current,nobel_country_current,1,0,0,Slovak Republic,SVK,reviewed_decision,approved,,,Same country; World Bank long-form name.
+Schleswig,historical,nobel_country_historical,0,2,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (2),
+Scotland,current,nobel_country_current,11,0,0,United Kingdom,GBR,reviewed_alias,approved,,,Constituent country of the United Kingdom; World Bank and Wikipedia report the United Kingdom as one country.
+Slovakia,current,nobel_country_current,1,0,0,Slovak Republic,SVK,reviewed_alias,approved,,,Same country; World Bank long-form name.
 Slovenia,current,nobel_country_current,1,0,0,Slovenia,SVN,exact_world_bank_name,approved,,,
 South Africa,current,nobel_country_current; wikipedia,10,0,1,South Africa,ZAF,exact_world_bank_name,approved,,,
-South Korea,current,nobel_country_current; wikipedia,3,0,1,"Korea, Rep.",KOR,reviewed_decision,approved,,,"Republic of Korea. Must NOT map to 'Korea, Dem. People's Rep.' (North Korea)."
-Southern Rhodesia,historical,nobel_country_historical,0,1,0,Zimbabwe,ZWE,nobel_api_countryNow_unambiguous,approved,,Zimbabwe (1),Every record with this historical name has countryNow 'Zimbabwe'.
+South Korea,current,nobel_country_current; wikipedia,3,0,1,"Korea, Rep.",KOR,reviewed_alias,approved,,,"Republic of Korea. Must NOT map to 'Korea, Dem. People's Rep.' (North Korea)."
+Southern Rhodesia,historical,nobel_country_historical,0,1,0,Zimbabwe,ZWE,nobel_api_countryNow_unambiguous,approved,,Zimbabwe (1),
 Spain,current,nobel_country_current; wikipedia,7,0,1,Spain,ESP,exact_world_bank_name,approved,,,
 Sweden,current,nobel_country_current; wikipedia,30,0,1,Sweden,SWE,exact_world_bank_name,approved,,,
 Switzerland,current,nobel_country_current; wikipedia,27,0,1,Switzerland,CHE,exact_world_bank_name,approved,,,
-Taiwan,current,nobel_country_current; wikipedia,1,0,1,Taiwan,,reviewed_decision,approved_no_world_bank_equivalent,,,World Bank does not publish Taiwan; the name is kept so Nobel and Wikipedia rows align. No population can be attached.
+Taiwan,current,nobel_country_current; wikipedia,1,0,1,Taiwan,,reviewed_no_world_bank_equivalent,approved_no_world_bank_equivalent,,,World Bank does not publish Taiwan; the name is kept so Nobel and Wikipedia rows align. No population can be attached.
 Tanzania,current,wikipedia,0,0,1,Tanzania,TZA,exact_world_bank_name,approved,,,
-Tibet,current_and_historical,nobel_country_historical; wikipedia,0,1,1,,,reviewed_decision,needs_team_review,China,China (1),"Nobel API maps the Tibet-born laureate to countryNow 'China' (birthplace-based), while Wikipedia lists Tibet separately. Team decides whether the comparison should merge it into China. Also used as a historical birth country; those records keep the per-record Nobel API countryNow: China (1)."
+Tibet,current_and_historical,nobel_country_historical; wikipedia,0,1,1,,,reviewed_needs_team_review,needs_team_review,China,China (1),"Nobel API maps the Tibet-born laureate to countryNow 'China' (birthplace-based), while Wikipedia lists Tibet separately. Team decides whether the comparison should merge it into China."
 Trinidad and Tobago,current,nobel_country_current; wikipedia,1,0,1,Trinidad and Tobago,TTO,exact_world_bank_name,approved,,,
 Tunisia,current,nobel_country_current; wikipedia,2,0,1,Tunisia,TUN,exact_world_bank_name,approved,,,
-Turkey,current,nobel_country_current; wikipedia,4,0,1,Turkiye,TUR,reviewed_decision,approved,,,Same country; World Bank uses 'Turkiye'.
-Tuscany,historical,nobel_country_historical,0,1,0,Italy,ITA,nobel_api_countryNow_unambiguous,approved,,Italy (1),Every record with this historical name has countryNow 'Italy'.
-USA,current,nobel_country_current,309,0,0,United States,USA,reviewed_decision,approved,,,Same country; World Bank name is 'United States'.
-USSR,historical,nobel_country_historical,0,7,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Russia (6); Belarus (1),Historical territory now split across several countries; each record keeps its own Nobel API countryNow (not mapped by name).
+Turkey,current,nobel_country_current; wikipedia,4,0,1,Turkiye,TUR,reviewed_alias,approved,,,Same country; World Bank uses 'Turkiye'.
+Tuscany,historical,nobel_country_historical,0,1,0,Italy,ITA,nobel_api_countryNow_unambiguous,approved,,Italy (1),
+USA,current,nobel_country_current,309,0,0,United States,USA,reviewed_alias,approved,,,Same country; World Bank name is 'United States'.
+USSR,historical,nobel_country_historical,0,7,0,,,nobel_api_countryNow_per_record,resolved_per_record,,Russia (6); Belarus (1),
 Ukraine,current,nobel_country_current; wikipedia,6,0,1,Ukraine,UKR,exact_world_bank_name,approved,,,
 United Kingdom,current,nobel_country_current; wikipedia,97,0,1,United Kingdom,GBR,exact_world_bank_name,approved,,,
 United States,current,wikipedia,0,0,1,United States,USA,exact_world_bank_name,approved,,,
-Venezuela,current,nobel_country_current; wikipedia,2,0,1,"Venezuela, RB",VEN,reviewed_decision,approved,,,Same country; World Bank long-form name.
-Vietnam,current,nobel_country_current; wikipedia,1,0,1,Viet Nam,VNM,reviewed_decision,approved,,,Same country; World Bank spelling.
-West Germany,historical,nobel_country_historical,0,5,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (5),Every record with this historical name has countryNow 'Germany'.
-Württemberg,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),Every record with this historical name has countryNow 'Germany'.
-Yemen,current,nobel_country_current; wikipedia,1,0,1,"Yemen, Rep.",YEM,reviewed_decision,approved,,,Same country; World Bank long-form name.
-Yugoslavia,current,wikipedia,0,0,1,,,reviewed_decision,no_current_equivalent,,,"Dissolved state (successors: Serbia, Croatia, Slovenia, Bosnia and Herzegovina...); cannot be mapped to one current country by name."
+Venezuela,current,nobel_country_current; wikipedia,2,0,1,"Venezuela, RB",VEN,reviewed_alias,approved,,,Same country; World Bank long-form name.
+Vietnam,current,nobel_country_current; wikipedia,1,0,1,Viet Nam,VNM,reviewed_alias,approved,,,Same country; World Bank spelling.
+West Germany,historical,nobel_country_historical,0,5,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (5),
+Württemberg,historical,nobel_country_historical,0,1,0,Germany,DEU,nobel_api_countryNow_unambiguous,approved,,Germany (1),
+Yemen,current,nobel_country_current; wikipedia,1,0,1,"Yemen, Rep.",YEM,reviewed_alias,approved,,,Same country; World Bank long-form name.
+Yugoslavia,current,wikipedia,0,0,1,,,reviewed_no_current_equivalent,no_current_equivalent,,,"Dissolved state (successors: Serbia, Croatia, Slovenia, Bosnia and Herzegovina...); cannot be mapped to one current country by name."
 Zimbabwe,current,nobel_country_current; wikipedia,1,0,1,Zimbabwe,ZWE,exact_world_bank_name,approved,,,
-the Netherlands,current,nobel_country_current,20,0,0,Netherlands,NLD,reviewed_decision,approved,,,Leading article only; World Bank name is 'Netherlands'.
+the Netherlands,current,nobel_country_current,20,0,0,Netherlands,NLD,reviewed_alias,approved,,,Leading article only; World Bank name is 'Netherlands'.

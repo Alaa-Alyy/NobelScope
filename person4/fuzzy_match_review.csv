@@ -1,172 +1,172 @@
 source_country,rank,candidate_world_bank_name,similarity,above_suggest_threshold,review_outcome,reviewed_mapping,note
-Austria-Hungary,1,Austria,0.6364,False,rejected,,reviewed decision: no World Bank mapping
-Austria-Hungary,2,Hungary,0.6364,False,rejected,,reviewed decision: no World Bank mapping
-Austria-Hungary,3,Australia,0.5833,False,rejected,,reviewed decision: no World Bank mapping
-Austrian Empire,1,Austria,0.6364,False,rejected,,reviewed decision: no World Bank mapping
-Austrian Empire,2,Australia,0.5833,False,rejected,,reviewed decision: no World Bank mapping
-Austrian Empire,3,Mauritania,0.56,False,rejected,,reviewed decision: no World Bank mapping
-Bavaria,1,Bulgaria,0.6667,False,rejected,Germany,reviewed mapping is 'Germany'
-Bavaria,2,Latvia,0.6154,False,rejected,Germany,reviewed mapping is 'Germany'
-Bavaria,3,Albania,0.5714,False,rejected,Germany,reviewed mapping is 'Germany'
-Belgian Congo,1,Belgium,0.5,False,rejected,"Congo, Dem. Rep.","reviewed mapping is 'Congo, Dem. Rep.'"
-Belgian Congo,2,Lebanon,0.5,False,rejected,"Congo, Dem. Rep.","reviewed mapping is 'Congo, Dem. Rep.'"
-Belgian Congo,3,Bulgaria,0.4762,False,rejected,"Congo, Dem. Rep.","reviewed mapping is 'Congo, Dem. Rep.'"
-Bosnia,1,Botswana,0.7143,False,rejected,Bosnia and Herzegovina,reviewed mapping is 'Bosnia and Herzegovina'
-Bosnia,2,Albania,0.6154,False,rejected,Bosnia and Herzegovina,reviewed mapping is 'Bosnia and Herzegovina'
-Bosnia,3,Bolivia,0.6154,False,rejected,Bosnia and Herzegovina,reviewed mapping is 'Bosnia and Herzegovina'
-British India,1,British Virgin Islands,0.6286,False,rejected,,reviewed decision: no World Bank mapping
-British India,2,India,0.5556,False,rejected,,reviewed decision: no World Bank mapping
-British India,3,Lithuania,0.5455,False,rejected,,reviewed decision: no World Bank mapping
-British Mandate of Palestine,1,Sint Maarten (Dutch part),0.5098,False,rejected,Israel,reviewed mapping is 'Israel'
-British Mandate of Palestine,2,British Virgin Islands,0.48,False,rejected,Israel,reviewed mapping is 'Israel'
-British Mandate of Palestine,3,St. Vincent and the Grenadines,0.4667,False,rejected,Israel,reviewed mapping is 'Israel'
-British Protectorate of Palestine,1,Timor-Leste,0.4545,False,rejected,Israel,reviewed mapping is 'Israel'
-British Protectorate of Palestine,2,Isle of Man,0.4091,False,rejected,Israel,reviewed mapping is 'Israel'
-British Protectorate of Palestine,3,British Virgin Islands,0.4,False,rejected,Israel,reviewed mapping is 'Israel'
-British West Indies,1,British Virgin Islands,0.6341,False,rejected,St. Lucia,reviewed mapping is 'St. Lucia'
-British West Indies,2,Timor-Leste,0.4667,False,rejected,St. Lucia,reviewed mapping is 'St. Lucia'
-British West Indies,3,Liechtenstein,0.4375,False,rejected,St. Lucia,reviewed mapping is 'St. Lucia'
-Burma,1,Bermuda,0.6667,False,rejected,Myanmar,reviewed mapping is 'Myanmar'
-Burma,2,Bulgaria,0.6154,False,rejected,Myanmar,reviewed mapping is 'Myanmar'
-Burma,3,Bhutan,0.5455,False,rejected,Myanmar,reviewed mapping is 'Myanmar'
-Crete,1,Greece,0.5455,False,accepted,Greece,candidate equals the reviewed mapping
-Crete,2,Croatia,0.5,False,rejected,Greece,reviewed mapping is 'Greece'
-Crete,3,Timor-Leste,0.5,False,rejected,Greece,reviewed mapping is 'Greece'
-Czech Republic,1,"Congo, Rep.",0.7143,False,rejected,Czechia,reviewed mapping is 'Czechia'
-Czech Republic,2,"Korea, Rep.",0.7143,False,rejected,Czechia,reviewed mapping is 'Czechia'
-Czech Republic,3,"Yemen, Rep.",0.7143,False,rejected,Czechia,reviewed mapping is 'Czechia'
-Czechoslovakia,1,Czechia,0.6667,False,accepted,Czechia,candidate equals the reviewed mapping
-Czechoslovakia,2,Colombia,0.5455,False,rejected,Czechia,reviewed mapping is 'Czechia'
-Czechoslovakia,3,Slovenia,0.5455,False,rejected,Czechia,reviewed mapping is 'Czechia'
-Democratic Republic of the Congo,1,"Congo, Dem. Rep.",0.6667,False,accepted,"Congo, Dem. Rep.",candidate equals the reviewed mapping
-Democratic Republic of the Congo,2,"Korea, Dem. People's Rep.",0.5758,False,rejected,"Congo, Dem. Rep.","reviewed mapping is 'Congo, Dem. Rep.'"
-Democratic Republic of the Congo,3,Dominican Republic,0.52,False,rejected,"Congo, Dem. Rep.","reviewed mapping is 'Congo, Dem. Rep.'"
-East Friesland,1,Marshall Islands,0.6,False,rejected,Germany,reviewed mapping is 'Germany'
-East Friesland,2,Faroe Islands,0.5926,False,rejected,Germany,reviewed mapping is 'Germany'
-East Friesland,3,Austria,0.5714,False,rejected,Germany,reviewed mapping is 'Germany'
-East Timor,1,Timor-Leste,0.4762,False,accepted,Timor-Leste,candidate equals the reviewed mapping
-East Timor,2,Austria,0.4706,False,rejected,Timor-Leste,reviewed mapping is 'Timor-Leste'
-East Timor,3,Ecuador,0.4706,False,rejected,Timor-Leste,reviewed mapping is 'Timor-Leste'
-Egypt,1,"Egypt, Arab Rep.",0.4167,False,accepted,"Egypt, Arab Rep.",candidate equals the reviewed mapping
-Egypt,2,Kenya,0.4,False,rejected,"Egypt, Arab Rep.","reviewed mapping is 'Egypt, Arab Rep.'"
-Egypt,3,Nepal,0.4,False,rejected,"Egypt, Arab Rep.","reviewed mapping is 'Egypt, Arab Rep.'"
-Faroe Islands (Denmark),1,Faroe Islands,0.7647,False,accepted,Faroe Islands,candidate equals the reviewed mapping
-Faroe Islands (Denmark),2,Channel Islands,0.5556,False,rejected,Faroe Islands,reviewed mapping is 'Faroe Islands'
-Faroe Islands (Denmark),3,Marshall Islands,0.5405,False,rejected,Faroe Islands,reviewed mapping is 'Faroe Islands'
-Free City of Danzig,1,Isle of Man,0.4667,False,rejected,Poland,reviewed mapping is 'Poland'
-Free City of Danzig,2,Faroe Islands,0.4375,False,rejected,Poland,reviewed mapping is 'Poland'
-Free City of Danzig,3,Mauritania,0.4138,False,rejected,Poland,reviewed mapping is 'Poland'
-French Algeria,1,French Polynesia,0.7333,False,rejected,Algeria,reviewed mapping is 'Algeria'
-French Algeria,2,Algeria,0.6667,False,accepted,Algeria,candidate equals the reviewed mapping
-French Algeria,3,Nigeria,0.5714,False,rejected,Algeria,reviewed mapping is 'Algeria'
-French protectorate of Tunisia,1,French Polynesia,0.5652,False,rejected,Tunisia,reviewed mapping is 'Tunisia'
-French protectorate of Tunisia,2,"Micronesia, Fed. Sts.",0.386,False,rejected,Tunisia,reviewed mapping is 'Tunisia'
-French protectorate of Tunisia,3,Croatia,0.3784,False,rejected,Tunisia,reviewed mapping is 'Tunisia'
-German-occupied Poland,1,Cayman Islands,0.5,False,rejected,Poland,reviewed mapping is 'Poland'
-German-occupied Poland,2,Northern Mariana Islands,0.4783,False,rejected,Poland,reviewed mapping is 'Poland'
-German-occupied Poland,3,Greenland,0.4516,False,rejected,Poland,reviewed mapping is 'Poland'
-Gold Coast,1,Moldova,0.5882,False,rejected,Ghana,reviewed mapping is 'Ghana'
-Gold Coast,2,Angola,0.5,False,rejected,Ghana,reviewed mapping is 'Ghana'
-Gold Coast,3,Croatia,0.4706,False,rejected,Ghana,reviewed mapping is 'Ghana'
-"Guadeloupe, France",1,France,0.5217,False,accepted,France,candidate equals the reviewed mapping
-"Guadeloupe, France",2,Guatemala,0.4615,False,rejected,France,reviewed mapping is 'France'
-"Guadeloupe, France",3,Greece,0.4348,False,rejected,France,reviewed mapping is 'France'
-Hesse-Kassel,1,Israel,0.4444,False,rejected,Germany,reviewed mapping is 'Germany'
-Hesse-Kassel,2,Senegal,0.4211,False,rejected,Germany,reviewed mapping is 'Germany'
-Hesse-Kassel,3,"Yemen, Rep.",0.3846,False,rejected,Germany,reviewed mapping is 'Germany'
-Hong Kong,1,"Hong Kong SAR, China",0.6429,False,accepted,"Hong Kong SAR, China",candidate equals the reviewed mapping
-Hong Kong,2,Mongolia,0.4706,False,rejected,"Hong Kong SAR, China","reviewed mapping is 'Hong Kong SAR, China'"
-Hong Kong,3,Togo,0.4615,False,rejected,"Hong Kong SAR, China","reviewed mapping is 'Hong Kong SAR, China'"
-Iran,1,Iraq,0.75,False,rejected,"Iran, Islamic Rep.","reviewed mapping is 'Iran, Islamic Rep.'"
-Iran,2,Ireland,0.7273,False,rejected,"Iran, Islamic Rep.","reviewed mapping is 'Iran, Islamic Rep.'"
-Iran,3,France,0.6,False,rejected,"Iran, Islamic Rep.","reviewed mapping is 'Iran, Islamic Rep.'"
-"Java, Dutch East Indies",1,Sint Maarten (Dutch part),0.4889,False,rejected,Indonesia,reviewed mapping is 'Indonesia'
-"Java, Dutch East Indies",2,Channel Islands,0.4324,False,rejected,Indonesia,reviewed mapping is 'Indonesia'
-"Java, Dutch East Indies",3,Faroe Islands,0.4,False,rejected,Indonesia,reviewed mapping is 'Indonesia'
-Korea,1,Kenya,0.6,False,rejected,"Korea, Rep.","reviewed mapping is 'Korea, Rep.'"
-Korea,2,Jordan,0.5455,False,rejected,"Korea, Rep.","reviewed mapping is 'Korea, Rep.'"
-Korea,3,Norway,0.5455,False,rejected,"Korea, Rep.","reviewed mapping is 'Korea, Rep.'"
-Mecklenburg,1,Luxembourg,0.4762,False,rejected,Germany,reviewed mapping is 'Germany'
-Mecklenburg,2,Ecuador,0.4444,False,rejected,Germany,reviewed mapping is 'Germany'
-Mecklenburg,3,New Caledonia,0.4167,False,rejected,Germany,reviewed mapping is 'Germany'
-Northern Ireland,1,Northern Mariana Islands,0.7,False,rejected,United Kingdom,reviewed mapping is 'United Kingdom'
-Northern Ireland,2,Netherlands,0.6667,False,rejected,United Kingdom,reviewed mapping is 'United Kingdom'
-Northern Ireland,3,Ireland,0.6087,False,rejected,United Kingdom,reviewed mapping is 'United Kingdom'
-Ottoman Empire,1,Romania,0.4762,False,rejected,,reviewed decision: no World Bank mapping
-Ottoman Empire,2,United Arab Emirates,0.4706,False,rejected,,reviewed decision: no World Bank mapping
-Ottoman Empire,3,Sao Tome and Principe,0.4571,False,rejected,,reviewed decision: no World Bank mapping
-Palestine,1,Eswatini,0.5882,False,rejected,,reviewed decision: no World Bank mapping
-Palestine,2,Pakistan,0.5882,False,rejected,,reviewed decision: no World Bank mapping
-Palestine,3,Spain,0.5714,False,rejected,,reviewed decision: no World Bank mapping
-Persia,1,Serbia,0.6667,False,rejected,"Iran, Islamic Rep.","reviewed mapping is 'Iran, Islamic Rep.'"
-Persia,2,Algeria,0.6154,False,rejected,"Iran, Islamic Rep.","reviewed mapping is 'Iran, Islamic Rep.'"
-Persia,3,Eritrea,0.6154,False,rejected,"Iran, Islamic Rep.","reviewed mapping is 'Iran, Islamic Rep.'"
-Prussia,1,Cyprus,0.6154,False,rejected,,reviewed decision: no World Bank mapping
-Prussia,2,Austria,0.5714,False,rejected,,reviewed decision: no World Bank mapping
-Prussia,3,Tunisia,0.5714,False,rejected,,reviewed decision: no World Bank mapping
-Russia,1,Austria,0.6154,False,rejected,Russian Federation,reviewed mapping is 'Russian Federation'
-Russia,2,Tunisia,0.6154,False,rejected,Russian Federation,reviewed mapping is 'Russian Federation'
-Russia,3,Aruba,0.5455,False,rejected,Russian Federation,reviewed mapping is 'Russian Federation'
-Russia/ USSR,1,Russian Federation,0.5517,False,accepted,Russian Federation,candidate equals the reviewed mapping
-Russia/ USSR,2,Austria,0.4444,False,rejected,Russian Federation,reviewed mapping is 'Russian Federation'
-Russia/ USSR,3,Tunisia,0.4444,False,rejected,Russian Federation,reviewed mapping is 'Russian Federation'
-Russian Empire,1,Russian Federation,0.625,False,rejected,,reviewed decision: no World Bank mapping
-Russian Empire,2,Singapore,0.5217,False,rejected,,reviewed decision: no World Bank mapping
-Russian Empire,3,San Marino,0.5,False,rejected,,reviewed decision: no World Bank mapping
-Saint Lucia,1,St. Lucia,1.0,True,accepted,St. Lucia,candidate equals the reviewed mapping
-Saint Lucia,2,Eswatini,0.5263,False,rejected,St. Lucia,reviewed mapping is 'St. Lucia'
-Saint Lucia,3,Saudi Arabia,0.5217,False,rejected,St. Lucia,reviewed mapping is 'St. Lucia'
-Schleswig,1,Seychelles,0.6316,False,rejected,Germany,reviewed mapping is 'Germany'
-Schleswig,2,Chile,0.5714,False,rejected,Germany,reviewed mapping is 'Germany'
-Schleswig,3,French Polynesia,0.48,False,rejected,Germany,reviewed mapping is 'Germany'
-Scotland,1,Poland,0.7143,False,rejected,United Kingdom,reviewed mapping is 'United Kingdom'
-Scotland,2,Iceland,0.6667,False,rejected,United Kingdom,reviewed mapping is 'United Kingdom'
-Scotland,3,Switzerland,0.6316,False,rejected,United Kingdom,reviewed mapping is 'United Kingdom'
-Slovakia,1,Slovenia,0.75,False,rejected,Slovak Republic,reviewed mapping is 'Slovak Republic'
-Slovakia,2,Slovak Republic,0.6087,False,accepted,Slovak Republic,candidate equals the reviewed mapping
-Slovakia,3,Sri Lanka,0.5882,False,rejected,Slovak Republic,reviewed mapping is 'Slovak Republic'
-South Korea,1,South Africa,0.6957,False,rejected,"Korea, Rep.","reviewed mapping is 'Korea, Rep.'"
-South Korea,2,South Sudan,0.6364,False,rejected,"Korea, Rep.","reviewed mapping is 'Korea, Rep.'"
-South Korea,3,Lesotho,0.5556,False,rejected,"Korea, Rep.","reviewed mapping is 'Korea, Rep.'"
-Southern Rhodesia,1,South Africa,0.5517,False,rejected,Zimbabwe,reviewed mapping is 'Zimbabwe'
-Southern Rhodesia,2,Netherlands,0.5,False,rejected,Zimbabwe,reviewed mapping is 'Zimbabwe'
-Southern Rhodesia,3,Northern Mariana Islands,0.4878,False,rejected,Zimbabwe,reviewed mapping is 'Zimbabwe'
-Taiwan,1,Thailand,0.7143,False,rejected,Taiwan,reviewed mapping is 'Taiwan'
-Taiwan,2,Tajikistan,0.625,False,rejected,Taiwan,reviewed mapping is 'Taiwan'
-Taiwan,3,Botswana,0.5714,False,rejected,Taiwan,reviewed mapping is 'Taiwan'
-Tibet,1,Liberia,0.5,False,rejected,,reviewed decision: no World Bank mapping
-Tibet,2,Timor-Leste,0.5,False,rejected,,reviewed decision: no World Bank mapping
-Tibet,3,Turkiye,0.5,False,rejected,,reviewed decision: no World Bank mapping
-Turkey,1,Turkiye,0.7692,False,accepted,Turkiye,candidate equals the reviewed mapping
-Turkey,2,Turkmenistan,0.5556,False,rejected,Turkiye,reviewed mapping is 'Turkiye'
-Turkey,3,Kenya,0.5455,False,rejected,Turkiye,reviewed mapping is 'Turkiye'
-Tuscany,1,Tunisia,0.5714,False,rejected,Italy,reviewed mapping is 'Italy'
-Tuscany,2,Botswana,0.5333,False,rejected,Italy,reviewed mapping is 'Italy'
-Tuscany,3,Turkmenistan,0.5263,False,rejected,Italy,reviewed mapping is 'Italy'
-USA,1,Austria,0.6,False,rejected,United States,reviewed mapping is 'United States'
-USA,2,Tunisia,0.6,False,rejected,United States,reviewed mapping is 'United States'
-USA,3,Cuba,0.5714,False,rejected,United States,reviewed mapping is 'United States'
-USSR,1,Austria,0.5455,False,rejected,,reviewed decision: no World Bank mapping
-USSR,2,Australia,0.4615,False,rejected,,reviewed decision: no World Bank mapping
-USSR,3,Cyprus,0.4,False,rejected,,reviewed decision: no World Bank mapping
-Venezuela,1,"Venezuela, RB",0.8571,True,accepted,"Venezuela, RB",candidate equals the reviewed mapping
-Venezuela,2,New Zealand,0.6,False,rejected,"Venezuela, RB","reviewed mapping is 'Venezuela, RB'"
-Venezuela,3,Netherlands,0.5,False,rejected,"Venezuela, RB","reviewed mapping is 'Venezuela, RB'"
-Vietnam,1,Viet Nam,0.9333,True,accepted,Viet Nam,candidate equals the reviewed mapping
-Vietnam,2,Suriname,0.5333,False,rejected,Viet Nam,reviewed mapping is 'Viet Nam'
-Vietnam,3,China,0.5,False,rejected,Viet Nam,reviewed mapping is 'Viet Nam'
-West Germany,1,Germany,0.7368,False,accepted,Germany,candidate equals the reviewed mapping
-West Germany,2,Netherlands,0.5217,False,rejected,Germany,reviewed mapping is 'Germany'
-West Germany,3,Switzerland,0.5217,False,rejected,Germany,reviewed mapping is 'Germany'
-Württemberg,1,Luxembourg,0.5714,False,rejected,Germany,reviewed mapping is 'Germany'
-Württemberg,2,Guatemala,0.4,False,rejected,Germany,reviewed mapping is 'Germany'
-Württemberg,3,Montenegro,0.381,False,rejected,Germany,reviewed mapping is 'Germany'
-Yemen,1,Sweden,0.5455,False,rejected,"Yemen, Rep.","reviewed mapping is 'Yemen, Rep.'"
-Yemen,2,"Yemen, Rep.",0.5263,False,accepted,"Yemen, Rep.",candidate equals the reviewed mapping
-Yemen,3,Armenia,0.5,False,rejected,"Yemen, Rep.","reviewed mapping is 'Yemen, Rep.'"
-Yugoslavia,1,Latvia,0.625,False,rejected,,reviewed decision: no World Bank mapping
-Yugoslavia,2,Bolivia,0.5882,False,rejected,,reviewed decision: no World Bank mapping
-Yugoslavia,3,Bulgaria,0.5556,False,rejected,,reviewed decision: no World Bank mapping
-the Netherlands,1,Netherlands,1.0,True,accepted,Netherlands,candidate equals the reviewed mapping
-the Netherlands,2,New Zealand,0.6364,False,rejected,Netherlands,reviewed mapping is 'Netherlands'
-the Netherlands,3,Switzerland,0.6364,False,rejected,Netherlands,reviewed mapping is 'Netherlands'
+Austria-Hungary,1,Austria,0.6364,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Austria-Hungary,2,Hungary,0.6364,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Austria-Hungary,3,Australia,0.5833,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Austrian Empire,1,Austria,0.6364,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Austrian Empire,2,Australia,0.5833,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Austrian Empire,3,Mauritania,0.56,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Bavaria,1,Bulgaria,0.6667,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Bavaria,2,Latvia,0.6154,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Bavaria,3,Albania,0.5714,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Belgian Congo,1,Belgium,0.5,False,rejected,"Congo, Dem. Rep.",Decision comes from reviewed table; scores are suggestions only.
+Belgian Congo,2,Lebanon,0.5,False,rejected,"Congo, Dem. Rep.",Decision comes from reviewed table; scores are suggestions only.
+Belgian Congo,3,Bulgaria,0.4762,False,rejected,"Congo, Dem. Rep.",Decision comes from reviewed table; scores are suggestions only.
+Bosnia,1,Botswana,0.7143,False,rejected,Bosnia and Herzegovina,Decision comes from reviewed table; scores are suggestions only.
+Bosnia,2,Albania,0.6154,False,rejected,Bosnia and Herzegovina,Decision comes from reviewed table; scores are suggestions only.
+Bosnia,3,Bolivia,0.6154,False,rejected,Bosnia and Herzegovina,Decision comes from reviewed table; scores are suggestions only.
+British India,1,British Virgin Islands,0.6286,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+British India,2,India,0.5556,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+British India,3,Lithuania,0.5455,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+British Mandate of Palestine,1,Sint Maarten (Dutch part),0.5098,False,rejected,Israel,Decision comes from reviewed table; scores are suggestions only.
+British Mandate of Palestine,2,British Virgin Islands,0.48,False,rejected,Israel,Decision comes from reviewed table; scores are suggestions only.
+British Mandate of Palestine,3,St. Vincent and the Grenadines,0.4667,False,rejected,Israel,Decision comes from reviewed table; scores are suggestions only.
+British Protectorate of Palestine,1,Timor-Leste,0.4545,False,rejected,Israel,Decision comes from reviewed table; scores are suggestions only.
+British Protectorate of Palestine,2,Isle of Man,0.4091,False,rejected,Israel,Decision comes from reviewed table; scores are suggestions only.
+British Protectorate of Palestine,3,British Virgin Islands,0.4,False,rejected,Israel,Decision comes from reviewed table; scores are suggestions only.
+British West Indies,1,British Virgin Islands,0.6341,False,rejected,St. Lucia,Decision comes from reviewed table; scores are suggestions only.
+British West Indies,2,Timor-Leste,0.4667,False,rejected,St. Lucia,Decision comes from reviewed table; scores are suggestions only.
+British West Indies,3,Liechtenstein,0.4375,False,rejected,St. Lucia,Decision comes from reviewed table; scores are suggestions only.
+Burma,1,Bermuda,0.6667,False,rejected,Myanmar,Decision comes from reviewed table; scores are suggestions only.
+Burma,2,Bulgaria,0.6154,False,rejected,Myanmar,Decision comes from reviewed table; scores are suggestions only.
+Burma,3,Bhutan,0.5455,False,rejected,Myanmar,Decision comes from reviewed table; scores are suggestions only.
+Crete,1,Greece,0.5455,False,accepted,Greece,Decision comes from reviewed table; scores are suggestions only.
+Crete,2,Croatia,0.5,False,rejected,Greece,Decision comes from reviewed table; scores are suggestions only.
+Crete,3,Timor-Leste,0.5,False,rejected,Greece,Decision comes from reviewed table; scores are suggestions only.
+Czech Republic,1,"Congo, Rep.",0.7143,False,rejected,Czechia,Decision comes from reviewed table; scores are suggestions only.
+Czech Republic,2,"Korea, Rep.",0.7143,False,rejected,Czechia,Decision comes from reviewed table; scores are suggestions only.
+Czech Republic,3,"Yemen, Rep.",0.7143,False,rejected,Czechia,Decision comes from reviewed table; scores are suggestions only.
+Czechoslovakia,1,Czechia,0.6667,False,accepted,Czechia,Decision comes from reviewed table; scores are suggestions only.
+Czechoslovakia,2,Colombia,0.5455,False,rejected,Czechia,Decision comes from reviewed table; scores are suggestions only.
+Czechoslovakia,3,Slovenia,0.5455,False,rejected,Czechia,Decision comes from reviewed table; scores are suggestions only.
+Democratic Republic of the Congo,1,"Congo, Dem. Rep.",0.6667,False,accepted,"Congo, Dem. Rep.",Decision comes from reviewed table; scores are suggestions only.
+Democratic Republic of the Congo,2,"Korea, Dem. People's Rep.",0.5758,False,rejected,"Congo, Dem. Rep.",Decision comes from reviewed table; scores are suggestions only.
+Democratic Republic of the Congo,3,Dominican Republic,0.52,False,rejected,"Congo, Dem. Rep.",Decision comes from reviewed table; scores are suggestions only.
+East Friesland,1,Marshall Islands,0.6,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+East Friesland,2,Faroe Islands,0.5926,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+East Friesland,3,Austria,0.5714,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+East Timor,1,Timor-Leste,0.4762,False,accepted,Timor-Leste,Decision comes from reviewed table; scores are suggestions only.
+East Timor,2,Austria,0.4706,False,rejected,Timor-Leste,Decision comes from reviewed table; scores are suggestions only.
+East Timor,3,Ecuador,0.4706,False,rejected,Timor-Leste,Decision comes from reviewed table; scores are suggestions only.
+Egypt,1,"Egypt, Arab Rep.",0.4167,False,accepted,"Egypt, Arab Rep.",Decision comes from reviewed table; scores are suggestions only.
+Egypt,2,Kenya,0.4,False,rejected,"Egypt, Arab Rep.",Decision comes from reviewed table; scores are suggestions only.
+Egypt,3,Nepal,0.4,False,rejected,"Egypt, Arab Rep.",Decision comes from reviewed table; scores are suggestions only.
+Faroe Islands (Denmark),1,Faroe Islands,0.7647,False,accepted,Faroe Islands,Decision comes from reviewed table; scores are suggestions only.
+Faroe Islands (Denmark),2,Channel Islands,0.5556,False,rejected,Faroe Islands,Decision comes from reviewed table; scores are suggestions only.
+Faroe Islands (Denmark),3,Marshall Islands,0.5405,False,rejected,Faroe Islands,Decision comes from reviewed table; scores are suggestions only.
+Free City of Danzig,1,Isle of Man,0.4667,False,rejected,Poland,Decision comes from reviewed table; scores are suggestions only.
+Free City of Danzig,2,Faroe Islands,0.4375,False,rejected,Poland,Decision comes from reviewed table; scores are suggestions only.
+Free City of Danzig,3,Mauritania,0.4138,False,rejected,Poland,Decision comes from reviewed table; scores are suggestions only.
+French Algeria,1,French Polynesia,0.7333,False,rejected,Algeria,Decision comes from reviewed table; scores are suggestions only.
+French Algeria,2,Algeria,0.6667,False,accepted,Algeria,Decision comes from reviewed table; scores are suggestions only.
+French Algeria,3,Nigeria,0.5714,False,rejected,Algeria,Decision comes from reviewed table; scores are suggestions only.
+French protectorate of Tunisia,1,French Polynesia,0.5652,False,rejected,Tunisia,Decision comes from reviewed table; scores are suggestions only.
+French protectorate of Tunisia,2,"Micronesia, Fed. Sts.",0.386,False,rejected,Tunisia,Decision comes from reviewed table; scores are suggestions only.
+French protectorate of Tunisia,3,Croatia,0.3784,False,rejected,Tunisia,Decision comes from reviewed table; scores are suggestions only.
+German-occupied Poland,1,Cayman Islands,0.5,False,rejected,Poland,Decision comes from reviewed table; scores are suggestions only.
+German-occupied Poland,2,Northern Mariana Islands,0.4783,False,rejected,Poland,Decision comes from reviewed table; scores are suggestions only.
+German-occupied Poland,3,Greenland,0.4516,False,rejected,Poland,Decision comes from reviewed table; scores are suggestions only.
+Gold Coast,1,Moldova,0.5882,False,rejected,Ghana,Decision comes from reviewed table; scores are suggestions only.
+Gold Coast,2,Angola,0.5,False,rejected,Ghana,Decision comes from reviewed table; scores are suggestions only.
+Gold Coast,3,Croatia,0.4706,False,rejected,Ghana,Decision comes from reviewed table; scores are suggestions only.
+"Guadeloupe, France",1,France,0.5217,False,accepted,France,Decision comes from reviewed table; scores are suggestions only.
+"Guadeloupe, France",2,Guatemala,0.4615,False,rejected,France,Decision comes from reviewed table; scores are suggestions only.
+"Guadeloupe, France",3,Greece,0.4348,False,rejected,France,Decision comes from reviewed table; scores are suggestions only.
+Hesse-Kassel,1,Israel,0.4444,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Hesse-Kassel,2,Senegal,0.4211,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Hesse-Kassel,3,"Yemen, Rep.",0.3846,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Hong Kong,1,"Hong Kong SAR, China",0.6429,False,accepted,"Hong Kong SAR, China",Decision comes from reviewed table; scores are suggestions only.
+Hong Kong,2,Mongolia,0.4706,False,rejected,"Hong Kong SAR, China",Decision comes from reviewed table; scores are suggestions only.
+Hong Kong,3,Togo,0.4615,False,rejected,"Hong Kong SAR, China",Decision comes from reviewed table; scores are suggestions only.
+Iran,1,Iraq,0.75,False,rejected,"Iran, Islamic Rep.",Decision comes from reviewed table; scores are suggestions only.
+Iran,2,Ireland,0.7273,False,rejected,"Iran, Islamic Rep.",Decision comes from reviewed table; scores are suggestions only.
+Iran,3,France,0.6,False,rejected,"Iran, Islamic Rep.",Decision comes from reviewed table; scores are suggestions only.
+"Java, Dutch East Indies",1,Sint Maarten (Dutch part),0.4889,False,rejected,Indonesia,Decision comes from reviewed table; scores are suggestions only.
+"Java, Dutch East Indies",2,Channel Islands,0.4324,False,rejected,Indonesia,Decision comes from reviewed table; scores are suggestions only.
+"Java, Dutch East Indies",3,Faroe Islands,0.4,False,rejected,Indonesia,Decision comes from reviewed table; scores are suggestions only.
+Korea,1,Kenya,0.6,False,rejected,"Korea, Rep.",Decision comes from reviewed table; scores are suggestions only.
+Korea,2,Jordan,0.5455,False,rejected,"Korea, Rep.",Decision comes from reviewed table; scores are suggestions only.
+Korea,3,Norway,0.5455,False,rejected,"Korea, Rep.",Decision comes from reviewed table; scores are suggestions only.
+Mecklenburg,1,Luxembourg,0.4762,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Mecklenburg,2,Ecuador,0.4444,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Mecklenburg,3,New Caledonia,0.4167,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Northern Ireland,1,Northern Mariana Islands,0.7,False,rejected,United Kingdom,Decision comes from reviewed table; scores are suggestions only.
+Northern Ireland,2,Netherlands,0.6667,False,rejected,United Kingdom,Decision comes from reviewed table; scores are suggestions only.
+Northern Ireland,3,Ireland,0.6087,False,rejected,United Kingdom,Decision comes from reviewed table; scores are suggestions only.
+Ottoman Empire,1,Romania,0.4762,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Ottoman Empire,2,United Arab Emirates,0.4706,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Ottoman Empire,3,Sao Tome and Principe,0.4571,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Palestine,1,Eswatini,0.5882,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Palestine,2,Pakistan,0.5882,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Palestine,3,Spain,0.5714,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Persia,1,Serbia,0.6667,False,rejected,"Iran, Islamic Rep.",Decision comes from reviewed table; scores are suggestions only.
+Persia,2,Algeria,0.6154,False,rejected,"Iran, Islamic Rep.",Decision comes from reviewed table; scores are suggestions only.
+Persia,3,Eritrea,0.6154,False,rejected,"Iran, Islamic Rep.",Decision comes from reviewed table; scores are suggestions only.
+Prussia,1,Cyprus,0.6154,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Prussia,2,Austria,0.5714,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Prussia,3,Tunisia,0.5714,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Russia,1,Austria,0.6154,False,rejected,Russian Federation,Decision comes from reviewed table; scores are suggestions only.
+Russia,2,Tunisia,0.6154,False,rejected,Russian Federation,Decision comes from reviewed table; scores are suggestions only.
+Russia,3,Aruba,0.5455,False,rejected,Russian Federation,Decision comes from reviewed table; scores are suggestions only.
+Russia / USSR,1,Russian Federation,0.5517,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Russia / USSR,2,Austria,0.4444,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Russia / USSR,3,Tunisia,0.4444,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Russian Empire,1,Russian Federation,0.625,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Russian Empire,2,Singapore,0.5217,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Russian Empire,3,San Marino,0.5,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Saint Lucia,1,St. Lucia,1.0,True,accepted,St. Lucia,Decision comes from reviewed table; scores are suggestions only.
+Saint Lucia,2,Eswatini,0.5263,False,rejected,St. Lucia,Decision comes from reviewed table; scores are suggestions only.
+Saint Lucia,3,Saudi Arabia,0.5217,False,rejected,St. Lucia,Decision comes from reviewed table; scores are suggestions only.
+Schleswig,1,Seychelles,0.6316,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Schleswig,2,Chile,0.5714,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Schleswig,3,French Polynesia,0.48,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Scotland,1,Poland,0.7143,False,rejected,United Kingdom,Decision comes from reviewed table; scores are suggestions only.
+Scotland,2,Iceland,0.6667,False,rejected,United Kingdom,Decision comes from reviewed table; scores are suggestions only.
+Scotland,3,Switzerland,0.6316,False,rejected,United Kingdom,Decision comes from reviewed table; scores are suggestions only.
+Slovakia,1,Slovenia,0.75,False,rejected,Slovak Republic,Decision comes from reviewed table; scores are suggestions only.
+Slovakia,2,Slovak Republic,0.6087,False,accepted,Slovak Republic,Decision comes from reviewed table; scores are suggestions only.
+Slovakia,3,Sri Lanka,0.5882,False,rejected,Slovak Republic,Decision comes from reviewed table; scores are suggestions only.
+South Korea,1,South Africa,0.6957,False,rejected,"Korea, Rep.",Decision comes from reviewed table; scores are suggestions only.
+South Korea,2,South Sudan,0.6364,False,rejected,"Korea, Rep.",Decision comes from reviewed table; scores are suggestions only.
+South Korea,3,Lesotho,0.5556,False,rejected,"Korea, Rep.",Decision comes from reviewed table; scores are suggestions only.
+Southern Rhodesia,1,South Africa,0.5517,False,rejected,Zimbabwe,Decision comes from reviewed table; scores are suggestions only.
+Southern Rhodesia,2,Netherlands,0.5,False,rejected,Zimbabwe,Decision comes from reviewed table; scores are suggestions only.
+Southern Rhodesia,3,Northern Mariana Islands,0.4878,False,rejected,Zimbabwe,Decision comes from reviewed table; scores are suggestions only.
+Taiwan,1,Thailand,0.7143,False,rejected,Taiwan,Decision comes from reviewed table; scores are suggestions only.
+Taiwan,2,Tajikistan,0.625,False,rejected,Taiwan,Decision comes from reviewed table; scores are suggestions only.
+Taiwan,3,Botswana,0.5714,False,rejected,Taiwan,Decision comes from reviewed table; scores are suggestions only.
+Tibet,1,Liberia,0.5,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Tibet,2,Timor-Leste,0.5,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Tibet,3,Turkiye,0.5,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Turkey,1,Turkiye,0.7692,False,accepted,Turkiye,Decision comes from reviewed table; scores are suggestions only.
+Turkey,2,Turkmenistan,0.5556,False,rejected,Turkiye,Decision comes from reviewed table; scores are suggestions only.
+Turkey,3,Kenya,0.5455,False,rejected,Turkiye,Decision comes from reviewed table; scores are suggestions only.
+Tuscany,1,Tunisia,0.5714,False,rejected,Italy,Decision comes from reviewed table; scores are suggestions only.
+Tuscany,2,Botswana,0.5333,False,rejected,Italy,Decision comes from reviewed table; scores are suggestions only.
+Tuscany,3,Turkmenistan,0.5263,False,rejected,Italy,Decision comes from reviewed table; scores are suggestions only.
+USA,1,Austria,0.6,False,rejected,United States,Decision comes from reviewed table; scores are suggestions only.
+USA,2,Tunisia,0.6,False,rejected,United States,Decision comes from reviewed table; scores are suggestions only.
+USA,3,Cuba,0.5714,False,rejected,United States,Decision comes from reviewed table; scores are suggestions only.
+USSR,1,Austria,0.5455,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+USSR,2,Australia,0.4615,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+USSR,3,Cyprus,0.4,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Venezuela,1,"Venezuela, RB",0.8571,True,accepted,"Venezuela, RB",Decision comes from reviewed table; scores are suggestions only.
+Venezuela,2,New Zealand,0.6,False,rejected,"Venezuela, RB",Decision comes from reviewed table; scores are suggestions only.
+Venezuela,3,Netherlands,0.5,False,rejected,"Venezuela, RB",Decision comes from reviewed table; scores are suggestions only.
+Vietnam,1,Viet Nam,0.9333,True,accepted,Viet Nam,Decision comes from reviewed table; scores are suggestions only.
+Vietnam,2,Suriname,0.5333,False,rejected,Viet Nam,Decision comes from reviewed table; scores are suggestions only.
+Vietnam,3,China,0.5,False,rejected,Viet Nam,Decision comes from reviewed table; scores are suggestions only.
+West Germany,1,Germany,0.7368,False,accepted,Germany,Decision comes from reviewed table; scores are suggestions only.
+West Germany,2,Netherlands,0.5217,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+West Germany,3,Switzerland,0.5217,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Württemberg,1,Luxembourg,0.5714,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Württemberg,2,Guatemala,0.4,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Württemberg,3,Montenegro,0.381,False,rejected,Germany,Decision comes from reviewed table; scores are suggestions only.
+Yemen,1,Sweden,0.5455,False,rejected,"Yemen, Rep.",Decision comes from reviewed table; scores are suggestions only.
+Yemen,2,"Yemen, Rep.",0.5263,False,accepted,"Yemen, Rep.",Decision comes from reviewed table; scores are suggestions only.
+Yemen,3,Armenia,0.5,False,rejected,"Yemen, Rep.",Decision comes from reviewed table; scores are suggestions only.
+Yugoslavia,1,Latvia,0.625,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Yugoslavia,2,Bolivia,0.5882,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+Yugoslavia,3,Bulgaria,0.5556,False,rejected,,Decision comes from reviewed table; scores are suggestions only.
+the Netherlands,1,Netherlands,1.0,True,accepted,Netherlands,Decision comes from reviewed table; scores are suggestions only.
+the Netherlands,2,New Zealand,0.6364,False,rejected,Netherlands,Decision comes from reviewed table; scores are suggestions only.
+the Netherlands,3,Switzerland,0.6364,False,rejected,Netherlands,Decision comes from reviewed table; scores are suggestions only.
