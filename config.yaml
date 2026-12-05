@@ -36,9 +36,9 @@
     "integration_report_md": "reports/integration_report.md"
   },
   "teammate_inputs": {
-    "nobel_cleaned_csv": "data/interim/nobel_cleaned.csv",
-    "historical_country_mapping_csv": "data/interim/historical_country_mapping.csv",
-    "population_long_csv": "data/interim/population_long.csv",
+    "nobel_cleaned_csv": "person4/nobel_cleaned.csv",
+    "historical_country_mapping_csv": "person4/historical_country_mapping.csv",
+    "population_long_csv": "person5/outputs/population_long.csv",
     "wikipedia_counts_csv": "data/interim/wikipedia_country_counts.csv"
   }
 }

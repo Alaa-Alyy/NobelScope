@@ -1,15 +1,15 @@
 # Data Integration Report
 
-Generated (UTC): `2026-12-04T20:17:58.602458+00:00`
+Generated (UTC): `2026-12-05T13:30:30.350675+00:00`
 
 ## 1. Source Summary
 
 | Source | Input File | Status / Owner | Rows | Columns | Key Fields |
 | --- | --- | --- | ---: | ---: | --- |
-| Nobel Prize Laureates (Prize Grain) | `C:\Users\hp\.gemini\antigravity\brain\6bf9ea62-8f28-4674-8a7d-c473da59b318\scratch\ns\NobelScope-main\data\interim\nobel_cleaned.csv` | explicit_input | 1036 | 49 | `laureate_id, laureate_prize_id, country_current, award_year` |
-| World Bank Population (SP.POP.TOTL) | `C:\Users\hp\.gemini\antigravity\brain\6bf9ea62-8f28-4674-8a7d-c473da59b318\scratch\ns\NobelScope-main\data\processed\population_long.csv` | explicit_input | 14322 | 6 | `country, year, population` |
-| Wikipedia Nobel Laureates by Country | `data\interim\wikipedia_country_counts_cleaned.csv` | explicit_input | 83 | 4 | `country, wikipedia_count` |
-| Historical Country Mapping | `C:\Users\hp\.gemini\antigravity\brain\6bf9ea62-8f28-4674-8a7d-c473da59b318\scratch\ns\NobelScope-main\data\interim\historical_country_mapping.csv` | person4_supplied | 129 | 13 | `source_country, name_type, seen_in, nobel_current_rows` |
+| Nobel Prize Laureates (Prize Grain) | `person4/nobel_cleaned.csv` | person4_cleaned_input | 1036 | 49 | `laureate_id, laureate_prize_id, country_current, award_year` |
+| World Bank Population (SP.POP.TOTL) | `person5/outputs/population_long.csv` | person5_population_long | 14322 | 6 | `country, year, population` |
+| Wikipedia Nobel Laureates by Country | `data/interim/wikipedia_country_counts.csv` | person3_wikipedia_counts | 83 | 11 | `country, wikipedia_count` |
+| Historical Country Mapping | `person4/historical_country_mapping.csv` | person4_supplied | 129 | 13 | `source_country, name_type, seen_in, nobel_current_rows` |
 
 ## 2. Merge Statistics
 
@@ -20,9 +20,9 @@ Generated (UTC): `2026-12-04T20:17:58.602458+00:00`
 - **World Bank population rows (filtered to economies):** 14322
 - **World Bank rows matched to a Nobel record:** 425
 - **World Bank rows not matched to any Nobel record:** 13897
-- **Wikipedia comparison countries matched in both sources:** 76 (exact: 44, count mismatch: 32)
-- **Countries found only in Nobel API data:** 6
-- **Countries found only in Wikipedia summary:** 6
+- **Wikipedia comparison countries matched in both sources:** 75 (exact: 43, count mismatch: 32)
+- **Countries found only in Nobel API data:** 7
+- **Countries found only in Wikipedia summary:** 7
 
 ### Population Merge Status Breakdown
 
