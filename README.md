@@ -272,6 +272,13 @@ figure's underlying numbers are in `person5/outputs/tables/`. Full write-up: `re
 - **Ages are approximate for 26 laureates** (2.5%) whose birth date is known only to the year, flagged via
   `age_status = approximate` rather than presented as exact.
 
+### Personal twist
+
+Per the course's anti-copy rule, this team's unique parameter is the **2000-2025 award-year window**,
+set in `config.yaml` -> `team_date_range`. It does not filter the published dataset (`data/final/nobel_final.csv`
+still carries the full 1901-2025 history, since several defense questions need it) — `python -m src.personal_twist`
+generates a dedicated `reports/personal_twist_report.md` focused on that window (320 of 1,036 rows, 30.9%).
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1A33,30:1C3F73,70:B8902F,100:0A1A33&height=3&section=header" width="100%"/>
 
 ## `09` — The Team

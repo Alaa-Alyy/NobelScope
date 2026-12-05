@@ -23,8 +23,8 @@
   },
   "world_bank_metadata_lines": 4,
   "team_date_range": {
-    "start": null,
-    "end": null
+    "start": 2000,
+    "end": 2025
   },
   "person2_outputs": {
     "combined_raw_json": "data/interim/nobel_api_combined_raw.json",

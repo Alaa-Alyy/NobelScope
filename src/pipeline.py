@@ -18,6 +18,7 @@ from .nobel_api_transform import run_transformation
 from .integration import run_integration
 from .validation import run_validation, write_validation_report
 from .publish import run_publish
+from .personal_twist import run_personal_twist
 from . import person3
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -72,6 +73,9 @@ def run_pipeline() -> dict[str, Any]:
         raise ValueError("Validation failed; see reports/validation_report.md for details.")
     results["person6_publish"] = _run_stage(
         logger, "person6_publish", run_publish
+    )
+    results["person6_personal_twist"] = _run_stage(
+        logger, "person6_personal_twist", run_personal_twist
     )
 
     integration_result = results["person2_integration"]
