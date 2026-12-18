@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NobelScope</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><text y=%2214%22 font-size=%2214%22>🏅</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css" />
+<script>
+  // Applied before paint to avoid a flash of the wrong theme.
+  (function () {
+    var saved = localStorage.getItem("nobelscope-theme");
+    if (saved === "light") document.documentElement.setAttribute("data-theme", "light");
+  })();
+</script>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-top-row">
+      <div>
+        <h1>🏅 NobelScope</h1>
+        <p>Nobel Prizes &amp; Laureates Dataset — read-only viewer over the pipeline's own outputs</p>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" type="button">🌙 Dark</button>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab-btn active" data-view="spotlight">🗓️ Year Spotlight</button>
+      <button class="tab-btn" data-view="explorer">📋 Data Explorer</button>
+      <button class="tab-btn" data-view="figures">📊 Figures</button>
+      <button class="tab-btn" data-view="reports">📝 Reports</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="metrics" id="metrics"></section>
+
+  <section class="view" id="view-spotlight">
+    <div class="year-picker-row">
+      <label for="year-select">Award year</label>
+      <select id="year-select"></select>
+    </div>
+    <div id="year-hero" class="year-hero"></div>
+    <div id="year-content" class="year-content"></div>
+    <p class="fineprint">
+      Photos and full biographies are not part of this project's 3 declared sources
+      (Nobel API, Wikipedia, World Bank), so they are not stored or scraped here — the
+      profile link on each card opens the laureate's real, official Nobel page, built
+      from <code>laureate_id</code> using the exact URL pattern the Nobel API itself
+      returns. "Prize motivation" is the official citation; this project has no source
+      for the laureate's actual published paper.
+    </p>
+  </section>
+
+  <section class="view hidden" id="view-explorer">
+    <div class="explorer-controls">
+      <input type="search" id="search-input" placeholder="Search laureate name…" />
+      <select id="category-filter"><option value="">All categories</option></select>
+      <div class="year-range">
+        <label>Year range</label>
+        <input type="number" id="year-min" />
+        <span>–</span>
+        <input type="number" id="year-max" />
+      </div>
+      <span id="result-count" class="result-count"></span>
+    </div>
+    <div class="table-wrap">
+      <table id="data-table">
+        <thead>
+          <tr>
+            <th>Name</th><th>Year</th><th>Category</th><th>Type</th>
+            <th>Country</th><th>Age</th><th>Share</th><th>Population</th>
+          </tr>
+        </thead>
+        <tbody id="data-table-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="view hidden" id="view-figures">
+    <p class="fineprint" style="margin-top:0;margin-bottom:16px;">Click any figure to zoom in.</p>
+    <div class="figures-grid" id="figures-grid"></div>
+  </section>
+
+  <section class="view hidden" id="view-reports">
+    <div id="reports-content"></div>
+  </section>
+</main>
+
+<div id="figure-modal" class="figure-modal hidden">
+  <button id="figure-modal-close" class="figure-modal-close" aria-label="Close" type="button">✕</button>
+  <div class="figure-modal-content">
+    <img id="figure-modal-img" src="" alt="" />
+    <p id="figure-modal-caption" class="figure-modal-caption"></p>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>NobelScope · Person 6 — Validation &amp; Publishing · data from <code>data/final/nobel_final.csv</code></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="/script.js"></script>
+</body>
+</html>

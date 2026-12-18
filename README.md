@@ -286,6 +286,23 @@ kind of rules (valid award years, unique IDs, known categories, legal prize shar
 [Pandera](https://pandera.readthedocs.io/) schema instead of hand-written `if` statements, and runs as the
 pipeline's last stage. Run it alone with `python -m src.schema_check`.
 
+### Bonus: read-only fullstack viewer (Flask + vanilla JS)
+
+`webapp/` is a small, read-only fullstack app over the pipeline's own outputs — a Flask API
+(`webapp/backend/app.py`) serving `data/final/nobel_final.csv`, `reports/figures/` and `reports/*.md`,
+and a custom HTML/CSS/JS frontend (`webapp/frontend/`). It never recomputes anything. Run the pipeline
+first, then:
+```
+python -m webapp.backend.app
+```
+and open `http://localhost:5000`. It has 4 views: **Year Spotlight** (pick a year, see every laureate
+that year grouped by category, with a different visual "vibe" per decade, 1900s–2020s, and a link to
+each laureate's official nobelprize.org profile, built from `laureate_id`), **Data Explorer** (search
+and filter the full table), **Figures** (the 6 required figures), and **Reports** (validation,
+personal-twist and integration reports). This project's 3 declared sources (Nobel API, Wikipedia,
+World Bank) don't include photos or the laureate's actual published paper, so the app links out to the
+laureate's real official page instead of fabricating either.
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1A33,30:1C3F73,70:B8902F,100:0A1A33&height=3&section=header" width="100%"/>
 
 ## `09` — The Team
