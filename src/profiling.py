@@ -63,6 +63,7 @@ def load_profile_inputs(raw_dir, skiprows=4):
 
 
 def profile_frame(source, frame):
+    # Treat whitespace-only strings as missing while leaving the input frame unchanged.
     comparable = frame.map(repr)
     missing = frame.isna() | frame.map(lambda value: isinstance(value, str) and not value.strip())
     results = []

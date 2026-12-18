@@ -32,6 +32,7 @@ def read_manifest(raw_dir):
 
 
 def verify_manifest(raw_dir):
+    # Verify the complete inventory before any downstream reader consumes it.
     rows = read_manifest(raw_dir)
     if not rows:
         raise ValueError("No recorded raw snapshots")
@@ -68,6 +69,7 @@ def get(url, network, agent="NobelDWCourseProject/1.0", delay=0):
 
 
 def capture_nobel(url, network, sample=False):
+    # A sample is deliberately limited to one page and is never a full snapshot.
     limit = 10 if sample else network["nobel_page_size"]
     next_url = url + "?" + urlencode({"offset": 0, "limit": limit})
     pages = []
