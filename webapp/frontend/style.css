@@ -290,6 +290,7 @@ tbody tr:hover { background: var(--row-hover); }
   z-index: 1001;
 }
 .figure-modal-close:hover { background: var(--card-hover); }
+.figure-modal.hidden { display: none; }
 
 /* ---------- Reports ---------- */
 #reports-content .report-block {
