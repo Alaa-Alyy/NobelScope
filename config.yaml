@@ -26,6 +26,12 @@
     "start": 2000,
     "end": 2025
   },
+  "thresholds": {
+    "fuzzy_match_threshold": 0.85,
+    "min_award_year": 1901,
+    "max_age_at_award": 120,
+    "valid_prize_shares": [1.0, 0.5, 0.3333333333333333, 0.25]
+  },
   "person2_outputs": {
     "combined_raw_json": "data/interim/nobel_api_combined_raw.json",
     "nobel_extracted_csv": "data/interim/nobel_api_extracted.csv",

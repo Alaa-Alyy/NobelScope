@@ -20,6 +20,7 @@ from .api_fetch import configure_utc_logger, load_config
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# Fallback defaults; run_validation() prefers config.yaml -> thresholds when present.
 VALID_PRIZE_SHARES = {1.0, 0.5, 1 / 3, 0.25}
 VALID_CATEGORIES = {
     "Physics", "Chemistry", "Physiology or Medicine", "Literature", "Peace", "Economic Sciences",
@@ -67,6 +68,11 @@ def run_validation(
     config = load_config(config_path)
     logger = configure_utc_logger(ROOT / config["paths"]["log"], name="person6.validation")
 
+    thresholds = config.get("thresholds", {})
+    min_award_year = thresholds.get("min_award_year", MIN_AWARD_YEAR)
+    max_age_at_award = thresholds.get("max_age_at_award", MAX_AGE_AT_AWARD)
+    valid_prize_shares = {round(v, 6) for v in thresholds.get("valid_prize_shares", VALID_PRIZE_SHARES)}
+
     df, transformed = load_validation_inputs(config, integrated_input, transformed_input)
     age = pd.to_numeric(transformed.set_index("laureate_prize_id")["age_at_award"], errors="coerce")
     age = age.reindex(df["laureate_prize_id"]).reset_index(drop=True)
@@ -74,22 +80,22 @@ def run_validation(
     result = ValidationResult()
 
     # 1. Award year within the real history of the prize.
-    bad_year = df.loc[(df["award_year"] < MIN_AWARD_YEAR) | df["award_year"].isna()]
+    bad_year = df.loc[(df["award_year"] < min_award_year) | df["award_year"].isna()]
     _record(
         result, "award_year_valid", len(bad_year) == 0,
-        f"{len(bad_year)} row(s) with award_year < {MIN_AWARD_YEAR} or missing.",
+        f"{len(bad_year)} row(s) with award_year < {min_award_year} or missing.",
     )
 
     # 2. Age at award is positive and realistic for individuals.
     individual_mask = df["laureate_type"] == "individual"
-    bad_age = age[individual_mask][(age[individual_mask] <= 0) | (age[individual_mask] > MAX_AGE_AT_AWARD) | age[individual_mask].isna()]
+    bad_age = age[individual_mask][(age[individual_mask] <= 0) | (age[individual_mask] > max_age_at_award) | age[individual_mask].isna()]
     _record(
         result, "age_at_award_valid", len(bad_age) == 0,
-        f"{len(bad_age)} individual row(s) with missing or out-of-range age_at_award (expected 0 < age <= {MAX_AGE_AT_AWARD}).",
+        f"{len(bad_age)} individual row(s) with missing or out-of-range age_at_award (expected 0 < age <= {max_age_at_award}).",
     )
 
     # 3. Prize share is one of the four legal fractions.
-    bad_share = df.loc[~df["prize_share_numeric"].round(6).isin({round(v, 6) for v in VALID_PRIZE_SHARES})]
+    bad_share = df.loc[~df["prize_share_numeric"].round(6).isin(valid_prize_shares)]
     _record(
         result, "prize_share_valid", len(bad_share) == 0,
         f"{len(bad_share)} row(s) with prize_share_numeric outside {{1, 1/2, 1/3, 1/4}}.",

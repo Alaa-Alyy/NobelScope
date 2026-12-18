@@ -78,7 +78,10 @@ def build_mapping(nobel, wiki, countries, decisions):
     return pd.DataFrame(rows)
 
 
-def run(root=ROOT, output_dir=None, threshold=0.85):
+def run(root=ROOT, output_dir=None, threshold=None):
+    if threshold is None:
+        from src.api_fetch import load_config
+        threshold = load_config().get('thresholds', {}).get('fuzzy_match_threshold', 0.85)
     if not 0 <= threshold <= 1:
         raise ValueError('fuzzy threshold must be between 0 and 1')
     root = Path(root).resolve()
@@ -267,9 +270,9 @@ def run(root=ROOT, output_dir=None, threshold=0.85):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', type=Path)
-    parser.add_argument('--fuzzy-threshold', type=float, default=0.85)
+    parser.add_argument('--fuzzy-threshold', type=float, default=None)
     args = parser.parse_args()
-    if not 0 <= args.fuzzy_threshold <= 1:
+    if args.fuzzy_threshold is not None and not 0 <= args.fuzzy_threshold <= 1:
         parser.error('fuzzy-threshold must be between 0 and 1')
     _, report = run(output_dir=args.output_dir, threshold=args.fuzzy_threshold)
     print(json.dumps({k: v for k, v in report.items() if k != 'input_sha256'}, indent=2))
