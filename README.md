@@ -279,6 +279,13 @@ set in `config.yaml` -> `team_date_range`. It does not filter the published data
 still carries the full 1901-2025 history, since several defense questions need it) — `python -m src.personal_twist`
 generates a dedicated `reports/personal_twist_report.md` focused on that window (320 of 1,036 rows, 30.9%).
 
+### Bonus: schema validation with Pandera
+
+On top of the 12 required validation checks in `src/validation.py`, `src/schema_check.py` declares the same
+kind of rules (valid award years, unique IDs, known categories, legal prize shares) as a reusable
+[Pandera](https://pandera.readthedocs.io/) schema instead of hand-written `if` statements, and runs as the
+pipeline's last stage. Run it alone with `python -m src.schema_check`.
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1A33,30:1C3F73,70:B8902F,100:0A1A33&height=3&section=header" width="100%"/>
 
 ## `09` — The Team

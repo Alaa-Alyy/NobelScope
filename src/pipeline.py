@@ -19,6 +19,7 @@ from .integration import run_integration
 from .validation import run_validation, write_validation_report
 from .publish import run_publish
 from .personal_twist import run_personal_twist
+from .schema_check import run_schema_check
 from . import person3
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,6 +77,9 @@ def run_pipeline() -> dict[str, Any]:
     )
     results["person6_personal_twist"] = _run_stage(
         logger, "person6_personal_twist", run_personal_twist
+    )
+    results["person6_schema_check"] = _run_stage(
+        logger, "person6_schema_check", run_schema_check
     )
 
     integration_result = results["person2_integration"]
