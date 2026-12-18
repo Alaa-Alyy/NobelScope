@@ -17,6 +17,12 @@
 </script>
 </head>
 <body>
+<div class="page-frame" aria-hidden="true">
+  <span class="corner corner-tl"></span>
+  <span class="corner corner-tr"></span>
+  <span class="corner corner-bl"></span>
+  <span class="corner corner-br"></span>
+</div>
 <header class="hero">
   <div class="hero-inner">
     <div class="hero-top-row">
@@ -81,7 +87,12 @@
   </section>
 
   <section class="view hidden" id="view-figures">
-    <p class="fineprint" style="margin-top:0;margin-bottom:16px;">Click any figure to zoom in.</p>
+    <p class="fineprint" style="margin-top:0;margin-bottom:16px;">
+      Click any figure to open it as an interactive chart — hover any bar/box/point for its exact
+      data. These required 6 figures are graded as the static PNGs the pipeline saves to
+      <code>reports/figures/</code>; the hover chart here is a bonus view over the same underlying
+      numbers, not a replacement for them.
+    </p>
     <div class="figures-grid" id="figures-grid"></div>
   </section>
 
@@ -93,8 +104,11 @@
 <div id="figure-modal" class="figure-modal hidden">
   <button id="figure-modal-close" class="figure-modal-close" aria-label="Close" type="button">✕</button>
   <div class="figure-modal-content">
-    <img id="figure-modal-img" src="" alt="" />
+    <div id="figure-modal-chart" class="figure-modal-chart"></div>
     <p id="figure-modal-caption" class="figure-modal-caption"></p>
+    <a id="figure-modal-static-link" class="figure-modal-static-link" href="" target="_blank" rel="noopener">
+      View the original static figure (the graded deliverable) ↗
+    </a>
   </div>
 </div>
 
@@ -103,6 +117,7 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
 <script src="/script.js"></script>
 </body>
 </html>

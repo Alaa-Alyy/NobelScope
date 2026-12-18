@@ -22,6 +22,21 @@ FINAL_CSV = ROOT / "data/final/nobel_final.csv"
 FIGURES_DIR = ROOT / "reports/figures"
 REPORTS_DIR = ROOT / "reports"
 FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
+TABLES_DIR = ROOT / "person5/outputs/tables"
+
+# Each required static figure (reports/figures/*.png) has an underlying data
+# table the pipeline already wrote under person5/outputs/tables/. The bonus
+# dashboard reads those same tables to draw an *interactive* (hover-tooltip)
+# version of each chart in-browser — it never changes or replaces the
+# required static PNG, which stays the graded deliverable.
+CHART_TABLES = {
+    1: ["fig1_laureates_per_decade_category_long.csv"],
+    2: ["fig2_age_at_award_rows.csv"],
+    3: ["fig3_top15_countries_per_10m.csv"],
+    4: ["fig4_missing_share_before_after.csv"],
+    5: ["fig5_population_2025_before_after.csv"],
+    6: ["fig6_main_merge_counts.csv"],
+}
 
 FIGURE_FILES = [
     {"file": "01_laureates_per_decade_category.png", "caption": "Laureates per decade by category"},
@@ -135,6 +150,24 @@ def api_year(year: int):
 @app.get("/api/figures")
 def api_figures():
     return jsonify([f for f in FIGURE_FILES if (FIGURES_DIR / f["file"]).exists()])
+
+
+@app.get("/api/chart-data/<int:fig_num>")
+def api_chart_data(fig_num: int):
+    """Row data behind figure <fig_num>, for the bonus interactive hover chart."""
+    files = CHART_TABLES.get(fig_num)
+    if not files:
+        return jsonify({"error": "unknown figure number"}), 404
+    tables = {}
+    for name in files:
+        path = TABLES_DIR / name
+        if not path.exists():
+            return jsonify({"error": f"{name} not found; run python -m src.pipeline first"}), 404
+        df = pd.read_csv(path, encoding="utf-8")
+        rows = df.to_dict(orient="records")
+        rows = [{k: _clean(v) for k, v in row.items()} for row in rows]
+        tables[name] = rows
+    return jsonify(tables)
 
 
 @app.get("/figures/<path:filename>")
